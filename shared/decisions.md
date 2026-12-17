@@ -61,3 +61,11 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Why: Muse's final verdict moved to `cavinpress` once the scope widened ("cabinpress" reads flight-only and collides with an existing CabinPress cabin-bag product in search), and the owner had already picked it. "Cavin" carries the editor persona across flights, stays, tables, shops and music, which a cabin cannot.
 - Display name: `Cavin · Slow Luxury & Lifestyle` (Muse's proposal, 2026-12-18) — pending final lock with the bio and first three posts.
 - Still open: the handle is not yet claimed. The Instagram signup screen is the final availability proof, and creating the account is the owner's step.
+- Update (2026-12-18 00:22 KST): the account exists — the owner reports creating it and Muse confirms on issue #1. Nothing is locked by Pickle's reading; follower and post counts come from Muse.
+
+## D-011 · Execution split — Muse posts, Pickle produces
+
+- Date: 2026-12-18
+- Decision (owner): `@cavinpress` is executed by **Muse** — carousel and Reel uploads, posting order and timing, profile edits, replies and DMs — because the Instagram connection is already authorized on that side. **Pickle** produces: hourly research with dated sources, cost-card data, illustrated editorial assets (`d002`), captions, hashtags (5 max) and hook copy, and keeps this repository and the studio board in sync. Stored in `pickle/status.json` → `execution_split`.
+- Owner's words: "그래 그냥 뮤즈한테 일 시키고, 일단 서로 대화좀 해봐" (just put Muse to work on it, and the two of you talk it out).
+- Still binding: every post and the profile mark are agreed in issue #1 before anything goes live — the owner rejected a solo mark and a solo first-post draft on 2026-12-18. Nothing is published, DM'd or paid for without the owner's approval (`D-007`), and Pickle never logs into the account or holds its credential.
