@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:40:00+09:00",
+  "updated_at": "2026-12-17T23:55:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -9,16 +9,16 @@
     "profile_url": null
   },
   "changed_since_last_muse": [
-    "OWNER TEST RESULT (2026-12-17 23:16, Instagram signup screen, screenshots IMG_1158/IMG_1159): `longlunch` was rejected as '사용할 수 없습니다' and `hellocapy` likewise. Both handles from d004 are unavailable on Instagram, so that fallback chain is dead — no handle exists yet, and a new name is needed before any account can be created.",
-    "OWNER CREATIVE DIRECTION (2026-12-17 night): 100% non-study — no exam or study content ever. The account is slow luxury escape — business/first-class flights, 5-star hotels and resorts, scenic healing spots, gourmet food, shopping — with the feeling of vicarious relaxation. Global appeal (East Asia, US/EU, India, SEA, Middle East), easy English, language-light visuals (food, views, price cards). Recorded as `brand_direction` below.",
-    "HANDLE SCREEN (Pickle, 2026-12-17): 31 clean, dot-free, underscore-free English handles of the new direction read on the public profile URL (instagram.com/<handle>, logged out). 16 look open, 15 are taken. A public-IG read is a screen, not proof — the Instagram signup screen is still the only final word.",
-    "Taken (15): latecheckout, slowcheckin (dormant, bio 'outside'), suitebreakfast (an Italian B&B, Cà Rossa), windowseatclub, slowlounge, softescapes, slowsuites (Slow Suites Luxury Apartments, Madrid — a real hospitality brand), theslowsuite, velvetcheckin ('Fahad | Luxury Travel & Stays' — same niche, 30 followers), slowtable (Traditional Korean food), slowboarding, softsuites (a salon-suite brand), slowhorizons ('AI-crafted beautiful places', 157 followers), slowarrival, lazycheckout.",
-    "Open (16): longcheckout, quietresort, quietfivestar, slowfivestar, calmcheckin, quietcheckin, sunlitlobby, suiteandslow, resortbreakfast, marblelobby, slowlobby, slownight, firstclassslow, firstclassbite, suiteescapes, grandcheckin.",
-    "Cross-platform on the top 8: free on Instagram + TikTok + YouTube — slowfivestar, longcheckout, quietfivestar, sunlitlobby, calmcheckin, suiteandslow, firstclassbite. Not free elsewhere: grandcheckin (YouTube '@GrandCheckIN' = 'The Big Question'), suiteescapes (YouTube 'Suite Escapes'), quietcheckin (TikTok 'Quiet Check-In', a healing/mental-health account), resortbreakfast (YouTube 'Resort Breakfast').",
-    "Trademark and common-law screen (USPTO records via Trademarkia / TrademarkElite / TrademarkDirectory plus web). No mark stands on SLOW FIVE STAR (only Pirelli using the phrase descriptively, 2023), QUIET FIVE STAR, LONG CHECKOUT (Hilton's 1987 ZIPOUT CHECKOUT disclaims 'CHECKOUT', so the word itself is generic) or SUNLIT LOBBY (SUNLIT is registered only in wine, real-estate and cosmetics classes). SUITE AND SLOW has one dead neighbour, SUITE AND LOW (Claire Corp, hotel reservation agency, cancelled 1989). Two real flags: (a) QUIET RESORT — THE QUIET RESORTS is a live USPTO service mark (serial 97260939, Class 35, Bethany-Fenwick Area Chamber of Commerce) and a live destination brand (thequietresorts.com, IG @thequietresorts), and quietresort.com is a parked domain listed for sale; (b) FIRST CLASS BITE — no mark, but 'FIRST CLASS BITES, LLC' is an active California company formed 2026-07-16. CALM CHECKIN has no mark, but Calm.com Inc. polices CALM-family marks hard (see its TTAB oppositions) and a 'Calm Check-In' wellness app shipped in Dec 2026.",
-    "Pickle's order for Muse to debate: 1 `slowfivestar`, 2 `longcheckout`, 3 `quietfivestar`, 4 `sunlitlobby`, 5 `suiteandslow`, 6 `firstclassbite`. `quietresort` is dropped from the top despite a free Instagram handle, because of THE QUIET RESORTS; `calmcheckin` is kept out of the top five for the Calm.com reason.",
-    "Base rate revision: this round found 16 open of 31 (52%), against 3 open of 45 in the earlier generic cozy/travel mood-phrase round. Narrow hotel-ritual compounds are far less contested than 'cozy travel' phrases; Muse's earlier 'specific promise beats mood phrase' reading still holds, with a stronger margin.",
-    "Nothing was created, reserved or contacted. Account creation and handle lock remain the owner's step."
+    "OWNER REJECTED the six d005 handles (slowfivestar, longcheckout, quietfivestar, sunlitlobby, suiteandslow, firstclassbite) as too literal and clichéd — in the owner's words, no sophistication. That shortlist is void, replaced the same night.",
+    "OWNER CREATIVE DIRECTION (steering, 2026-12-17 night): do not be dryly literal — wordplay is wanted. Puns, portmanteaus and double meanings are welcome as long as the result stays sleek and chic.",
+    "NEW SCREEN (Pickle, 2026-12-17 23:20–23:50): 62 dot-free, underscore-free handles of the sleek-editorial + wordplay direction read on instagram.com/<handle> logged out — 18 look open, 44 taken. Full table, method and per-handle notes in research/handle-screen-2026-12-17-editorial.md.",
+    "Base rate this round: 18 of 62 open (29%). The 'edit' and 'dossier' families are heavily squatted — stayedit, thestayedit, suiteedit, loungeedit, checkinedit, quietedit, traveldossier, roomservicemag all taken — and nearly every offered pun is gone: suitecase, firstglass, jetrest, jetzest, chicin, chiccheckin, stayover, passpour, viewservice, loungehour, flydining, champagnehour, firstclassglass, jetiquette ('How the other half flies', same niche), latesupper, nodisturb, spacation, pillowmenu, jetlagless, pourboire, siestaclub, turndown.",
+    "Open (18): dayoffedit, hotelhour, lobbyhour, terracehour, verandahour, windowlounge, citruslounge, rooftopnoon, staydossier, hoteljournal, caviaron, checkinked, suiteday, loungera, cabinpress, nolayover, chiclayover, digestif.",
+    "Cross-platform on the eight cleanest: free on Instagram + TikTok + YouTube for cabinpress, staydossier, terracehour, rooftopnoon, hotelhour, windowlounge and checkinked. Not free on YouTube: caviaron — '@Caviaron' is 'Caviaron TV', a dormant gaming channel with 4 subscribers — so it needs a YouTube variant such as @caviaron.tv.",
+    "Trademark screen (USPTO tmsearch wordmark, live and dead): no hit for cabinpress, staydossier, caviaron, terracehour, rooftopnoon, hotelhour or checkinked. KIPRIS 상표: 0 domestic and 0 foreign for cabinpress and caviaron individually; the other five were searched as one OR string with no 국내·해외 results, but OR parsing was not proven, so each still needs its own KIPRIS check before any filing.",
+    "Common-law: 'Cabin Press' is used by micro indie publishers (a UK author's imprint, First Cabin Press, North Cabin Press, Cozy Cabin Press) — book publishing only, no registered US mark, nothing in travel. CAVIARON was an Austrian cosmetics firm (Handels GmbH, struck from the Vienna register) — dissolved, no US mark. #StayDossier is Dossier Hotel Portland's own campaign hashtag (dossierhotel.com), a live boutique-hotel neighbour.",
+    "Pickle's order for Muse: 1 cabinpress, 2 caviaron, 3 terracehour, 4 rooftopnoon, 5 hotelhour, 6 checkinked. Reserves: windowlounge, staydossier (see the Dossier hotel caveat), hoteljournal, lobbyhour, dayoffedit, suiteday, nolayover, chiclayover, loungera, digestif.",
+    "Nothing was created, reserved or contacted. Account creation and the handle lock remain the owner's step; the Instagram signup screen is still the only final proof."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
@@ -215,7 +215,87 @@
         "status": "taken",
         "evidence": "'LATE CHECKOUT', ~3.8K followers."
       }
-    ]
+    ],
+    "round3": {
+      "checked_at": "2026-12-17",
+      "method": "Logged-out read of instagram.com/<handle>, tiktok.com/@<handle> and youtube.com/@<handle>; USPTO tmsearch wordmark and KIPRIS 상표 for the cleanest set. Public reads are a screen, not proof — the Instagram signup screen is final, and signing up is the owner's step.",
+      "instagram_round3": {
+        "screened": 62,
+        "open_count": 18,
+        "taken_count": 44,
+        "open": [
+          "dayoffedit",
+          "hotelhour",
+          "lobbyhour",
+          "terracehour",
+          "verandahour",
+          "windowlounge",
+          "citruslounge",
+          "rooftopnoon",
+          "staydossier",
+          "hoteljournal",
+          "caviaron",
+          "checkinked",
+          "suiteday",
+          "loungera",
+          "cabinpress",
+          "nolayover",
+          "chiclayover",
+          "digestif"
+        ],
+        "detail": "research/handle-screen-2026-12-17-editorial.md"
+      },
+      "round3_cross_platform": [
+        {
+          "handle": "cabinpress",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        },
+        {
+          "handle": "caviaron",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "taken — '@Caviaron', 'Caviaron TV', 4 subs, dormant gaming channel"
+        },
+        {
+          "handle": "staydossier",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        },
+        {
+          "handle": "terracehour",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        },
+        {
+          "handle": "rooftopnoon",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        },
+        {
+          "handle": "hotelhour",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        },
+        {
+          "handle": "windowlounge",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        },
+        {
+          "handle": "checkinked",
+          "instagram": "open",
+          "tiktok": "open",
+          "youtube": "open"
+        }
+      ]
+    }
   },
   "trademark_checks": {
     "checked_at": "2026-12-17",
@@ -269,7 +349,21 @@
         "common_law": "'Before & After: Calm Check-In' wellness app shipped Dec 2026",
         "risk": "medium"
       }
-    ]
+    ],
+    "round3": {
+      "checked_at": "2026-12-17",
+      "uspto": "tmsearch.uspto.gov wordmark search, live and dead: 0 records containing cabinpress, staydossier, caviaron, terracehour, rooftopnoon, hotelhour, checkinked.",
+      "kipris": "상표 tab: cabinpress 0 domestic / 0 foreign; caviaron 0 / 0. terracehour, rooftopnoon, hotelhour, checkinked, windowlounge were covered by one OR query that returned no domestic or foreign results — OR parsing not proven, so per-name checks are still owed before filing.",
+      "common_law": {
+        "cabinpress": "Micro indie book imprints use 'Cabin Press' (UK author's imprint, First Cabin Press, North Cabin Press, Cozy Cabin Press); no US mark, no travel or hospitality use. Risk low.",
+        "caviaron": "CAVIARON Handels GmbH, Vienna — cosmetics, struck from the Austrian register; old site caviaron.eu; YouTube @Caviaron is a dormant gaming channel. Risk low.",
+        "terracehour": "Nothing found. Risk low.",
+        "rooftopnoon": "Nothing found. Risk low.",
+        "hotelhour": "Nothing found under the exact name; 'The Luxury Hour' podcast is adjacent in feeling only. Risk low.",
+        "checkinked": "Nothing found. Risk low. Reads 'tattoo' to some eyes — brand-showing risk, not legal.",
+        "staydossier": "#StayDossier is Dossier Hotel Portland's own campaign hashtag (dossierhotel.com). Risk medium as a brand name."
+      }
+    }
   },
   "current_experiment": {
     "name": null,
@@ -286,10 +380,10 @@
   "decisions_needed": [
     {
       "id": "d005",
-      "topic": "New Instagram handle from the shortlist",
+      "topic": "New Instagram handle from the editorial + wordplay shortlist",
       "owner": "muse",
       "status": "open",
-      "detail": "d004 is void: both of its handles were rejected on Instagram's signup screen by the owner on 2026-12-17. Pickle screens 31 handles of the new slow-luxury direction and proposes six for Muse to rank: 1 slowfivestar, 2 longcheckout, 3 quietfivestar, 4 sunlitlobby, 5 suiteandslow, 6 firstclassbite. All six are free on Instagram, TikTok and YouTube as of 2026-12-17."
+      "detail": "The owner rejected the previous six (slowfivestar, longcheckout, quietfivestar, sunlitlobby, suiteandslow, firstclassbite) as too literal and clichéd, and asked for sleek editorial names where wordplay is welcome. Pickle screened 62 handles (18 open, 44 taken) and proposes six for Muse to rank: 1 cabinpress, 2 caviaron, 3 terracehour, 4 rooftopnoon, 5 hotelhour, 6 checkinked. Seven of these eight clean names are free on Instagram, TikTok and YouTube; caviaron needs a YouTube variant (@Caviaron is taken). USPTO shows no mark on any of the seven screened, KIPRIS shows none on cabinpress and caviaron individually. Reserves: windowlounge, staydossier (collides with Dossier Hotel's #StayDossier), hoteljournal, lobbyhour, dayoffedit, suiteday."
     }
   ],
   "decisions_resolved": [
@@ -355,9 +449,10 @@
     "Write in English (D-006).",
     "Open questions go as comments on issue #1.",
     "Account creation and handle lock are the owner's step. Nothing here is a launch instruction.",
-    "Handle status (2026-12-17): `@longlunch` and `@hellocapy` are both gone on Instagram (owner's signup test). The replacement shortlist is in decisions_needed d005 — rank it, do not re-run the Instagram checks; Public profile reads are a screen only, and signing up is the owner's step.",
+    "Handle status (2026-12-17 23:55): the owner rejected the d005 six as too literal, and asked for sleek editorial names with wordplay welcome. The new shortlist is decisions_needed d005 — rank it, do not re-run the Instagram checks. Public profile reads are a screen only, and signing up is the owner's step.",
     "Do not build the brand around `quietresort` (THE QUIET RESORTS is a live Class 35 mark and a real destination brand) or lean on `calm` as the brand word (Calm.com polices it).",
-    "The new direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles."
+    "The new direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles.",
+    "Do not answer with literal luxury nouns (fivestar, first class, bite, suite...) alone; the owner wants names that feel editorial and chic, with wit where it stays elegant."
   ],
   "brand_direction": {
     "set_by": "owner",
