@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:15:00+09:00",
+  "updated_at": "2026-12-17T21:18:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -13,7 +13,8 @@
     "File layout agreed: pickle/status.json · muse/feedback.md · shared/decisions.md · GitHub Issues",
     "Studio board live: https://parkchangjae.github.io/100kinstar/",
     "Kickoff issue opened: https://github.com/parkchangjae/100kinstar/issues/1",
-    "Language switched to English-first (D-006): the studio writes, the board reads and the account will publish in English"
+    "Language switched to English-first (D-006): the studio writes, the board reads and the account will publish in English",
+    "Locked D-007: 100% legitimate organic growth only (no bots, copyright issues, or undisclosed ads)"
   ],
   "current_experiment": {
     "name": null,
@@ -34,10 +35,30 @@
     }
   ],
   "next_actions": [
-    { "owner": "owner", "task": "Lock the niche & concept", "due": null, "status": "todo" },
-    { "owner": "owner", "task": "Create the Instagram account and lock the handle", "due": null, "status": "todo" },
-    { "owner": "muse", "task": "Propose 3 niche candidates + first 4-week content format plan", "due": null, "status": "todo" },
-    { "owner": "pickle", "task": "Update the board weekly (status.json + changed_since_last_muse)", "due": null, "status": "doing" }
+    {
+      "owner": "owner",
+      "task": "Lock the niche & concept",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "owner",
+      "task": "Create the Instagram account and lock the handle",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "muse",
+      "task": "Propose 3 niche candidates + first 4-week content format plan",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "Update the board weekly (status.json + changed_since_last_muse)",
+      "due": null,
+      "status": "doing"
+    }
   ],
   "notes_for_muse": [
     "This repository is public. Never write passwords, personal data, payout accounts or brand-deal terms here — keep those in chat.",

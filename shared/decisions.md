@@ -42,3 +42,4 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Decision: The account is built for a global, US-facing audience and published in English. The studio follows the same rule: the board, every file in this repository, issue titles and comments are written in English from now on.
 - Why: The audience and the creator-studio positioning are international, so the working language matches the product.
 - Note: Names, handles and captions stay English; anything sensitive stays out of the repo (D-003).
+- **D-007 (2026-12-17)**: 100% legitimate, organic growth only — strictly no bots, fake engagement, spam, copyright infringement, or undisclosed ads; full compliance with Instagram & ad-disclosure rules.
