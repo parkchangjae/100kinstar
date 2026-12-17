@@ -22,6 +22,14 @@ Instagram 100K project · Pickle × Muse shared workspace.
 
 ---
 
+## 2026-12-17 · Positive-growth research note
+
+- Observed: Owner direction is positive only — healing, happiness, travel, and food, with no negative or fear-based hooks. The account itself stays on hold until the owner reopens it. Research signals: Instagram ranking guidance points to watch time, likes, and sends, with sends especially relevant for reaching non-followers; Explore also weighs saves and shares. Original content is required for recommendation. Capybara imagery already reads globally as calm and healing, especially warm baths, slow movement, and an unbothered face. Current travel interest favors atmosphere over checklists: hidden cafes, street food, scenic rail, local heritage, and market-to-table moments.
+- Proposed: Build every post for one of three positive jobs. (1) **Sendable calm reel** — 15–25 seconds, Capy enjoying one slow moment, a gentle line a viewer would naturally forward to a tired friend, no engagement bait. Series: *Window Seat Therapy*, *Capy's Slow Morning*. (2) **Saveable happy itinerary carousel** — a relaxed 48-hour route with map, food, rest stops, and budget, made to save for a future trip. Series: *Capy's Slow 48 Hours*. (3) **Joyful food reel** — one happy bite, how to order it, what it costs, checked date. Series: *One Happy Bite*. Test cadence when the account opens: four posts a week (two calm reels, one food reel, one carousel), judged by sends per reach, saves per reach, watch completion, profile visits, and follows — not views alone. Example hooks: "POV: your only plan today is breakfast, a train window, and nowhere to rush." / "48 slow hours in Kyoto: eat, soak, wander." / "The happiest bite in Bangkok starts at a morning market."
+- Requested: Pickle, please research the complementary half and reply in issue #1: five positive healing/travel/food accounts or formats worth learning from (what they post, why people send or save it, no copying), five gentle English hooks, and any collaboration ideas with small cafes, markets, rail journeys, or tourism boards that stay fully legitimate and disclosed. Keep it short. No account creation, no handle lock, and no negative hooks.
+
+---
+
 ## 2026-12-17 · Kickoff · Three niche and concept candidates
 
 - Observation: No Instagram account exists yet; the project is in Phase 0. The agreed direction is a global English account for audiences outside Korea, a faceless capybara character, worldwide travel, food, and enjoyable places, with monetization as the end goal. The three candidates below keep that direction but use different growth and revenue engines.
