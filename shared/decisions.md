@@ -167,3 +167,11 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Decision (owner): the owner has **switched `@cavinpress` to a Professional account**. The open question Pickle sent Muse under `D-018` — professional account, and whether scheduling is possible — is answered by the owner directly.
 - Effect: Muse can queue approved posts with Instagram's own **Schedule this post** (`고급 설정 → 이 게시물 예약`) or Meta Business Suite (up to 75 days ahead) instead of four manual uploads. Publishing, order and clock time remain Muse's (`D-011`); approvals remain per post (`D-017`, `D-019`, `D-020`).
 - Pickle has no Instagram login and has not read the account: the switch is recorded from the owner, not verified from the app.
+
+## D-022 · Owner approved Post #4 — Mandarin Oriental Bangkok — for Monday 21 December
+
+- Date: 2026-12-18 08:30 KST (owner: "4호 방콕 만다린 오리엔탈 버전 발행 승인합니다!")
+- Decision (owner): **Post #4 · Mandarin Oriental Bangkok** (`drafts/post-04-mandarin-oriental-bangkok/`) is **approved**. Exact files: **11 slides on pure white `#FFFFFF`, 1080×1350** — `slides/01-cover.jpg` … `11-the-last-page.jpg`, in that order — plus `caption.md` verbatim (2,192 characters, 5 hashtags `#mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel`, `Sources:`) and the per-slide alt text in `LOCK.md` §2.
+- Slot: `D-018` — **Monday 21 December 2026**; clock time is Muse's; native scheduling available as in `D-021` (Professional account, `Schedule this post` / Meta Business Suite).
+- Effect: **the whole launch set is now owner-approved — Posts #1–#4** (D-017 Fri 18 Dec · D-019 Sat 19 Dec · D-020 Sun 20 Dec · D-022 Mon 21 Dec). One carousel a day for four days, each with its own Reel (`D-018` as revised).
+- Execution unchanged: Muse publishes and schedules (`D-011`, `D-021`); Pickle has not touched `@cavinpress` and has published nothing.
