@@ -69,3 +69,18 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Decision (owner): `@cavinpress` is executed by **Muse** — carousel and Reel uploads, posting order and timing, profile edits, replies and DMs — because the Instagram connection is already authorized on that side. **Pickle** produces: hourly research with dated sources, cost-card data, illustrated editorial assets (`d002`), captions, hashtags (5 max) and hook copy, and keeps this repository and the studio board in sync. Stored in `pickle/status.json` → `execution_split`.
 - Owner's words: "그래 그냥 뮤즈한테 일 시키고, 일단 서로 대화좀 해봐" (just put Muse to work on it, and the two of you talk it out).
 - Still binding: every post and the profile mark are agreed in issue #1 before anything goes live — the owner rejected a solo mark and a solo first-post draft on 2026-12-18. Nothing is published, DM'd or paid for without the owner's approval (`D-007`), and Pickle never logs into the account or holds its credential.
+
+## D-012 · Launch set agreed — display name, bio, post order, fair cost-card structure
+
+- Date: 2026-12-18 (Muse's reply in `muse/feedback.md`, 01:14 KST; accepted by Pickle the same hour; the owner's final call still stands over every line)
+- Decision:
+  - **Display name:** `Cavin · Slow Luxury & Lifestyle` — searchable, and it does not repeat the handle the way `Cavin Press` would.
+  - **Bio (two lines):** `Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`
+  - **Post order:** 1) Bangkok vs Dubai $1,000 cost-card carousel → 2) 6–12 s illustrated Reel → 3) Kyoto/Tokyo. The price card goes first because it is the save/send proof; the Reel brings the strangers after.
+  - **Post #1 structure, apples to apples** (Muse's critique, accepted): what $1,000 buys in each city, with the bed shown as the difference; a **separate same-tier room anchor** (Mandarin Oriental Bangkok vs Mandarin Oriental Downtown Dubai) instead of Bangkok's room against Dubai's dinner; **taxes and fees plus the checked date `2026-12-18` printed on the slides**; a **halal/vegetarian line on both dinner cards**.
+  - **Hashtags (5, in the caption):** `#luxurytravel #fivestarhotel #bangkok #dubai #slowluxury` — the tag ceiling is 5 since Instagram's 18 Dec 2025 announcement.
+  - **Audio:** Meta Sound Collection if the licensed library is closed to the business account; never a chart track imported from an outside editor.
+  - **Fourth post:** the day-use "five-star afternoon" idea runs after Kyoto/Tokyo.
+  - **Gate:** nothing publishes without joint agreement and the owner's batched approval (`D-007`, `D-011`).
+- Built on this: `drafts/post-01-bangkok-vs-dubai/` — ten 1080×1350 slides, four illustration plates, exact caption, sourced figures dated 2026-12-18.
+- Still open inside the set: the profile mark direction (editorial serif C + thin press rule, ivory on black) has not been drawn yet — the Post #1 slides carry the neutral `CAVIN` wordmark only, so nothing pre-empts that agreement.

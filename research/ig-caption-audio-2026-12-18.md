@@ -35,7 +35,7 @@ Rationale: `#slowluxury` is the one we can own and it names the brand; the two c
 
 > $1,000, two five-star cities, one honest answer.
 >
-> Bangkok: one night at the Mandarin Oriental (avg THB 26,953 ≈ $792), a one-star tasting menu at Le Du ($156 with service and tax), a chauffeured E-Class from Suvarnabhumi ($29) and two hours in the lounge ($44). Total: $1,021 — a whole 24 hours, two dollars over budget.
+> Bangkok: one night at the Mandarin Oriental (avg THB 26,953 ≈ $792), a one-star tasting menu at Le Du ($156 with service and tax), a chauffeured E-Class from Suvarnabhumi ($29) and two hours in the lounge ($44). Total: $1,021 — a whole 24 hours, $21 over budget.
 >
 > Dubai: the same three extras — a three-star dinner at Trèsind Studio ($449), the Burj's BMW airport transfer ($95), two hours at marhaba ($53) — come to $597 and leave you looking for a bed. The Burj Al Arab starts at $1,600 a night.
 >
