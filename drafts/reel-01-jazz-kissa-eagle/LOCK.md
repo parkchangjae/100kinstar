@@ -1,6 +1,6 @@
 # Reel 01 · LOCK — Jazz Kissa Eagle, Yotsuya, Tokyo
 
-**Prepared by:** Pickle · **2026-12-18 08:50 KST** · **Status: DRAFT — owner approval required — nothing published, nothing scheduled.**
+**Prepared by:** Pickle · **2026-12-18 08:45 KST** · **Status: DRAFT — owner approval required — nothing published, nothing scheduled.**
 **Format:** moving-magazine Reel (`D-018` as revised: one carousel + one reel a day). It pairs with **Post #1 · Jazz Kissa Eagle** (`D-017`), the carousel that goes out the same day, Fri 18 Dec 2026.
 **Rules applied:** `D-006` English, `D-007` organic / accurate / no misleading claims, `D-011` Muse publishes and Pickle never touches `@cavinpress`, `d002` illustration only, `d003` Cavin never claims a visit.
 
@@ -10,7 +10,7 @@
 
 | What | Where | Note |
 | --- | --- | --- |
-| The Reel, upload-ready | `reel-01-jazz-kissa-eagle.mp4` | 1080×1920, 30 fps, 9.6 s, H.264, **silent** — 3.1 MB |
+| The Reel, upload-ready | `reel-01-jazz-kissa-eagle.mp4` | 1080×1920, 30 fps, 9.6 s, H.264, **silent** — 3.0 MB |
 | One-page review sheet | `preview-sheet.jpg` | five beats, frames pulled back out of the encoded MP4 |
 | Source of truth for every word, figure and camera move | `build_reel.py` | re-run to re-render the whole film |
 | Review-sheet builder | `make_preview.py` | re-extracts frames from the MP4 and rebuilds the sheet |
@@ -30,7 +30,7 @@
 | Picture | **1080 × 1920 (9:16)**, `yuv420p`, BT.709, TV range |
 | Frame rate / duration | **30 fps** constant · **9.60 s** · 288 frames |
 | Audio | **none — there is no audio stream in the file** (see §4) |
-| Size / bitrate | 3.1 MB · ≈ 2.8 Mbps (CRF 16, `-preset slow`) |
+| Size / bitrate | 3,133,724 bytes (3.0 MB) · ≈ 2.6 Mbps (CRF 16, `-preset slow`) |
 | Fast start | yes (`+faststart`, so it starts streaming immediately) |
 
 Checks run: full-file decode without errors; consecutive-frame difference shows motion only, with exactly four spikes — the four intended hard cuts at 1.90 s, 3.70 s, 5.60 s, 7.30 s.
@@ -49,7 +49,7 @@ Checks run: full-file decode without errors; consecutive-frame difference shows 
 
 Running head on every frame: `CAVIN` left, `REEL 01 · JAZZ KISSA EAGLE` right, hairline under it.
 
-**Safe zones (Instagram Reels, 1080×1920):** the top ≈ 250 px carries the Reels header and the status bar; the bottom ≈ 450 px carries the caption, username, audio line and the action buttons. **All type is kept inside y = 258 … 1460**, and the side margin is 108 px (10 % of the width) — nothing important can be covered by the UI. The illustration plate sits between y = 344 and y = 1092.
+**Safe zones (Instagram Reels, 1080×1920):** the top ≈ 250 px carries the Reels header and the status bar; the bottom ≈ 450 px carries the caption, username, audio line and the action buttons. **Measured on the finished file, all ink sits between y = 264 and y = 1444**, with a side margin of 108 px (10 % of the width) — nothing important can be covered by the UI. The illustration plate sits between y = 340 and y = 1072.
 
 **Cover frame:** the first frame (the stairway plate with `1967 · Yotsuya, Tokyo`) is the right cover — it is what Instagram picks by default, and it matches the carousel's cover.
 

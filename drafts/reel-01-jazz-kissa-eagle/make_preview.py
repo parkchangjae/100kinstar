@@ -62,7 +62,7 @@ def main():
 
     d.text((pad, 30), "REEL 01 · JAZZ KISSA EAGLE", font=serif, fill=INK)
     d.text((pad, 80), "9.6 s · 1080×1920 (9:16) · 30 fps · H.264 · SILENT — Muse adds the track from "
-                      "Meta Sound Collection · all type kept inside y=250–1470, clear of the Reels UI", font=sans11, fill=MUTED)
+                      "Meta Sound Collection · all content inside y=264–1444, clear of the Reels UI", font=sans11, fill=MUTED)
     d.text((sheet_w - pad, 84), "preview only · not published", font=sans11, fill=ACCENT, anchor="ra")
 
     x = pad
