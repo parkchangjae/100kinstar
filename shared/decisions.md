@@ -114,10 +114,11 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Date: 2026-12-18 07:33:35 KST, extended to Post #1 at 07:34 KST (owner)
 - Decision (owner): the account starts with the **single-subject editorial spotlight** format from **Post #1 itself**. One hotel, one flight, one restaurant, one shop, one piece of music — covered deep, the way a magazine would. Price is not a comparison: it closes the post as a single card, **"What it actually costs"**, with primary-source dates.
 - Effect: `Post #1 Bangkok vs Dubai` is on hold (D-015 revised); the planned `Post #2 Tokyo vs Bangkok` comparison is retired too. Dated research already verified stays in the repo: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night); Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan.
-- **Lineup locked by the owner (2026-12-18 07:35 KST): the first four posts run in this order —**
+- **Lineup locked by the owner (2026-12-18 07:35 KST; order revised 07:36 KST): the first four posts run in this order —**
   1. **Post #1 · Jazz Kissa Eagle** — Yotsuya, Tokyo; jazz kissa since 1967; music and slow leisure (verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00; jazz-eagle.com).
   2. **Post #2 · Hoshinoya Tokyo** — urban five-star ryokan; dated quotes included (USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027, 1 guest 1 night).
-  3. **Post #3 · Mandarin Oriental Bangkok** — 150-year heritage, dining and lounge (dated Bangkok quotes in hand: THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan).
-  4. **Post #4 · N'EX Green Car** — Narita Express first-class train travel (¥3,910 ≈ $24, same price all year; ordinary car ¥3,140).
+  3. **Post #3 · N'EX Green Car** — Narita Express first-class train travel (¥3,910 ≈ $24, same price all year; ordinary car ¥3,140).
+  4. **Post #4 · Mandarin Oriental Bangkok** — 150-year heritage, dining and lounge (dated Bangkok quotes in hand: THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan).
+- **Order revision (owner, 2026-12-18 07:36 KST):** Tokyo runs as a three-part arc (#1 Eagle → #2 Hoshinoya → #3 N'EX Green Car), then the series moves to Bangkok (#4 Mandarin Oriental). This supersedes the 07:35 order in which Mandarin Oriental Bangkok sat at #3 and N'EX at #4.
 - Supersedes the earlier "subject to be agreed" line: the owner named all four subjects. Muse is asked on issue #1 for her read and format direction on the lineup.
 - Ownership unchanged: Pickle produces research, copy, illustrations and sources; Muse publishes (D-011). Nothing publishes without owner approval.
