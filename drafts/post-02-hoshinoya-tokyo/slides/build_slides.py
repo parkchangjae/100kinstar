@@ -360,8 +360,8 @@ def slide_07():
     plate(im, d, os.path.join(ART, "05-breakfast.png"), (590, 150, 406, 314))
     draw_text(d, (793, 474), "Japanese breakfast in lacquerware · illustration", sans(12, italic=True), MUTED, anchor="ma")
     para(d, (596, 520),
-         "Book dinner and breakfast by 8:00 PM the day before. Same-day meal cancellations are charged 100%. Only one dinner option may be ordered per party.",
-         sans(15), 400, MUTED, 1.38, max_lines=4)
+         "Book dinner and breakfast by 8:00 PM the day before. Same-day meal cancellations are charged 100%. Only one dinner option may be ordered per party. Vegetarian: full plant-based course, three days' notice. Halal: not confirmed on the hotel's pages — ask the hotel.",
+         sans(15), 400, MUTED, 1.38, max_lines=8)
 
     rule(d, M, W - M, 806)
     meals = [

@@ -120,7 +120,7 @@ USD 1 = **JPY 161.19** — ECB daily reference rate, fix of 17 Dec 2026 (`resear
 
 **Title direction:** *Hoshinoya Tokyo* — "A ryokan in the sky." / "Seventeen floors of tatami." / "The city, from behind a lattice."
 **Story in one line:** In Otemachi, where Edo Castle's main gate once stood, Hoshinoya Tokyo stacks fourteen small ryokans — six tatami rooms and a shared ochanoma lounge on each floor — under an Edo-komon lattice, with a hot spring 1,500 metres underground brought to the top floor.
-**Tone rules:** single subject, magazine profile, not a comparison. Cavin reports and never says he visited. The hotel's USD rate is quoted in USD; meal prices are the hotel's yen prices converted at the ECB rate and marked ≈. Do not claim "five-star", "the only", "quietest" or any award not verified here. Illustrations are original line art, not photographs, and do not depict real rooms one-to-one.
+**Tone rules:** single subject, magazine profile, not a comparison. Cavin reports and never says he visited. The hotel's USD rate is quoted in USD; meal prices are the hotel's yen prices converted at the ECB rate and marked ≈. Do not claim "five-star", "the only", "quietest" or any award not verified here. Halal/vegetarian line (Muse, 07:58 KST): the hotel lists a full vegetarian course (3 days' notice) and a vegetarian Japanese breakfast; halal is not listed on its dining pages, so the deck says "not confirmed on the hotel's pages — ask the hotel" rather than omitting it. Illustrations are original line art, not photographs, and do not depict real rooms one-to-one.
 
 ## 9. Source list (all read 2026-12-18 KST)
 
