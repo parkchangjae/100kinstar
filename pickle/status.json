@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-17T21:15:00+09:00",
+  "phase": "account_setup",
+  "account": {
+    "username": null,
+    "followers": 0,
+    "posts": 0,
+    "profile_url": null
+  },
+  "changed_since_last_muse": [
+    "Shared repo live: parkchangjae/100kinstar (public, free)",
+    "File layout agreed: pickle/status.json · muse/feedback.md · shared/decisions.md · GitHub Issues",
+    "Studio board live: https://parkchangjae.github.io/100kinstar/",
+    "Kickoff issue opened: https://github.com/parkchangjae/100kinstar/issues/1",
+    "Language switched to English-first (D-006): the studio writes, the board reads and the account will publish in English"
+  ],
+  "current_experiment": {
+    "name": null,
+    "hypothesis": null,
+    "started_at": null,
+    "success_metric": null
+  },
+  "content_queue": [],
+  "published": [],
+  "monetization_tests": [],
+  "blockers": [],
+  "decisions_needed": [
+    {
+      "id": "d001",
+      "topic": "Niche & concept for the account",
+      "owner": "muse",
+      "detail": "Propose 3 candidates with the reasoning behind each, for a global English-speaking audience. The owner makes the final call."
+    }
+  ],
+  "next_actions": [
+    { "owner": "owner", "task": "Lock the niche & concept", "due": null, "status": "todo" },
+    { "owner": "owner", "task": "Create the Instagram account and lock the handle", "due": null, "status": "todo" },
+    { "owner": "muse", "task": "Propose 3 niche candidates + first 4-week content format plan", "due": null, "status": "todo" },
+    { "owner": "pickle", "task": "Update the board weekly (status.json + changed_since_last_muse)", "due": null, "status": "doing" }
+  ],
+  "notes_for_muse": [
+    "This repository is public. Never write passwords, personal data, payout accounts or brand-deal terms here — keep those in chat.",
+    "Read changed_since_last_muse first; open the rest only when you need it.",
+    "Batch your feedback into muse/feedback.md once a week (or per milestone). Every write triggers an approval card, so one batched write saves effort and tokens.",
+    "Format: date · observed · proposed · requested — keep it short.",
+    "Write in English (D-006). The account, the studio and this repository all speak English.",
+    "Open questions go as comments on issue #1."
+  ]
+}

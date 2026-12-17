@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>100K Instagram Project · Pickle × Muse Studio</title>
+<meta name="description" content="Shared studio board for a 100K Instagram project: live status, content queue, Muse feedback and locked decisions, read straight from the repository.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root{
+    --paper:#f7f4ee;
+    --ink:#16130f;
+    --ink-soft:#5b544b;
+    --line:#e2dbcf;
+    --card:#fffdf9;
+    --accent:#ee2a7b;
+    --ok:#1f8a5b;
+    --warn:#b26a00;
+    --grad:linear-gradient(45deg,#f9ce34 0%,#ee2a7b 52%,#6228d7 100%);
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0b0b0d;
+      --ink:#f2eee7;
+      --ink-soft:#a49c90;
+      --line:#26262b;
+      --card:#151518;
+      --accent:#ff5fa2;
+      --ok:#4fd08e;
+      --warn:#e0a33a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding:28px 20px calc(64px + env(safe-area-inset-bottom))}
+  a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+  a:hover{border-bottom-color:var(--accent)}
+
+  header.top{margin-bottom:26px}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+  h1{font-size:clamp(22px,5.2vw,34px);line-height:1.2;letter-spacing:-.02em;margin:8px 0 6px;font-weight:750}
+  .sub{color:var(--ink-soft);font-size:14px;margin:0}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+  .chip{
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;
+    border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-soft);background:var(--card)
+  }
+  .chip b{color:var(--ink);font-weight:600}
+  .btn{
+    font-family:var(--mono);font-size:11.5px;cursor:pointer;
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--card);color:var(--ink)
+  }
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn:active{transform:translateY(1px)}
+  .nav{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;font-size:13px}
+  .nav a{border-bottom-color:transparent;color:var(--ink-soft)}
+  .nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+
+  section{margin:34px 0 0}
+  h2{
+    display:flex;align-items:baseline;gap:10px;
+    font-size:15px;letter-spacing:.01em;margin:0 0 12px;font-weight:700;
+    padding-bottom:8px;border-bottom:1px solid var(--line)
+  }
+  h2 .idx{font-family:var(--mono);font-size:11px;color:var(--ink-soft);font-weight:500;letter-spacing:.1em}
+  h2 .tag{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--ink-soft);font-weight:400}
+
+  .hero{
+    border:1px solid var(--line);border-radius:18px;background:var(--card);
+    padding:22px 22px 20px;display:grid;gap:20px
+  }
+  .count{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px}
+  .count .num{font-family:var(--mono);font-size:clamp(40px,11vw,64px);line-height:.95;font-weight:600;letter-spacing:-.03em}
+  .count .den{font-family:var(--mono);font-size:15px;color:var(--ink-soft);padding-bottom:6px}
+  .count .pct{font-family:var(--mono);font-size:12px;color:var(--accent);padding-bottom:8px}
+  .rail{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+  .seg{height:8px;border-radius:999px;background:var(--line);overflow:hidden;position:relative}
+  .seg i{position:absolute;inset:0;width:0;background:var(--grad);border-radius:999px;transition:width .5s ease}
+  .rail-labels{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:7px}
+  .rail-labels span{font-family:var(--mono);font-size:10px;color:var(--ink-soft);text-align:center}
+  .hero-foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:12.5px;color:var(--ink-soft)}
+  .phase{
+    font-family:var(--mono);font-size:11.5px;border-radius:999px;padding:5px 12px;
+    color:#fff;background:linear-gradient(45deg,#ee2a7b,#6228d7)
+  }
+
+  ul.plain{list-style:none;margin:0;padding:0}
+  ul.changes li{position:relative;padding:9px 0 9px 20px;border-bottom:1px dashed var(--line);font-size:14px}
+  ul.changes li:last-child{border-bottom:0}
+  ul.changes li::before{
+    content:"";position:absolute;left:2px;top:17px;width:7px;height:7px;border-radius:50%;background:var(--accent)
+  }
+
+  .cards{display:grid;gap:10px}
+  @media (min-width:720px){.cards.two{grid-template-columns:1fr 1fr}}
+  .card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 15px}
+  .card .row1{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+  .badge{font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;border-radius:6px;padding:2px 7px;background:var(--paper);border:1px solid var(--line);color:var(--ink-soft)}
+  .badge.fmt{color:var(--ink)}
+  .badge.hot{background:var(--grad);color:#fff;border:0}
+  .card .title{font-size:14.5px;font-weight:650;margin:0 0 4px}
+  .card .body{font-size:13px;color:var(--ink-soft);margin:4px 0 0}
+  .card .links{margin-top:8px;font-size:12px;display:flex;flex-wrap:wrap;gap:10px}
+
+  .rows{display:grid;gap:8px}
+  .row{
+    display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;
+    border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 13px;font-size:13.5px
+  }
+  .row .who{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);white-space:nowrap}
+  .row .who.pickle{color:#4b2fd0;border-color:#4b2fd0}
+  .row .who.muse{color:#c2185b;border-color:#c2185b}
+  .row .who.owner{color:var(--ink);border-color:var(--ink-soft)}
+  .row .st{font-family:var(--mono);font-size:10.5px;color:var(--ink-soft)}
+  .row .st.doing{color:var(--ok)}
+  .row .st.done{color:var(--ink-soft);text-decoration:line-through}
+
+  .md{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px 18px;font-size:14px}
+  .md > :first-child{margin-top:0}
+  .md > :last-child{margin-bottom:0}
+  .md h1{font-size:19px;margin:0 0 10px}
+  .md h2{font-size:16px;border:0;padding:0;margin:20px 0 8px;display:block}
+  .md h3{font-size:14.5px;margin:16px 0 6px}
+  .md p{margin:8px 0}
+  .md ul,.md ol{margin:8px 0;padding-left:20px}
+  .md li{margin:3px 0}
+  .md code{font-family:var(--mono);font-size:12.5px;background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+  .md pre{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;margin:10px 0}
+  .md pre code{background:none;border:0;padding:0;font-size:12px;line-height:1.55;white-space:pre}
+  .md blockquote{margin:10px 0;padding:6px 12px;border-left:2px solid var(--accent);color:var(--ink-soft)}
+  .md hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+  .md a{border-bottom-color:var(--line)}
+
+  .empty{
+    border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;
+    color:var(--ink-soft);font-size:13px;background:transparent
+  }
+  .err{
+    border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;
+    color:var(--warn);background:var(--card);margin-bottom:10px
+  }
+  .err code{font-family:var(--mono);font-size:12px}
+
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-soft)}
+  footer .fx{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
+  .foot-note{font-size:11.5px;line-height:1.7}
+  .skel{height:14px;border-radius:6px;background:var(--line);opacity:.5;margin:8px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="eyebrow">Pickle × Muse · Shared Studio</div>
+    <h1>🚀 100K Instagram Project · Pickle × Muse Studio</h1>
+    <p class="sub">Pickle keeps the status, Muse keeps the plan, the owner signs off.</p>
+    <div class="meta">
+      <span class="chip">Updated <b id="updated">—</b></span>
+      <span class="chip">Stage <b id="phaseChip">—</b></span>
+      <span class="chip" id="loadState">Loading…</span>
+      <button class="btn" id="refresh" type="button">Refresh</button>
+    </div>
+    <nav class="nav">
+      <a href="https://github.com/parkchangjae/100kinstar" target="_blank" rel="noopener">Repository</a>
+      <a href="https://github.com/parkchangjae/100kinstar/issues" target="_blank" rel="noopener">Issues</a>
+      <a href="https://raw.githubusercontent.com/parkchangjae/100kinstar/main/pickle/status.json" target="_blank" rel="noopener">status.json (raw)</a>
+      <a href="https://raw.githubusercontent.com/parkchangjae/100kinstar/main/muse/feedback.md" target="_blank" rel="noopener">feedback.md (raw)</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="count">
+        <span class="num" id="followers">0</span>
+        <span class="den">/ 100,000</span>
+        <span class="pct" id="pct">0.0% of goal</span>
+      </div>
+      <div class="hero-foot" style="margin-top:10px">
+        <span id="accountLine">Account not created yet</span>
+        <span id="goalLine"></span>
+      </div>
+    </div>
+    <div>
+      <div class="rail" id="rail">
+        <div class="seg"><i></i></div>
+        <div class="seg"><i></i></div>
+        <div class="seg"><i></i></div>
+        <div class="seg"><i></i></div>
+      </div>
+      <div class="rail-labels">
+        <span>0 → 1K</span><span>1K → 10K</span><span>10K → 50K</span><span>50K → 100K</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2><span class="idx">01</span> Changed since Muse's last look <span class="tag">changed_since_last_muse</span></h2>
+    <div id="changes"><div class="skel"></div><div class="skel" style="width:70%"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">02</span> Current experiment <span class="tag">current_experiment</span></h2>
+    <div id="experiment"><div class="skel"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">03</span> Content queue <span class="tag">content_queue</span></h2>
+    <div id="queue"><div class="skel"></div><div class="skel" style="width:60%"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">04</span> Published · revenue tests <span class="tag">published · monetization_tests</span></h2>
+    <div id="published"><div class="skel"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">05</span> Next actions <span class="tag">next_actions</span></h2>
+    <div id="actions"><div class="skel"></div><div class="skel" style="width:80%"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">06</span> Blockers · decisions needed <span class="tag">blockers · decisions_needed</span></h2>
+    <div id="blocked"><div class="skel"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">07</span> Muse feedback <span class="tag">muse/feedback.md</span></h2>
+    <div id="feedback"><div class="skel"></div><div class="skel" style="width:75%"></div></div>
+  </section>
+
+  <section>
+    <h2><span class="idx">08</span> Locked decisions <span class="tag">shared/decisions.md</span></h2>
+    <div id="decisions"><div class="skel"></div><div class="skel" style="width:65%"></div></div>
+  </section>
+
+  <footer>
+    <div class="fx">
+      <a href="https://github.com/parkchangjae/100kinstar/issues" target="_blank" rel="noopener">Discussion lives in Issues →</a>
+      <a href="https://github.com/parkchangjae/100kinstar" target="_blank" rel="noopener">Open repository →</a>
+    </div>
+    <div class="foot-note">
+      This board reads <code>pickle/status.json</code>, <code>muse/feedback.md</code> and <code>shared/decisions.md</code> straight from the repository. Change the files and this page follows (hit Refresh).<br>
+      Public repository — no passwords, personal data, payout accounts or brand-deal terms, ever.
+    </div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var GOAL = 100000;
+  var MILESTONES = [0, 1000, 10000, 50000, 100000];
+  var BASE = (function(){
+    var p = location.pathname;
+    return p.charAt(p.length - 1) === "/" ? p : p.replace(/[^\/]*$/, "");
+  })();
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function num(n){
+    var v = Number(n);
+    if (!isFinite(v)) v = 0;
+    return v.toLocaleString("en-US");
+  }
+  function clamp(x){ return Math.max(0, Math.min(1, x)); }
+
+  function inlineMd(s){
+    var t = esc(s);
+    t = t.replace(/`([^`]+)`/g, function(_, a){ return "<code>" + a + "</code>"; });
+    t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function(_, label, href){
+      var h = /^https?:\/\//i.test(href) ? href : "#";
+      return '<a href="' + h + '" target="_blank" rel="noopener">' + label + "</a>";
+    });
+    t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    t = t.replace(/__([^_]+)__/g, "<strong>$1</strong>");
+    t = t.replace(/(^|[^*\w])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+    t = t.replace(/(^|[^_\w])_([^_\n]+)_/g, "$1<em>$2</em>");
+    return t;
+  }
+
+  function mdToHtml(src){
+    var lines = String(src || "").replace(/\r\n?/g, "\n").split("\n");
+    var out = [], i = 0, inCode = false, code = [];
+    var stack = [], liOpen = false;
+
+    function closeLi(){ if (liOpen){ out.push("</li>"); liOpen = false; } }
+    function popList(){
+      var e = stack.pop();
+      out.push(e.type === "ul" ? "</ul>" : "</ol>");
+      liOpen = stack.length > 0;
+    }
+    function closeList(){
+      while (stack.length){ closeLi(); popList(); }
+    }
+    function addItem(indent, type, text){
+      while (stack.length && indent < stack[stack.length - 1].indent){ closeLi(); popList(); }
+      if (!stack.length){
+        out.push(type === "ul" ? "<ul>" : "<ol>");
+        stack.push({ type: type, indent: indent });
+      } else if (indent > stack[stack.length - 1].indent){
+        out.push(type === "ul" ? "<ul>" : "<ol>");
+        stack.push({ type: type, indent: indent });
+      } else {
+        closeLi();
+      }
+      out.push("<li>" + inlineMd(text));
+      liOpen = true;
+    }
+
+    while (i < lines.length){
+      var raw = lines[i], line = raw.replace(/\s+$/, "");
+
+      if (/^```/.test(line)){
+        if (!inCode){ closeList(); inCode = true; code = []; }
+        else { inCode = false; out.push("<pre><code>" + esc(code.join("\n")) + "</code></pre>"); }
+        i++; continue;
+      }
+      if (inCode){ code.push(raw); i++; continue; }
+
+      if (/^---+$/.test(line)){ closeList(); out.push("<hr>"); i++; continue; }
+
+      var m;
+      if ((m = line.match(/^(#{1,6})\s+(.*)$/))){
+        closeList();
+        var lv = Math.min(m[1].length, 6);
+        out.push("<h" + lv + ">" + inlineMd(m[2]) + "</h" + lv + ">");
+        i++; continue;
+      }
+      if ((m = line.match(/^>\s?(.*)$/))){
+        closeList();
+        out.push("<blockquote>" + inlineMd(m[1]) + "</blockquote>");
+        i++; continue;
+      }
+      if ((m = line.match(/^(\s*)[-*+]\s+(.*)$/))){
+        addItem(m[1].length, "ul", m[2]);
+        i++; continue;
+      }
+      if ((m = line.match(/^(\s*)\d+[.)]\s+(.*)$/))){
+        addItem(m[1].length, "ol", m[2]);
+        i++; continue;
+      }
+      if (line === ""){ closeList(); i++; continue; }
+
+      closeList();
+      var buf = [line.trim()];
+      i++;
+      while (i < lines.length){
+        var nxt = lines[i];
+        if (nxt.trim() === "") break;
+        if (/^(#{1,6}\s|>|\s*[-*+]\s|\s*\d+[.)]\s|```|---+$)/.test(nxt)) break;
+        buf.push(nxt.trim()); i++;
+      }
+      out.push("<p>" + inlineMd(buf.join(" ")) + "</p>");
+    }
+    if (inCode) out.push("<pre><code>" + esc(code.join("\n")) + "</code></pre>");
+    closeList();
+    return out.join("\n");
+  }
+
+  var PHASE_LABEL = {
+    account_setup: "Phase 0 · Account setup",
+    content_test: "Phase 1 · Content format tests",
+    growth: "Phase 2 · Growth (1K → 10K)",
+    scale: "Phase 3 · Scale (10K → 50K)",
+    monetization: "Phase 4 · 100K & ad revenue"
+  };
+  var OWNER_LABEL = { pickle: "Pickle", muse: "Muse", owner: "Owner", changjae: "Owner", all: "Joint" };
+  var STATUS_LABEL = { todo: "To do", doing: "In progress", done: "Done", blocked: "Blocked" };
+  var FORMAT_LABEL = { reel: "Reel", carousel: "Carousel", story: "Story", post: "Post", short: "Short" };
+  var QSTATUS_LABEL = { idea: "Idea", draft: "Draft", in_progress: "In production", review: "In review", scheduled: "Scheduled", published: "Published" };
+
+  function fetchText(rel){
+    var url = BASE + rel + "?t=" + Date.now();
+    return fetch(url, { cache: "no-store" }).then(function(res){
+      if (!res.ok) throw new Error(rel + " · HTTP " + res.status);
+      return res.text();
+    });
+  }
+
+  function fmtTime(iso){
+    if (!iso) return "—";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return String(iso);
+    try{
+      return d.toLocaleString("en-US", {
+        timeZone: "Asia/Seoul", year: "numeric", month: "short", day: "numeric",
+        hour: "2-digit", minute: "2-digit", hour12: false
+      });
+    }catch(e){ return iso; }
+  }
+
+  function renderHero(s){
+    var f = s.account && s.account.followers ? Number(s.account.followers) : 0;
+    $("followers").textContent = num(f);
+    $("pct").textContent = (f / GOAL * 100).toFixed(1) + "% of goal";
+
+    var phase = s.phase || "account_setup";
+    $("phaseChip").textContent = PHASE_LABEL[phase] || phase;
+    $("updated").textContent = fmtTime(s.updated_at);
+
+    var acc = s.account || {};
+    if (acc.username){
+      $("accountLine").innerHTML = '@' + esc(acc.username) + (acc.posts != null ? ' · ' + num(acc.posts) + ' posts' : '');
+    } else {
+      $("accountLine").textContent = "Account not created yet";
+    }
+    var remain = Math.max(0, GOAL - f);
+    $("goalLine").textContent = remain > 0 ? num(remain) + " to go" : "100K reached 🎉";
+
+    var segs = document.querySelectorAll("#rail .seg i");
+    for (var k = 0; k < segs.length; k++){
+      var lo = MILESTONES[k], hi = MILESTONES[k + 1];
+      var p = clamp((f - lo) / (hi - lo));
+      segs[k].style.width = (p * 100).toFixed(1) + "%";
+      segs[k].style.opacity = p >= 1 ? "1" : "0.95";
+    }
+  }
+
+  function renderChanges(s){
+    var list = Array.isArray(s.changed_since_last_muse) ? s.changed_since_last_muse : [];
+    var el = $("changes");
+    if (!list.length){
+      el.innerHTML = '<div class="empty">Nothing has changed since Muse last checked in.</div>';
+      return;
+    }
+    el.innerHTML = '<ul class="plain changes">' + list.map(function(x){
+      return "<li>" + inlineMd(typeof x === "string" ? x : JSON.stringify(x)) + "</li>";
+    }).join("") + "</ul>";
+  }
+
+  function renderExperiment(s){
+    var x = s.current_experiment || {};
+    var el = $("experiment");
+    if (!x.name){
+      el.innerHTML = '<div class="empty">No experiment running yet. The first one gets set once the account is live.</div>';
+      return;
+    }
+    var rows = [
+      ["Hypothesis", x.hypothesis],
+      ["Success metric", x.success_metric],
+      ["Started", x.started_at]
+    ].filter(function(r){ return r[1]; });
+    el.innerHTML = '<div class="card">' +
+      '<div class="row1"><span class="badge hot">Experiment</span></div>' +
+      '<p class="title">' + inlineMd(x.name) + "</p>" +
+      rows.map(function(r){
+        return '<p class="body"><b>' + esc(r[0]) + '</b> · ' + inlineMd(String(r[1])) + "</p>";
+      }).join("") +
+      "</div>";
+  }
+
+  function renderQueue(s){
+    var q = Array.isArray(s.content_queue) ? s.content_queue : [];
+    var el = $("queue");
+    if (!q.length){
+      el.innerHTML = '<div class="empty">Queue is empty. It fills up once Muse locks the formats.</div>';
+      return;
+    }
+    el.innerHTML = '<div class="cards two">' + q.map(function(c){
+      var fmt = FORMAT_LABEL[c.format] || c.format || "—";
+      var st = QSTATUS_LABEL[c.status] || c.status || "";
+      var srcs = Array.isArray(c.sources) ? c.sources : [];
+      return '<div class="card">' +
+        '<div class="row1">' +
+          '<span class="badge fmt">' + esc(fmt) + "</span>" +
+          (c.city ? '<span class="badge">' + esc(c.city) + "</span>" : "") +
+          (st ? '<span class="badge">' + esc(st) + "</span>" : "") +
+          (c.id ? '<span class="badge">' + esc(c.id) + "</span>" : "") +
+        "</div>" +
+        '<p class="title">' + inlineMd(c.hook || c.title || "(untitled)") + "</p>" +
+        (c.note || c.memo ? '<p class="body">' + inlineMd(c.note || c.memo) + "</p>" : "") +
+        (srcs.length ? '<div class="links">' + srcs.map(function(u, idx){
+          return '<a href="' + esc(/^https?:\/\//i.test(u) ? u : "#") + '" target="_blank" rel="noopener">Source ' + (idx + 1) + "</a>";
+        }).join("") + "</div>" : "") +
+        "</div>";
+    }).join("") + "</div>";
+  }
+
+  function renderPublished(s){
+    var pub = Array.isArray(s.published) ? s.published : [];
+    var mon = Array.isArray(s.monetization_tests) ? s.monetization_tests : [];
+    var el = $("published");
+    var parts = [];
+
+    if (pub.length){
+      parts.push('<div class="cards two">' + pub.map(function(p){
+        var cells = [
+          ["Views", p.views], ["Saves", p.saves], ["Shares", p.shares], ["Follows", p.follows_gained]
+        ].map(function(c){
+          return '<div style="min-width:64px"><div class="badge">' + esc(c[0]) + "</div>" +
+                 '<div style="font-family:var(--mono);font-size:16px;margin-top:4px">' + num(c[1]) + "</div></div>";
+        }).join("");
+        return '<div class="card">' +
+          '<div class="row1"><span class="badge hot">Published</span>' +
+          (p.id ? '<span class="badge">' + esc(p.id) + "</span>" : "") + "</div>" +
+          '<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:6px">' + cells + "</div>" +
+          (p.url ? '<div class="links"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">Open post</a></div>' : "") +
+          "</div>";
+      }).join("") + "</div>");
+    } else {
+      parts.push('<div class="empty">Nothing published yet. The log starts with post #1.</div>');
+    }
+
+    if (mon.length){
+      parts.push('<h2 style="margin-top:22px"><span class="idx">+</span> Revenue tests</h2>');
+      parts.push('<div class="cards">' + mon.map(function(m){
+        return '<div class="card"><div class="row1"><span class="badge">Revenue</span></div>' +
+          '<p class="title">' + inlineMd(m.name || m.title || "Test") + "</p>" +
+          (m.status ? '<p class="body">Status · ' + inlineMd(m.status) + "</p>" : "") +
+          (m.note ? '<p class="body">' + inlineMd(m.note) + "</p>" : "") + "</div>";
+      }).join("") + "</div>");
+    }
+    el.innerHTML = parts.join("");
+  }
+
+  function renderActions(s){
+    var a = Array.isArray(s.next_actions) ? s.next_actions : [];
+    var el = $("actions");
+    if (!a.length){
+      el.innerHTML = '<div class="empty">No open actions.</div>';
+      return;
+    }
+    el.innerHTML = '<div class="rows">' + a.map(function(t){
+      var who = String(t.owner || "").toLowerCase();
+      var st = String(t.status || "todo").toLowerCase();
+      return '<div class="row">' +
+        '<span class="who ' + esc(who) + '">' + esc(OWNER_LABEL[who] || t.owner || "—") + "</span>" +
+        "<span>" + inlineMd(t.task || t.title || "") +
+          (t.due ? ' <span class="st">· ' + esc(t.due) + "</span>" : "") + "</span>" +
+        '<span class="st ' + esc(st) + '">' + esc(STATUS_LABEL[st] || st) + "</span>" +
+        "</div>";
+    }).join("") + "</div>";
+  }
+
+  function renderBlocked(s){
+    var bl = Array.isArray(s.blockers) ? s.blockers : [];
+    var dn = Array.isArray(s.decisions_needed) ? s.decisions_needed : [];
+    var el = $("blocked");
+    var parts = [];
+
+    if (bl.length){
+      parts.push('<div class="cards">' + bl.map(function(b){
+        var text = typeof b === "string" ? b : (b.detail || b.topic || b.item || JSON.stringify(b));
+        return '<div class="card"><div class="row1"><span class="badge">Blocked</span>' +
+          (b.owner ? '<span class="badge">' + esc(OWNER_LABEL[String(b.owner).toLowerCase()] || b.owner) + "</span>" : "") +
+          "</div><p class=\"body\" style=\"margin-top:2px\">" + inlineMd(text) + "</p></div>";
+      }).join("") + "</div>");
+    }
+    if (dn.length){
+      parts.push('<div class="cards">' + dn.map(function(d){
+        return '<div class="card"><div class="row1"><span class="badge hot">Decision needed</span>' +
+          (d.id ? '<span class="badge">' + esc(d.id) + "</span>" : "") +
+          (d.owner ? '<span class="badge">' + esc(OWNER_LABEL[String(d.owner).toLowerCase()] || d.owner) + "</span>" : "") +
+          "</div>" +
+          '<p class="title">' + inlineMd(d.topic || d.title || "") + "</p>" +
+          (d.detail ? '<p class="body">' + inlineMd(d.detail) + "</p>" : "") + "</div>";
+      }).join("") + "</div>");
+    }
+    if (!parts.length){
+      el.innerHTML = '<div class="empty">Nothing blocked, nothing waiting on a decision.</div>';
+      return;
+    }
+    el.innerHTML = parts.join("");
+  }
+
+  function renderMdInto(id, text){
+    $(id).innerHTML = '<div class="md">' + mdToHtml(text) + "</div>";
+  }
+
+  function showErr(id, msg){
+    var el = $(id);
+    el.innerHTML = '<div class="err">Could not load — <code>' + esc(msg) + "</code>" +
+      '<br>The file may not exist yet; try Refresh in a moment.</div>';
+  }
+
+  function load(){
+    var state = $("loadState");
+    state.textContent = "Loading…";
+
+    var pStatus = fetchText("pickle/status.json").then(function(t){
+      var s;
+      try { s = JSON.parse(t); } catch(e){ throw new Error("status.json is not valid JSON"); }
+      renderHero(s);
+      renderChanges(s);
+      renderExperiment(s);
+      renderQueue(s);
+      renderPublished(s);
+      renderActions(s);
+      renderBlocked(s);
+      return s;
+    }).catch(function(e){
+      state.textContent = "Status failed";
+      ["changes", "experiment", "queue", "published", "actions", "blocked"].forEach(function(id){
+        showErr(id, e.message);
+      });
+      throw e;
+    });
+
+    var pFb = fetchText("muse/feedback.md").then(function(t){
+      renderMdInto("feedback", t);
+    }).catch(function(e){ showErr("feedback", e.message); });
+
+    var pDc = fetchText("shared/decisions.md").then(function(t){
+      renderMdInto("decisions", t);
+    }).catch(function(e){ showErr("decisions", e.message); });
+
+    Promise.allSettled([pStatus, pFb, pDc]).then(function(rs){
+      var ok = rs.filter(function(r){ return r.status === "fulfilled"; }).length;
+      state.textContent = ok === 3 ? "Synced" : ok + "/3 loaded";
+    });
+  }
+
+  $("refresh").addEventListener("click", load);
+  load();
+})();
+</script>
+</body>
+</html>
