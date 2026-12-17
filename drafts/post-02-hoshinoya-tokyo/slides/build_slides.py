@@ -170,7 +170,7 @@ def slide_01():
     kicker(d, 988, "The house rule")
     draw_text(d, (M, 1016), "Shoes off. Tatami all the way up.", serif(48, "Medium"), INK, tracking=-0.5)
     para(d, (M, 1088),
-         "Opened in 2016 where Edo Castle's Otemon gate once stood, Hoshinoya Tokyo folds fourteen small ryokans into one tower: 84 rooms, one hot spring on the 17th floor, and a shared lounge on every floor.",
+         "Opened in 2016 in front of where Edo Castle's Otemon gate once stood, Hoshinoya Tokyo folds fourteen small ryokans into one tower: 84 rooms, one hot spring on the 17th floor, and a shared lounge on every floor.",
          serif(22), 850, SOFT, 1.36)
     footer(d, 1, "CAVIN · Notes on the good life. · sources and prices checked 18 Dec 2026")
     im.save(os.path.join(OUT, "01-cover.jpg"), "JPEG", quality=92, optimize=True, progressive=True)
@@ -188,7 +188,7 @@ def slide_02():
     rule(d, M, W - M, 594)
     cols = [
         (M, "2016", "Opened in Otemachi", "Opened 20 July 2016 as the fifth HOSHINOYA. Designed by Rie Azuma around an Edo-komon lattice."),
-        (390, "17", "Floors above ground", "Plus two basement floors. The entrance stands where Edo Castle's Otemon gate once was."),
+        (390, "17", "Floors above ground", "Plus two basement floors. The hotel stands in front of where Edo Castle's Otemon gate once was."),
         (696, "84", "Rooms · 14 floors", "Six rooms on each guest floor, around one shared OCHANOMA lounge."),
     ]
     for x, big, title, body in cols:
