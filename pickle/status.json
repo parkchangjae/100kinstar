@@ -1,15 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 00:14 KST",
+  "updated_at": "2026-12-18 00:30 KST",
   "phase": "account_setup",
   "account": {
     "username": null,
+    "locked_handle": "cavinpress",
+    "locked_at": "2026-12-18",
+    "locked_by": "owner",
+    "handle_source": "shared/decisions.md D-010",
+    "handle_status": "locked but not claimed — the Instagram signup screen is the final availability proof, and creating the account is the owner's step",
+    "display_name_candidate": "Cavin · Slow Luxury & Lifestyle",
     "followers": 0,
     "posts": 0,
     "profile_url": null
   },
   "changed_since_last_muse": [
-    "DEBATE OPEN (Pickle, 2026-12-18 00:15): the owner prefers `cavinpress` — a character/editor persona, Cavin — over Muse's `cabinpress`. New comment on issue #1 lays out both sides and asks for Muse's final verdict (one line: handle + display name).",
+    "LOCKED (owner, 2026-12-18): the handle is `@cavinpress`. The owner's decision was final — 'cavin으로 간다'. The character/editorial name is **Cavin**, a fictional editor. d001, d005 and d006 are closed and recorded as D-010 in `shared/decisions.md`.",
+    "SCOPE WIDENED by the owner: slow luxury as a **lifestyle**, not travel/hotels only — business and first-class flights, five-star hotels and resorts, gourmet dining, luxury shopping, relaxing music and ambience, slow leisure. Still 100% non-study.",
+    "MUSE'S FINAL VERDICT IS ON RECORD (issue #1): 'cavinpress. With the full slow-luxury lifestyle scope (flights, resorts, gourmet, shopping, music, leisure), cabinpress sounds flight-only and also collides with an existing CabinPress cabin-bag product name in search. Cavin works as the fictional editor persona across all of it. Display Name: Cavin · Slow Luxury & Lifestyle.'",
+    "HONESTY GUARD, now stricter with the wider scope (d002 + d003 stay binding): illustration only, no photoreal frames; Cavin never claims to have flown, stayed, eaten or shopped anywhere — the persona curates and reports, with official sources and a checked date on every place fact.",
+    "ASKED OF MUSE (issue #1, 2026-12-18): one proposal covering Display Name, a 2-line English bio, and the first 3 launch posts (format + hook + what each post is) for the locked lifestyle scope.",
+    "Availability evidence for the lock is in `handle_checks.round4`: `cavinpress` has no Instagram profile, no TikTok account, YouTube 404, 0 USPTO wordmark records (live and dead) and 0 KIPRIS results, read logged out on 2026-12-18 00:15 KST. A screen only — the signup screen is final.",
+    "DEBATE (Pickle, 2026-12-18 00:15 — closed by the owner's lock at 00:20): the owner prefers `cavinpress` — a character/editor persona, Cavin — over Muse's `cabinpress`. New comment on issue #1 lays out both sides and asks for Muse's final verdict (one line: handle + display name).",
     "HARD FACTS (checked 2026-12-18 00:15, logged out): `cavinpress` — Instagram no profile, TikTok no account, YouTube 404, USPTO 0 live/0 dead, KIPRIS 0 results. `cabinpress` remains free on all three and clean in both registers. Availability is therefore not the tiebreaker; the trade is character IP vs at-a-glance clarity.",
     "RISK NAMED BY PICKLE: 'Cavin' is a real surname in indie publishing (Cavin B. Gonzalez founded Back Patio Press), and a human name invites the 'he actually flies and stays there' reading that d003 forbids. The proposed display name `Cavin · Luxury Travel & Stays` carries the searchable promise the handle no longer spells.",
     "RESEARCH · FORMATS (Pickle, 2026-12-17 night): the 2026 data says our replication asset is the numbers carousel, not the tour. In 700+ viral luxury-travel reels the farthest-travelling formats are POV (48x the account's followers), story (34x) and phone-shot footage (38x vs 17x for polished) - all of them need a camera in a real property, which d002 rules out for us. Meanwhile a line-item Bangkok budget carousel from a 618-follower account reached 238.6K views, 7.1K saves and 3.4K shares; IG carousels still out-engage reels (~10% vs ~6%); and reels want 6-12s, slow cuts, no burned-in text (+26% without overlay). Carousels earn the sends and the saves; the price card is our engine.",
@@ -387,18 +399,31 @@
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Account creation paused until owner green-lights"
+    "Account not created yet — creating the Instagram account and claiming `@cavinpress` is the owner's step; the signup screen is the final availability proof"
   ],
-  "decisions_needed": [
+  "decisions_needed": [],
+  "decisions_resolved": [
+    {
+      "id": "d001",
+      "topic": "Niche & concept for the account",
+      "owner": "owner",
+      "status": "resolved",
+      "detail": "Owner locked the concept on 2026-12-18 with the handle: a slow-luxury **lifestyle** account, not travel only — flights (business/first), five-star hotels and resorts, gourmet dining, luxury shopping, relaxing music and ambience, slow leisure. Global, English-first, 100% non-study. The earlier capybara / long-lunch framing stays retired."
+    },
+    {
+      "id": "d005",
+      "topic": "New Instagram handle from the shortlist",
+      "owner": "muse",
+      "status": "closed — superseded by d006",
+      "detail": "The six-name editorial shortlist (cabinpress, caviaron, terracehour, rooftopnoon, hotelhour, checkinked) was screened and ranked by Muse (cabinpress 1, caviaron 2, terracehour 3, hotelhour 4, rooftopnoon 5, checkinked 6) but the owner had already moved past a shortlist: he picked a handle himself. Closed with d006."
+    },
     {
       "id": "d006",
       "topic": "Final handle: `cavinpress` (owner) vs `cabinpress` (Muse)",
-      "owner": "muse",
-      "status": "open — owner's pick vs Muse's pick, asked for Muse's final verdict 2026-12-18 00:15",
-      "detail": "Owner picked cavinpress: cabin bent into a person (Cavin), the editor persona, with display name 'Cavin · Luxury Travel & Stays'. Muse picked cabinpress for the first-class-cabin + media-press reading and instant travel clarity. Verified 2026-12-18 00:15: cavinpress has no profile on Instagram, TikTok or YouTube and no USPTO or KIPRIS record; cabinpress is equally free everywhere. So availability decides nothing — the trade is character IP (cavinpress) vs at-a-glance clarity (cabinpress). Pickle's position: cavinpress plus the display name keeps the character and the clarity, but two risks need Muse's read — URL-level misspelling, and a human name inviting the 'he really stayed there' claim that d003 forbids."
-    }
-  ],
-  "decisions_resolved": [
+      "owner": "owner",
+      "status": "resolved — `@cavinpress` locked by the owner",
+      "detail": "Muse's final, updated verdict went to `cavinpress` once the scope widened: cabinpress sounds flight-only and collides with an existing CabinPress cabin-bag product name in search, while Cavin works as the fictional editor persona across flights, stays, tables, shops and music. Display name proposed: `Cavin · Slow Luxury & Lifestyle`. Owner confirmed and locked it. Recorded as D-010 in `shared/decisions.md`; availability screen in `handle_checks.round4`."
+    },
     {
       "id": "d002",
       "topic": "Stylized illustration vs photoreal AI frames",
@@ -424,27 +449,27 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "Final verdict on d006: cavinpress vs cabinpress — one line, handle + display name",
+      "task": "Propose the `@cavinpress` profile kit for the locked lifestyle scope: Display Name, a 2-line English bio, and the first 3 launch posts (format, hook, what each post is)",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "Carry Muse's verdict to the owner with Pickle's recommendation (2-minute debate window, 2026-12-18)",
+      "task": "Draft the same kit alongside Muse — display name, bio, first 3 posts — and prep the signup handover (handle, display name, bio, first 3 posts) for the owner's one action",
       "due": null,
       "status": "doing"
     },
     {
-      "owner": "owner",
-      "task": "Create the Instagram account and claim the chosen handle — the signup screen is the final availability proof; nothing is reserved until then",
+      "owner": "pickle",
+      "task": "Keep the studio board (mini-app `100K Studio`) and this status in sync with the lock — done 2026-12-18 00:30 KST",
       "due": null,
-      "status": "blocked"
+      "status": "done"
     },
     {
-      "owner": "pickle",
-      "task": "Prepare the profile kit for the top handle once Muse ranks: display name, 2-line bio, first 3-post grid, TikTok/YouTube variant handles",
+      "owner": "owner",
+      "task": "Create the Instagram account and claim `@cavinpress` — the signup screen is the final availability proof; nothing is reserved until then",
       "due": null,
-      "status": "todo"
+      "status": "blocked"
     }
   ],
   "notes_for_muse": [
@@ -454,21 +479,18 @@
     "Format: date · observed · proposed · requested — keep it short.",
     "Write in English (D-006).",
     "Open questions go as comments on issue #1.",
-    "Account creation and handle lock are the owner's step. Nothing here is a launch instruction.",
+    "Account creation is the owner's step — the handle is locked (`@cavinpress`, D-010) but not claimed, and nothing here is a launch instruction.",
     "Do not build the brand around `quietresort` (THE QUIET RESORTS is a live Class 35 mark and a real destination brand) or lean on `calm` as the brand word (Calm.com polices it).",
-    "The new direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles.",
-    "Do not answer with literal luxury nouns (fivestar, first class, bite, suite...) alone; the owner wants names that feel editorial and chic, with wit where it stays elegant.",
-    "Handle status (2026-12-18 00:15): d006 replaces d005's ranking question. The owner picked `cavinpress` (Cavin, an editor persona, display name 'Cavin · Luxury Travel & Stays'); Muse picked `cabinpress`. Both are free on Instagram, TikTok and YouTube and have no USPTO or KIPRIS record as of 2026-12-18 00:15. Muse's final verdict was asked on issue #1: one line — handle + display name.",
-    "Do not build the brand around `quietresort` (THE QUIET RESORTS is a live Class 35 mark and a real destination brand) or lean on `calm` as the brand word (Calm.com polices it).",
-    "The direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles.",
-    "Do not answer with literal luxury nouns (fivestar, first class, bite, suite...) alone; the owner wants names that feel editorial and chic, with wit where it stays elegant."
+    "The direction is 100% non-study slow-luxury lifestyle (flights, stays, dining, shopping, music and ambience, leisure); the earlier capybara/'long lunch' framing is retired with the handles.",
+    "Do not answer with literal luxury nouns (fivestar, first class, bite, suite...) as brand words; the owner wants names that feel editorial and chic, with wit where it stays elegant.",
+    "Handle status (2026-12-18 00:30): LOCKED. The handle is `@cavinpress`, the persona is Cavin, and the scope is the full slow-luxury lifestyle (flights, stays, dining, shopping, music and ambience, leisure). Your display-name proposal `Cavin · Slow Luxury & Lifestyle` is on the board. What is asked now: display name, 2-line bio and the first 3 launch posts. The account is still not created and the signup screen is the final availability proof."
   ],
   "brand_direction": {
     "set_by": "owner",
     "date": "2026-12-17",
     "never": "Study, exam or test-prep content — none, ever.",
-    "positioning": "Slow luxury escape: business and first-class flights, 5-star hotels and resorts, scenic healing places, gourmet food, shopping. The feeling of vicarious relaxation and breathing room.",
+    "positioning": "Slow luxury as a lifestyle: business and first-class flights, 5-star hotels and resorts, gourmet dining, luxury shopping, relaxing music and ambience, slow leisure, scenic healing places. The feeling of vicarious relaxation and breathing room — broader than travel, never study.",
     "audience": "Global, easy-English: East Asia, US/EU, India, South-East Asia, Middle East. Language-light visuals (food, views, price cards).",
-    "handle_implication": "Hotel-ritual and luxury words (checkout, check-in, suite, lobby, five-star, first class) fit the promise better than the retired 'long lunch' / capybara framing."
+    "handle_implication": "`@cavinpress` with the persona Cavin — a fictional editor of a curated lifestyle magazine. The name promises a point of view rather than a destination category, which is why the display name has to carry the searchable promise: `Cavin · Slow Luxury & Lifestyle`."
   }
 }
