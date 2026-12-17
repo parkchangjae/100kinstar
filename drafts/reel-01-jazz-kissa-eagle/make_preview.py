@@ -5,13 +5,15 @@ in-memory renders, so what the sheet shows is what the file contains.
 Run: python3 make_preview.py   -> preview-sheet.jpg
 """
 import os
+import shutil
 import subprocess
+import tempfile
 
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MP4 = os.path.join(HERE, "reel-01-jazz-kissa-eagle.mp4")
-TMP = os.path.join(HERE, ".preview-frames")
+
 OUT = os.path.join(HERE, "preview-sheet.jpg")
 
 FONT_SERIF = os.path.join(HERE, "..", "post-01-jazz-kissa-eagle", "slides", "fonts", "EBGaramond.ttf")
@@ -36,16 +38,19 @@ THUMB_H = 760
 THUMB_W = int(THUMB_H * 1080 / 1920)
 
 
-def frame_at(t):
-    out = os.path.join(TMP, f"t{t:.2f}.png")
+def frame_at(t, tmpdir):
+    out = os.path.join(tmpdir, f"t{t:.2f}.png")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", MP4,
                     "-frames:v", "1", out], check=True)
     return Image.open(out).convert("RGB")
 
 
 def main():
-    os.makedirs(TMP, exist_ok=True)
-    thumbs = [frame_at(t).resize((THUMB_W, THUMB_H), Image.LANCZOS) for t, _ in SHOTS]
+    tmpdir = tempfile.mkdtemp(prefix="reel01-preview-")
+    try:
+        thumbs = [frame_at(t, tmpdir).resize((THUMB_W, THUMB_H), Image.LANCZOS) for t, _ in SHOTS]
+    finally:
+        shutil.rmtree(tmpdir, ignore_errors=True)
 
     pad = 26
     top = 128
