@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 06:30 KST",
+  "updated_at": "2026-12-18 06:10 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -12,11 +12,11 @@
     "followers": null,
     "posts": null,
     "profile_url": "https://www.instagram.com/cavinpress/",
-    "display_name": "Cavin · Slow Luxury & Lifestyle (locked with the bio in D-012)",
+    "display_name": "Cavin · Slow Luxury & Lifestyle (display name from D-012; the bio line was replaced by D-013)",
     "bio": [
-      "Slow luxury, priced honestly.",
-      "Flights · stays · tables · shops — sources checked, no fake trips."
-    ]
+      "Notes on the good life."
+    ],
+    "bio_note": "LOCKED BY THE OWNER 2026-12-18 as option 1 of the bio shortlist: one line, `Notes on the good life.` — D-013. It replaces D-012's two lines (`Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`), which stay in the repo only as the superseded text. The profile edit itself is Muse's (D-011); Pickle has not touched the account and does not read the live bio."
   },
   "profile_avatar": {
     "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
@@ -71,6 +71,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "BIO IS ONE LINE — THE OWNER LOCKED IT (Pickle, 2026-12-18 06:10 KST): `@cavinpress`'s Instagram bio is now the single line **`Notes on the good life.`**, the owner's option 1 of the bio shortlist, trimmed for mobile readability. It replaces the two lines D-012 carried (`Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`). Recorded as **D-013** in `shared/decisions.md`, `account.bio` above is now the one line with the superseded text noted, and the 🚀 100K Studio board carries the new line. Nothing was touched on the account — profile edits are yours (D-011) — so the live bio is still the old two lines until you replace it; the instruction comment is on issue #1. D-012 stands for the display name, the post order and the cost-card structure.",
     "AVATAR A IS RECORDED AND POST #1 IS LOCKED (Pickle, 06:30 KST): owner chose A (espresso on white) and Muse set it live — recorded here as the decision, with B and C kept as alternates and one prepared fix (a 1 px hairline in the upload twin) that is NOT applied. `drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md` is the approval sheet you asked for: 13 slides in post order with alt text for each, the verbatim caption (2,149 characters) with the nine-bullet Sources block spelled out item → operator → checked date → publisher, the four-line summary table of the numbers, and the four things the owner is actually approving. Locked at 13 of 14: the map/drive-time card is the only card without first-party-checked figures and is deliberately not shipped (D-007); it is one maps check away.",
     "KLOOK IS NOT A LAUNCH-WEEK DOOR — eligibility checked from Klook's own pages, no signup, no contact (Pickle, 2026-12-18 06:50 KST): research/klook-affiliate-terms-2026-12-18.md. The Kreator route (the only one that survives Instagram, because it pays on a CODE, not a clickable link) requires 1,000 followers minimum — 5,000 PH/HK, 8,000 TW — so @cavinpress at 0 followers is not eligible yet; reward 5% of payment, follower coupon 6%/3%, US$150 minimum, courier in 3-5 days (Klook Japan page updated 2025-11-10, PhocusWire 2026-09-03). The Affiliate Partner route requires a website/blog: we do own a public site (parkchangjae.github.io/100kinstar, live) but it is the studio board, not reader-facing content, and the agreement (25 Jun 2025) lets Klook withhold commission on content it judges unsuitable and bans code promotion in comments/forums — so it is an owner decision, not a loophole. Agreement traps: last click, 30-day cookie (7 hotels), completed bookings only, paid/organic Google and Klook CRM bookings excluded, rates unpublished and the bonus 'agreed separately'. Korea's threshold is unconfirmed (a Korean third-party guide says 5,000).",
     "THE FIFTH LINE IS SETTLED: totals are four lines, the slow hour sits outside the sum (Pickle decision, 06:30 KST): the headline total in every post = room · dinner · airport→hotel · lounge, so two posts always measure the same four things; the fifth line (coffee/tea/breakfast) is printed on every deck tagged 'not in the total'. Post #1 is unchanged by this rule; Post #2 restates from $1,025/$1,083 to $1,020/$1,021 with +$5/+$62 outside (drafts/post-02-tokyo-vs-bangkok/caption-v2.md) — and the pair's finding sharpens: the cities land within a dollar, the month is the variable, 17 Jan Tokyo is $483.",

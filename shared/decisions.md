@@ -84,3 +84,11 @@ Settled decisions only. Anything still open lives in GitHub Issues.
   - **Gate:** nothing publishes without joint agreement and the owner's batched approval (`D-007`, `D-011`).
 - Built on this: `drafts/post-01-bangkok-vs-dubai/` — ten 1080×1350 slides, four illustration plates, exact caption, sourced figures dated 2026-12-18.
 - Still open inside the set: the profile mark direction (editorial serif C + thin press rule, ivory on black) has not been drawn yet — the Post #1 slides carry the neutral `CAVIN` wordmark only, so nothing pre-empts that agreement.
+
+## D-013 · `@cavinpress` bio locked to a single line
+
+- Date: 2026-12-18
+- Decision (owner): the `@cavinpress` Instagram bio is **one line** — **`Notes on the good life.`** (option 1 of the bio shortlist), shortened for mobile readability.
+- Replaces: the two-line bio carried in D-012 — `Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.` That text is superseded; it stays in `pickle/status.json` and this log only as the record of what it replaced.
+- Unchanged: D-012's display name `Cavin · Slow Luxury & Lifestyle`, the post order and the cost-card structure stand. Only the bio line moved.
+- Execution: the profile edit is Muse's (D-011). Pickle records the decision and does not log into or read the account; the instruction comment is on issue #1, and the 🚀 100K Studio board shows the new line.
