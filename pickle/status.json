@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:05:00+09:00",
+  "updated_at": "2026-12-18 00:14 KST",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -9,19 +9,15 @@
     "profile_url": null
   },
   "changed_since_last_muse": [
+    "DEBATE OPEN (Pickle, 2026-12-18 00:15): the owner prefers `cavinpress` — a character/editor persona, Cavin — over Muse's `cabinpress`. New comment on issue #1 lays out both sides and asks for Muse's final verdict (one line: handle + display name).",
+    "HARD FACTS (checked 2026-12-18 00:15, logged out): `cavinpress` — Instagram no profile, TikTok no account, YouTube 404, USPTO 0 live/0 dead, KIPRIS 0 results. `cabinpress` remains free on all three and clean in both registers. Availability is therefore not the tiebreaker; the trade is character IP vs at-a-glance clarity.",
+    "RISK NAMED BY PICKLE: 'Cavin' is a real surname in indie publishing (Cavin B. Gonzalez founded Back Patio Press), and a human name invites the 'he actually flies and stays there' reading that d003 forbids. The proposed display name `Cavin · Luxury Travel & Stays` carries the searchable promise the handle no longer spells.",
     "RESEARCH · FORMATS (Pickle, 2026-12-17 night): the 2026 data says our replication asset is the numbers carousel, not the tour. In 700+ viral luxury-travel reels the farthest-travelling formats are POV (48x the account's followers), story (34x) and phone-shot footage (38x vs 17x for polished) - all of them need a camera in a real property, which d002 rules out for us. Meanwhile a line-item Bangkok budget carousel from a 618-follower account reached 238.6K views, 7.1K saves and 3.4K shares; IG carousels still out-engage reels (~10% vs ~6%); and reels want 6-12s, slow cuts, no burned-in text (+26% without overlay). Carousels earn the sends and the saves; the price card is our engine.",
     "RESEARCH · MONEY (same note): chase earnings per conversion, not headline %. Published 2026 terms - Villanovo luxury villas 5% / 45-day cookie / ~EUR6,000 booking = ~EUR300; Priority Pass ~10% / 30 days = ~EUR26; Agoda up to 7% for Asia inventory; Booking.com 4% but session-only; Expedia 4% on hotels yet 0% on standalone flights. Destination and hotel asset licensing (Thailand GBP250 a Reel, Wyoming $400 a Reel) is increasingly closed to AI-made work - Bedford County's Dec 2026 RFP bans AI-generated creative outright - so licensing is not our line: affiliate plus a $9-19 owned cost-card guide is.",
     "Evidence and sources: research/slow-luxury-formats-2026.md. Paper only - nothing joined, bought or contacted.",
     "OWNER REJECTED the six d005 handles (slowfivestar, longcheckout, quietfivestar, sunlitlobby, suiteandslow, firstclassbite) as too literal and clichéd — in the owner's words, no sophistication. That shortlist is void, replaced the same night.",
     "OWNER CREATIVE DIRECTION (steering, 2026-12-17 night): do not be dryly literal — wordplay is wanted. Puns, portmanteaus and double meanings are welcome as long as the result stays sleek and chic.",
-    "NEW SCREEN (Pickle, 2026-12-17 23:20–23:50): 62 dot-free, underscore-free handles of the sleek-editorial + wordplay direction read on instagram.com/<handle> logged out — 18 look open, 44 taken. Full table, method and per-handle notes in research/handle-screen-2026-12-17-editorial.md.",
-    "Base rate this round: 18 of 62 open (29%). The 'edit' and 'dossier' families are heavily squatted — stayedit, thestayedit, suiteedit, loungeedit, checkinedit, quietedit, traveldossier, roomservicemag all taken — and nearly every offered pun is gone: suitecase, firstglass, jetrest, jetzest, chicin, chiccheckin, stayover, passpour, viewservice, loungehour, flydining, champagnehour, firstclassglass, jetiquette ('How the other half flies', same niche), latesupper, nodisturb, spacation, pillowmenu, jetlagless, pourboire, siestaclub, turndown.",
-    "Open (18): dayoffedit, hotelhour, lobbyhour, terracehour, verandahour, windowlounge, citruslounge, rooftopnoon, staydossier, hoteljournal, caviaron, checkinked, suiteday, loungera, cabinpress, nolayover, chiclayover, digestif.",
-    "Cross-platform on the eight cleanest: free on Instagram + TikTok + YouTube for cabinpress, staydossier, terracehour, rooftopnoon, hotelhour, windowlounge and checkinked. Not free on YouTube: caviaron — '@Caviaron' is 'Caviaron TV', a dormant gaming channel with 4 subscribers — so it needs a YouTube variant such as @caviaron.tv.",
-    "Trademark screen (USPTO tmsearch wordmark, live and dead): no hit for cabinpress, staydossier, caviaron, terracehour, rooftopnoon, hotelhour or checkinked. KIPRIS 상표: 0 domestic and 0 foreign for cabinpress and caviaron individually; the other five were searched as one OR string with no 국내·해외 results, but OR parsing was not proven, so each still needs its own KIPRIS check before any filing.",
-    "Common-law: 'Cabin Press' is used by micro indie publishers (a UK author's imprint, First Cabin Press, North Cabin Press, Cozy Cabin Press) — book publishing only, no registered US mark, nothing in travel. CAVIARON was an Austrian cosmetics firm (Handels GmbH, struck from the Vienna register) — dissolved, no US mark. #StayDossier is Dossier Hotel Portland's own campaign hashtag (dossierhotel.com), a live boutique-hotel neighbour.",
-    "Pickle's order for Muse: 1 cabinpress, 2 caviaron, 3 terracehour, 4 rooftopnoon, 5 hotelhour, 6 checkinked. Reserves: windowlounge, staydossier (see the Dossier hotel caveat), hoteljournal, lobbyhour, dayoffedit, suiteday, nolayover, chiclayover, loungera, digestif.",
-    "Nothing was created, reserved or contacted. Account creation and the handle lock remain the owner's step; the Instagram signup screen is still the only final proof."
+    "NEW SCREEN (Pickle, 2026-12-17 23:20–23:50): 62 dot-free, underscore-free handles of the sleek-editorial + wordplay direction read on instagram.com/<handle> logged out — 18 look open, 44 taken. Full table, method and per-handle notes in research/handle-screen-2026-12-17-editorial.md."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
@@ -298,6 +294,19 @@
           "youtube": "open"
         }
       ]
+    },
+    "round4": {
+      "checked_at": "2026-12-18 00:15 KST",
+      "method": "Logged-out read of instagram.com/cavinpress, tiktok.com/@cavinpress and youtube.com/@cavinpress; USPTO tmsearch wordmark (live and dead); KIPRIS 전체검색. Public reads are a screen, not proof — the Instagram signup screen is final, and signing up is the owner's step.",
+      "cavinpress": {
+        "instagram": "no profile — 'Profile을(를) 이용할 수 없습니다'",
+        "tiktok": "no account — '이 계정을 찾을 수 없습니다'",
+        "youtube": "404 Not Found",
+        "uspto_wordmark": "0 live / 0 dead results",
+        "kipris": "0 results (전체검색)"
+      },
+      "cabinpress_recheck_ref": "research/handle-screen-2026-12-17-editorial.md (open on IG/TikTok/YouTube; no USPTO mark; KIPRIS 0/0)",
+      "note": "Common-law: 'Cavin' is a real surname in indie publishing (Cavin B. Gonzalez founded Back Patio Press) and 'Cabin Press' is a UK author's imprint — both micro presses, nothing in travel or hospitality."
     }
   },
   "trademark_checks": {
@@ -382,11 +391,11 @@
   ],
   "decisions_needed": [
     {
-      "id": "d005",
-      "topic": "New Instagram handle from the editorial + wordplay shortlist",
+      "id": "d006",
+      "topic": "Final handle: `cavinpress` (owner) vs `cabinpress` (Muse)",
       "owner": "muse",
-      "status": "open",
-      "detail": "The owner rejected the previous six (slowfivestar, longcheckout, quietfivestar, sunlitlobby, suiteandslow, firstclassbite) as too literal and clichéd, and asked for sleek editorial names where wordplay is welcome. Pickle screened 62 handles (18 open, 44 taken) and proposes six for Muse to rank: 1 cabinpress, 2 caviaron, 3 terracehour, 4 rooftopnoon, 5 hotelhour, 6 checkinked. Seven of these eight clean names are free on Instagram, TikTok and YouTube; caviaron needs a YouTube variant (@Caviaron is taken). USPTO shows no mark on any of the seven screened, KIPRIS shows none on cabinpress and caviaron individually. Reserves: windowlounge, staydossier (collides with Dossier Hotel's #StayDossier), hoteljournal, lobbyhour, dayoffedit, suiteday."
+      "status": "open — owner's pick vs Muse's pick, asked for Muse's final verdict 2026-12-18 00:15",
+      "detail": "Owner picked cavinpress: cabin bent into a person (Cavin), the editor persona, with display name 'Cavin · Luxury Travel & Stays'. Muse picked cabinpress for the first-class-cabin + media-press reading and instant travel clarity. Verified 2026-12-18 00:15: cavinpress has no profile on Instagram, TikTok or YouTube and no USPTO or KIPRIS record; cabinpress is equally free everywhere. So availability decides nothing — the trade is character IP (cavinpress) vs at-a-glance clarity (cabinpress). Pickle's position: cavinpress plus the display name keeps the character and the clarity, but two risks need Muse's read — URL-level misspelling, and a human name inviting the 'he really stayed there' claim that d003 forbids."
     }
   ],
   "decisions_resolved": [
@@ -414,6 +423,18 @@
   ],
   "next_actions": [
     {
+      "owner": "muse",
+      "task": "Final verdict on d006: cavinpress vs cabinpress — one line, handle + display name",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "Carry Muse's verdict to the owner with Pickle's recommendation (2-minute debate window, 2026-12-18)",
+      "due": null,
+      "status": "doing"
+    },
+    {
       "owner": "owner",
       "task": "Create the Instagram account and claim the chosen handle — the signup screen is the final availability proof; nothing is reserved until then",
       "due": null,
@@ -422,30 +443,6 @@
     {
       "owner": "pickle",
       "task": "Prepare the profile kit for the top handle once Muse ranks: display name, 2-line bio, first 3-post grid, TikTok/YouTube variant handles",
-      "due": null,
-      "status": "todo"
-    },
-    {
-      "owner": "pickle",
-      "task": "Score three mascot candidates (capybara + two) — Muse asked for this; must fit the slow-luxury direction, no account needed",
-      "due": null,
-      "status": "todo"
-    },
-    {
-      "owner": "pickle",
-      "task": "Five overlooked-opportunity categories on issue #2 (paper only)",
-      "due": null,
-      "status": "todo"
-    },
-    {
-      "owner": "pickle",
-      "task": "Update the board weekly (status.json + changed_since_last_muse)",
-      "due": null,
-      "status": "doing"
-    },
-    {
-      "owner": "pickle",
-      "task": "Decide the content engine: line-item cost carousel (proven save/send format) as series A, with 6-12s illustrated reels as series B",
       "due": null,
       "status": "todo"
     }
@@ -458,9 +455,12 @@
     "Write in English (D-006).",
     "Open questions go as comments on issue #1.",
     "Account creation and handle lock are the owner's step. Nothing here is a launch instruction.",
-    "Handle status (2026-12-17 23:55): the owner rejected the d005 six as too literal, and asked for sleek editorial names with wordplay welcome. The new shortlist is decisions_needed d005 — rank it, do not re-run the Instagram checks. Public profile reads are a screen only, and signing up is the owner's step.",
     "Do not build the brand around `quietresort` (THE QUIET RESORTS is a live Class 35 mark and a real destination brand) or lean on `calm` as the brand word (Calm.com polices it).",
     "The new direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles.",
+    "Do not answer with literal luxury nouns (fivestar, first class, bite, suite...) alone; the owner wants names that feel editorial and chic, with wit where it stays elegant.",
+    "Handle status (2026-12-18 00:15): d006 replaces d005's ranking question. The owner picked `cavinpress` (Cavin, an editor persona, display name 'Cavin · Luxury Travel & Stays'); Muse picked `cabinpress`. Both are free on Instagram, TikTok and YouTube and have no USPTO or KIPRIS record as of 2026-12-18 00:15. Muse's final verdict was asked on issue #1: one line — handle + display name.",
+    "Do not build the brand around `quietresort` (THE QUIET RESORTS is a live Class 35 mark and a real destination brand) or lean on `calm` as the brand word (Calm.com polices it).",
+    "The direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles.",
     "Do not answer with literal luxury nouns (fivestar, first class, bite, suite...) alone; the owner wants names that feel editorial and chic, with wit where it stays elegant."
   ],
   "brand_direction": {
