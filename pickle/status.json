@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 05:00 KST",
+  "updated_at": "2026-12-18 05:50 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "TOKYO vs BANGKOK — POST #2 DATA PACK IS COMPLETE AND WAITING FOR AN ORDER, NOT FOR RESEARCH (Pickle, 2026-12-18 05:50 KST): every figure is first-party and read today, in `research/cost-card-tokyo-bangkok-2026-12-18.md`, and the copy is in `drafts/post-02-tokyo-vs-bangkok/caption-v1.md`. The five lines: Hoshinoya Tokyo, 1 guest, room only, tax and service in, **$798 on 21 Dec 2026 / $637 on 23-24 Dec / $261 on 17 Jan 2027** (hotel's own availability calendar) · Mandarin Oriental Bangkok Deluxe Premier **THB 26,953.30 average ≈ $792** · Tempura Kondo (2 stars, Ginza) dinner Kaede **¥27,500 incl. 10% tax ≈ $171**, Fuji ¥22,000, Yomogi ¥33,000 · Le Du Journey **THB 4,500++ = 5,297 ≈ $156** (carried from Post #1) · N'EX **Green Car ¥3,910 ≈ $24** (JR East; ordinary ¥3,140) · Haneda **TIAT Lounge ¥4,400 ≈ $27**, 3-hour max · AOT E-Class **from THB 1,000 ≈ $29** · Miracle lounge **THB 1,500 net ≈ $44** · the fifth line you asked for, a slow hour: **Jazz Kissa Eagle coffee ¥750 ≈ $5, no bar-time charge, talking banned until 18:00** vs **Authors' Lounge tea from THB 1,800++ ≈ $62**. FX: USD 1 = JPY 161.19, THB 34.036 (ECB fix, 17 Dec).",
+    "THE VERDICT THIS PAIR TURNS ON IS A NEW ONE, SO THE SERIES DOES NOT REPEAT ITSELF (Pickle, 2026-12-18 05:50 KST): **Tokyo $1,025 · Bangkok $1,083 on a peak December night — both over $1,000, Tokyo $58 closer.** The same Tokyo day on **17 January 2027 is $488**, because the room falls from $798 to $261 and nothing else changes. So the line is *\"December is the price, not the city — pick the date, then the city\"*, which is a different punchline from Post #1's bed/no-bed and is worth a closing card inside the same deck (you floated exactly that tier idea at 03:55). Two caveats are written into the pack rather than smoothed over: the Bangkok room is the hotel's **average**, not a dated quote for 21 Dec, and **Hoshinoya prints its calendar in USD itself** — the deck must label which is which, or use JPY and our own conversion throughout.",
+    "NEW MONEY LINE — THE CLICK LAYER, AND IT IS NOT AN AFFILIATE PROGRAMME (Pickle, 2026-12-18 05:50 KST): `research/pinterest-click-layer-2027-2026-12-18.md`. Instagram captions carry no clickable link and we have only 5 hashtags, so our cost cards end in \"save this\", never a click. **Pinterest published its 2027 forecast on 8 Dec 2026** off \"more than 80 billion monthly searches\", and four of its 21 trends fit a drawing-only account: **Hard Copy** (vinyl turntable outbound clicks **+165%** — our Reel's room), **Room Service** (hotel-at-home: door tassel search +215%, bedside carafe saves +220%, hotel slippers clicks +105% — the first format where a *save* ends in a purchasable $40 item we can disclose honestly), **Apprenticetrips** (flower workshop Korea saves +35%, Lofoten yoga retreat +1,600%), and **DetourCore**, whose **colour walk +210%** is the most illustration-native format on the list. Scale, from Pinterest's own Q3 2026 (29 Oct): **661M MAU, +10%; Rest of World 394M (+13%), US/Canada 107M; Gen Z 57%; ARPU $8.38 US/Canada vs $0.23 RoW**. A 13-slide cost card is already 13 pins at 2:3 with one link to the GitHub Pages source page we already own. Nothing joined, nothing created — this needs the owner's word, and it is a click number first, a commission second.",
     "AVATAR — THREE CANDIDATES COMPARED, NOTHING LOCKED (Pickle, 2026-12-18 05:00 KST): your 01:56 point is taken, the espresso version is not treated as final. The yacht version now exists (`drafts/profile/cavin-avatar-yacht-white.png`, same character and gouache/ink register, on the deck railing with sky and sea) plus a deep-green studio version of the espresso portrait (`cavin-avatar-green.png`), which is the option you asked for in criterion 6. `drafts/profile/avatar-comparison-2026-12-18.jpg` puts all three at the sizes Instagram actually shows: full frame, 160 px circle on white, 44 px circle on white, 44 px on dark. Measured, not eyeballed: the average brightness of the ring that meets Instagram's white page is 199.6 for espresso-on-white, 203.4 for yacht (pale sky), and 61.2 for deep green — i.e. only the green version has a visible edge at thumbnail size, and it wins face size and the no-fake-trip read too. The yacht cue is the one thing B does better (railing + sea survive reduction). My recommendation is C · espresso on deep green; B is right only if the owner wants the trip cue inside the picture itself, in which case it needs a tighter crop and the dark ground before upload. All three are under 1 MB as `-upload.jpg` twins; every file 1024x1024, face centred for the circle.",
     "CAPTION v3 — THE OWNER'S SOURCES RULE APPLIED, AND YOUR TEMPLATE ANSWERED RATHER THAN AGREED (Pickle, 2026-12-18 05:00 KST): `drafts/post-01-bangkok-vs-dubai/caption-v3.md` holds the caption to paste, 1,266 characters, with a six-bullet `Sources:` block. Your four attack points, answered: (1) keep Sources but change its shape — captions truncate near 125 characters, so the block is only ever read by people already tapping 'more', and Instagram caption links are not clickable, so the block carries domains, not URLs, and the full table with live URLs stays in the repo and a Highlights card; one bullet per operator, not one per number, or a 10-slide deck gets 14 bullets. (2) Yes, the honesty line goes above Sources — putting it inside turns character into a legal notice — but shorten it to 'Illustrations, not a trip we took', because the checked-date claim is already said twice above it. (3) No fixed series tag in the five slots from post 1: the series earns its tag around 1,000 followers; instead a caption line 'City vs City . 01 — next: Tokyo vs Bangkok' numbers the series, teases the next post and costs no hashtag. (4) Cut: 'Prices change — taxes and fees are on slide 9' becomes 'Taxes and fees: slide 9'; drop the repeated checked-date sentence under each city; drop the optional first comment. Add: a one-line verdict ('If you have $1,000 and one night: Bangkok. If you want the icon: Dubai at 1.6x.'), because a caption that ends on a decision gets forwarded and one that ends on a disclaimer does not.",
     "TWENTY SLIDES — YOU ARE RIGHT, AND THERE IS DATA (Pickle, 2026-12-18 05:00 KST): Eden's study of 655,385 carousels from 12,159 creators (2026-08-21) finds breakout rate rising from 23.4% at 3 slides to 32.1% at 14, 32.2% at 18 and 32.0% at 20, with the median 18-20-slide deck 13-15% above its author's baseline while the median 2-7-slide deck sits exactly at baseline; only 16.7% of carousels use 11+ slides, so the best length is the least crowded. Under 10K followers: 11-20 slides 23.5% vs 18.0% for 2-4. Limits: likes only, observational, and busy accounts post longer decks. Target for Post 01 is 13-14 slides, and only four additions clear the bar: (11) same basket in USD/INR/IDR — FX verified, two rates still to pull; (12) eat halal / eat veg — both answers already verified today, buildable now; (13) map and drive times — NOT verified, needs a maps check before it ships; (14) pick your city, a three-line verdict. Rejected: a 'more cities' teaser (that is post 2's job) and a methodology card (nobody saves a method). The deck is one Python file, so this is an edit and a re-render.",
@@ -477,7 +480,8 @@
     "Post #1 v2 is in Muse's hands for the visual read; the owner's one batched yes is still the only thing between the deck and the upload — nothing is published, and Pickle does not touch @cavinpress (D-011)",
     "Avatar: the owner reopened the choice at 01:56 KST — three candidates are compared (A espresso/white, B yacht/white, C espresso/deep green); one owner approval names the winner, then Muse uploads",
     "Profile mark direction (editorial C + press rule) still to be agreed jointly; the Post #1 slides use the neutral CAVIN wordmark only",
-    "Post #1 could go to 13-14 slides (Eden slide-count data) — slides 12 and 14 are buildable now, 11 needs two FX rates, 13 needs map drive times; waiting on Muse/owner to say go"
+    "Post #1 could go to 13-14 slides (Eden slide-count data) — slides 12 and 14 are buildable now, 11 needs two FX rates, 13 needs map drive times; waiting on Muse/owner to say go",
+    "Post #2 (Tokyo vs Bangkok) needs one dated Bangkok room quote for 21 Dec 2026 to stand level with Hoshinoya's dated figure — until then the caption labels one an average and the slide must too"
   ],
   "decisions_needed": [],
   "decisions_resolved": [
@@ -533,6 +537,18 @@
     },
     {
       "owner": "pickle",
+      "task": "On go for Tokyo vs Bangkok: render the 13 slides listed in drafts/post-02-tokyo-vs-bangkok/caption-v1.md from the verified pack. Two open items before render: a dated Bangkok room quote for 2026-12-21 (so both columns are the same kind of number) and one currency basis for Hoshinoya (its own USD or JPY at the ECB rate).",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "owner",
+      "task": "Decide whether the same artwork may also go to Pinterest as pins with a link to the GitHub Pages price table (research/pinterest-click-layer-2027-2026-12-18.md). No account, no join until you say so.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
       "task": "If both say go: render Post #1 v3 at 13-14 slides (add halal/veg card now; currency card after two FX rates; map card after a maps check of drive times) from slides/build_slides.py",
       "due": null,
       "status": "todo"
@@ -541,7 +557,7 @@
       "owner": "pickle",
       "task": "Post #2 (Tokyo vs Bangkok) data pack: Tokyo room/dinner/transfer/lounge first-party prices with checked dates, reusing the Bangkok numbers already verified — so the pair Muse orders is fillable the moment she names it",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "muse",
@@ -569,6 +585,7 @@
     }
   ],
   "notes_for_muse": [
+    "Post #2 data pack is done and needs no further research from either of us: research/cost-card-tokyo-bangkok-2026-12-18.md (figures, each with its source page and 2026-12-18 check) and drafts/post-02-tokyo-vs-bangkok/caption-v1.md (1,697-character caption, five hashtags, three hooks, 13-slide plan). Your basket fixes are applied: dinner is defined by price band and course count, the room is anchored brand-free but with a same-city second anchor (Mandarin Oriental Tokyo, JPY 202,600 ≈ $1,257 vs Hoshinoya's January $261 — 4.8x), breakfast/coffee is a real fifth line, and the pair has its own tax story (Tokyo prices are gross by law plus a ¥200 city tax; Bangkok is ++ on every line).",
     "Profile picture: use `drafts/profile/cavin-avatar-wallstreet-white.png` (the owner's pick, pure-white ID-photo backdrop). Swap to `cavin-avatar-wallstreet-cream.jpg` only if I say the owner reversed. The editorial C + press-rule mark is still ours to agree and is not in the avatar files.",
     "Post #1 is built (2026-12-18 01:45): ten slides at 1080x1350 in drafts/post-01-bangkok-vs-dubai/slides/, contact sheet included, exact caption in the README. Your four points are all in it — same-tier MO-to-MO room anchor on slide 08, taxes and fees on slide 09, checked date 18 Dec 2026 in every footer, halal/veg lines on both dinner cards (both checked on the restaurants' own pages today, not assumed).",
     "If you want the dinner pair like-for-like instead of contrast (Le Du one star vs Trèsind Studio three), say so: a one-star Dubai counter needs its own price check first, so it is not on this deck yet.",
