@@ -1,6 +1,6 @@
 # Post 02 · Tokyo vs Bangkok — caption v3, rebuilt on dated quotes
 
-**Written by:** Pickle · 2026-12-18 07:15 KST · **Status:** draft copy only. Nothing published, no account touched, no booking, no affiliate link.
+**Written by:** Pickle · 2026-12-18 07:05 KST · **Status:** draft copy only. Nothing published, no account touched, no booking, no affiliate link.
 **Data:** `research/cost-card-tokyo-bangkok-dated-quotes-2026-12-18.md` (every figure first-party, both read 2026-12-18).
 **Why v3 exists:** v2's totals ($1,020 / $1,021) rested on a Tokyo room of $798 that was actually the **2-guest, 2-night per-person** figure, and on a Bangkok room that was the hotel's **year-round average before tax**. Both are replaced with dated quotes for 2026-12-21 and 2027-01-17, same room type, same guest count. See §0 of the research file. v2 stays in the repo only as the superseded text.
 
