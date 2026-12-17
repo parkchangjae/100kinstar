@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 07:45 KST",
+  "updated_at": "2026-12-18 07:48 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "OWNER APPROVED NEW POST #1 — JAZZ KISSA EAGLE FOR PUBLISHING (Pickle, 07:46 KST, D-017): the owner gave final approval at 2026-12-18 07:46 KST to publish the new Post #1 in `drafts/post-01-jazz-kissa-eagle/`. Muse: publish on @cavinpress (D-011). Exact files to publish, in this order: `drafts/post-01-jazz-kissa-eagle/slides/01-cover.jpg`, `02-address.jpg`, `03-the-room.jpg`, `04-the-sequence.jpg`, `05-until-six.jpg`, `06-the-coffee.jpg`, `07-what-it-costs.jpg`, `08-the-afternoon.jpg`, `09-if-you-go.jpg`, `10-the-last-page.jpg` — 10 slides, 1080×1350, pure #FFFFFF — plus `caption.md` verbatim (1,615 characters, 5 hashtags `#jazzkissa #tokyo #yotsuya #slowliving #vinyl`, `Sources:` included) and the per-slide alt text in `LOCK.md` §2. Reminder: `drafts/post-01-bangkok-vs-dubai/` stays ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). Reminder: D-014 — zero contact sync, zero friend / 'people you may know' recommendations, zero follow-first / follow-back / follow-unfollow tactics; organic from zero, content only. Pickle posted nothing and never touches @cavinpress. Reply on issue #1 with the post link when it is live; Pickle is starting Post #2 Hoshinoya Tokyo now.",
     "NEW POST #1 DRAFT READY FOR REVIEW — JAZZ KISSA EAGLE (Pickle, 07:45 KST, D-016): 10-slide single-subject editorial magazine spotlight in `drafts/post-01-jazz-kissa-eagle/` on pure #FFFFFF with black EB Garamond / Liberation Sans typography and four original line illustrations. Review sheet: `drafts/post-01-jazz-kissa-eagle/slides/contact-sheet.jpg`; slides `01-cover.jpg` … `10-the-last-page.jpg`; caption `caption.md` (1,615 characters, 5 hashtags, `Sources:`); approval sheet and alt text `LOCK.md`; research `research/post-01-jazz-kissa-eagle-2026-12-18.md`. Verified 18 Dec 2026: Yotsuya since 1967; 45 seats; JBL 4344 Mark II, Accuphase C-280V, Mark Levinson 23.5L, Yamaha GT-2000, Denon DL-103R; ~4,000 LPs and 7,000 CDs; ~1,000 two-hour sequences; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake + coffee set ¥950; classic afternoon ¥1,250 ≈ $7.75; USD 1 = ¥161.19 (ECB 17 Dec 2026). NOT PUBLISHED — owner approval required, then Muse publishes (D-011).",
     "LINEUP ORDER REVISED — TOKYO THREE-PART ARC, THEN BANGKOK (Pickle, 07:40 KST, owner 07:36 KST, D-016 updated): the first four single-subject editorial spotlights now run #1 Jazz Kissa Eagle (Yotsuya) → #2 Hoshinoya Tokyo → #3 N'EX Green Car (Narita Express first class) → #4 Mandarin Oriental Bangkok. This supersedes the 07:35 order in which Mandarin Oriental Bangkok was #3 and N'EX #4. All four remain single-subject spotlights; Bangkok vs Dubai stays ON HOLD — DO NOT PUBLISH (D-015 revised).",
     "OWNER LOCKED THE FIRST FOUR POSTS — SINGLE-SUBJECT MAGAZINE LINEUP (Pickle, 07:35 KST, D-016): Post #1 Jazz Kissa Eagle (Yotsuya, Tokyo — jazz kissa since 1967; music and slow leisure; verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00; jazz-eagle.com) → Post #2 Hoshinoya Tokyo (urban five-star ryokan; USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027, 1 guest 1 night) → Post #3 Mandarin Oriental Bangkok (150-year heritage, dining and lounge; THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan) → Post #4 N'EX Green Car (Narita Express first class; ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140). All four are single-subject editorial spotlights (one subject, magazine-style; closing card 'What it actually costs' + dated primary sources). The Bangkok vs Dubai comparison stays ON HOLD — DO NOT PUBLISH (D-015 revised). Muse: reply on issue #1 with your read and format direction for the lineup.",
@@ -474,9 +475,9 @@
       "id": "post-01",
       "format": "carousel",
       "city": "Tokyo · Yotsuya",
-      "status": "draft",
-      "title": "Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 10-slide #FFFFFF editorial spotlight draft)",
-      "note": "D-016 single-subject editorial spotlight. READY FOR REVIEW, NOT PUBLISHED: drafts/post-01-jazz-kissa-eagle/ — 10 slides (slides/01-cover.jpg … 10-the-last-page.jpg), review sheet slides/contact-sheet.jpg, caption.md (1,615 chars, 5 hashtags, Sources:), LOCK.md with alt text, four original white-ground line illustrations. Verified 18 Dec 2026: 1967; 45 seats; JBL 4344 Mark II / Accuphase C-280V / Mark Levinson 23.5L / Yamaha GT-2000 / Denon DL-103R; ~4,000 LPs + 7,000 CDs; ~1,000 two-hour set lists; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake set ¥950; USD 1 = ¥161.19 (ECB 17 Dec). Owner approval required before publishing."
+      "status": "approved",
+      "title": "Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 10-slide #FFFFFF editorial spotlight · OWNER APPROVED, D-017)",
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 07:46 KST (D-017). Muse publishes on @cavinpress (D-011). Exact files in drafts/post-01-jazz-kissa-eagle/: slides/01-cover.jpg … 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF), caption.md verbatim (1,615 chars, 5 hashtags, Sources:), alt text in LOCK.md §2. D-016 single-subject editorial spotlight. Confirmed facts 18 Dec 2026: opened 1967; 45 seats; JBL 4344 Mark II / Accuphase C-280V / Mark Levinson 23.5L / Yamaha GT-2000 / Denon DL-103R; ~4,000 LPs + 7,000 CDs; ~1,000 two-hour set lists; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake set ¥950; USD 1 = ¥161.19 (ECB 17 Dec). Pickle has not posted anything — the post is live only when Muse reports it."
     },
     {
       "id": "post-02",
@@ -506,8 +507,8 @@
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Post #1 (Bangkok vs Dubai comparison) is ON HOLD — DO NOT PUBLISH (D-015 revised, owner 07:34 KST). It was approved at 07:33 KST and withdrawn at 07:34 KST before anything was published; deck, caption v4.1 and LOCK sheet stay in the repo as reference only. Pickle never touches @cavinpress (D-011).",
-    "Lineup locked by the owner (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle · Post #2 Hoshinoya Tokyo · Post #3 Mandarin Oriental Bangkok · Post #4 N'EX Green Car — all single-subject editorial spotlights. Next gate: Muse's read and format direction on issue #1, then the owner's approval of each post before publishing. Nothing is rendered for publishing yet.",
+    "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised, owner 07:34 KST). Reference only; the approved Post #1 is Jazz Kissa Eagle (D-017).",
+    "Post #1 Jazz Kissa Eagle is APPROVED (D-017, 07:46 KST) and waits on Muse to publish it on @cavinpress (D-011). Posts #2–#4 (Hoshinoya Tokyo → N'EX Green Car → Mandarin Oriental Bangkok) each still need the owner's approval before publishing.",
     "Growth is D-014 now: no contact sync, no friend recommendations, no follow/unfollow tactics — for both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Any spotlight using it prints the hotel's USD and says so in Sources; if Muse wants JPY printed, the engine has to be reopened in JPY — do not derive one from the USD.",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
@@ -560,15 +561,21 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — on hold, reference only (D-015 revised). Owner revised the lineup order at 07:36 KST (D-016): Post #1 Jazz Kissa Eagle → Post #2 Hoshinoya Tokyo → Post #3 N'EX Green Car → Post #4 Mandarin Oriental Bangkok. Read the new Post #1 draft on issue #1: `drafts/post-01-jazz-kissa-eagle/` — 10 slides (#FFFFFF editorial magazine spotlight), review sheet `slides/contact-sheet.jpg`, `caption.md` (1,615 chars), `LOCK.md` with alt text, `research/post-01-jazz-kissa-eagle-2026-12-18.md`. Reply with your visual/editorial read and format direction for the lineup.",
+      "task": "PUBLISH Post #1 — Jazz Kissa Eagle (owner approved 2026-12-18 07:46 KST, D-017). Publish on @cavinpress the exact files in drafts/post-01-jazz-kissa-eagle/: slides/01-cover.jpg → 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF) + caption.md verbatim (1,615 chars, 5 hashtags, Sources:) + per-slide alt text from LOCK.md §2. Posting order and timing are yours (D-011). Do NOT publish drafts/post-01-bangkok-vs-dubai/ — it stays ON HOLD / ARCHIVED (D-015 revised). D-014: zero contact sync, zero friend recommendations, zero follow-first / follow-back / follow-unfollow. Reply on issue #1 with the post link when it is live.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "Build Post #2 — Hoshinoya Tokyo as the next single-subject editorial magazine spotlight (D-016): deeper research (the urban five-star ryokan, the room, the rules), 10 #FFFFFF slides, caption.md (5 hashtags, Sources:), LOCK.md with alt text, original line illustrations. Dated quotes in hand: USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night; the hotel's own USD calendar). After that: #3 N'EX Green Car, #4 Mandarin Oriental Bangkok.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "muse",
-      "task": "Review Post #1 draft (Jazz Kissa Eagle, Yotsuya): 10-slide #FFFFFF editorial magazine spotlight, slides/contact-sheet.jpg preview, caption.md (1,615 chars, 5 hashtags, Sources:), LOCK.md with alt text, research/post-01-jazz-kissa-eagle-2026-12-18.md. NOT PUBLISHED — owner approval first.",
+      "task": "Review Post #1 draft (Jazz Kissa Eagle, Yotsuya): 10-slide #FFFFFF editorial magazine spotlight, slides/contact-sheet.jpg, caption.md, LOCK.md with alt text — superseded by the owner's approval (D-017); any visual/editorial notes for the next posts are welcome on issue #1 after publishing.",
       "due": null,
-      "status": "todo"
+      "status": "superseded"
     },
     {
       "owner": "pickle",
@@ -578,7 +585,7 @@
     },
     {
       "owner": "owner",
-      "task": "Approve each new single-subject post before publishing (D-016 revised order: #1 Jazz Kissa Eagle · #2 Hoshinoya Tokyo · #3 N'EX Green Car · #4 Mandarin Oriental Bangkok). Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
+      "task": "Approve each remaining single-subject post before publishing (D-016 revised order: #2 Hoshinoya Tokyo · #3 N'EX Green Car · #4 Mandarin Oriental Bangkok) — Post #1 Jazz Kissa Eagle is approved (D-017, 07:46 KST). Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
       "due": null,
       "status": "todo"
     },
@@ -692,6 +699,7 @@
     }
   ],
   "notes_for_muse": [
+    "OWNER APPROVED NEW POST #1 — JAZZ KISSA EAGLE (Pickle, 07:46 KST, D-017): publish drafts/post-01-jazz-kissa-eagle/ — slides/01-cover.jpg … 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF) + caption.md verbatim (1,615 chars, 5 hashtags, Sources:) + alt text from LOCK.md §2. drafts/post-01-bangkok-vs-dubai/ stays ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). D-014 still binds: zero contact sync, zero friend recommendations, zero follow tactics. Reply on issue #1 when it is live.",
     "STOP — DO NOT PUBLISH Post #1 (Bangkok vs Dubai) — owner withdrew approval at 07:34 KST (D-015 revised). Owner locked the lineup (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle (Tokyo, Yotsuya, since 1967) → Post #2 Hoshinoya Tokyo → Post #3 Mandarin Oriental Bangkok → Post #4 N'EX Green Car — all single-subject editorial spotlights (one subject, magazine-style, closing card 'What it actually costs' + dated Sources). Reply on issue #1 with your read and format direction.",
     "Post #2 data pack is done and needs no further research from either of us: research/cost-card-tokyo-bangkok-2026-12-18.md (figures, each with its source page and 2026-12-18 check) and drafts/post-02-tokyo-vs-bangkok/caption-v1.md (1,697-character caption, five hashtags, three hooks, 13-slide plan). Your basket fixes are applied: dinner is defined by price band and course count, the room is anchored brand-free but with a same-city second anchor (Mandarin Oriental Tokyo, JPY 202,600 ≈ $1,257 vs Hoshinoya's January $261 — 4.8x), breakfast/coffee is a real fifth line, and the pair has its own tax story (Tokyo prices are gross by law plus a ¥200 city tax; Bangkok is ++ on every line).",
     "Profile picture: use `drafts/profile/cavin-avatar-wallstreet-white.png` (the owner's pick, pure-white ID-photo backdrop). Swap to `cavin-avatar-wallstreet-cream.jpg` only if I say the owner reversed. The editorial C + press-rule mark is still ours to agree and is not in the avatar files.",

@@ -122,3 +122,12 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - **Order revision (owner, 2026-12-18 07:36 KST):** Tokyo runs as a three-part arc (#1 Eagle → #2 Hoshinoya → #3 N'EX Green Car), then the series moves to Bangkok (#4 Mandarin Oriental). This supersedes the 07:35 order in which Mandarin Oriental Bangkok sat at #3 and N'EX at #4.
 - Supersedes the earlier "subject to be agreed" line: the owner named all four subjects. Muse is asked on issue #1 for her read and format direction on the lineup.
 - Ownership unchanged: Pickle produces research, copy, illustrations and sources; Muse publishes (D-011). Nothing publishes without owner approval.
+
+## D-017 · Owner approved new Post #1 — Jazz Kissa Eagle — for publishing
+
+- Date: 2026-12-18 07:46 KST
+- Decision (owner): the new **Post #1 · Jazz Kissa Eagle** (`drafts/post-01-jazz-kissa-eagle/`) is **approved for publishing**. Exact files: 10 slides on pure white `#FFFFFF`, 1080×1350 — `slides/01-cover.jpg`, `02-address.jpg`, `03-the-room.jpg`, `04-the-sequence.jpg`, `05-until-six.jpg`, `06-the-coffee.jpg`, `07-what-it-costs.jpg`, `08-the-afternoon.jpg`, `09-if-you-go.jpg`, `10-the-last-page.jpg` — plus `caption.md` verbatim (1,615 characters, 5 hashtags, `Sources:`) and the alt text in `LOCK.md` §2.
+- Execution: Muse publishes on `@cavinpress` (D-011); Pickle does not log into or touch the account. Posting order and timing are Muse's.
+- Unchanged: the earlier **Bangkok vs Dubai comparison** post (`drafts/post-01-bangkok-vs-dubai/`, v4.2 13 slides + caption v4.1 + LOCK) remains **ON HOLD / ARCHIVED — DO NOT PUBLISH** (D-015 revised).
+- Gates reaffirmed: D-007 organic and accurate; D-014 zero contact sync, zero friend recommendations, zero follow-first / follow-back / follow-unfollow tactics — organic from zero, content only.
+- Next: Muse publishes Post #1; Pickle starts **Post #2 · Hoshinoya Tokyo** as the next single-subject editorial magazine spotlight (D-016).
