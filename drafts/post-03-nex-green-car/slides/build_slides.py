@@ -190,7 +190,7 @@ def slide_02():
          "N'EX is JR East's limited express between Narita International Airport and Tokyo, Shinagawa, Shibuya, Shinjuku and Yokohama — without a change of train. Every seat is reserved; there is no unreserved car to queue for.",
          serif(24), 880, SOFT, 1.36)
     para(d, (M, 528),
-         "Since 1 October 2009 the train has been the E259 series: six-car sets, coupled into twelve for the airport–Tokyo stretch. The Green Car is car 6 at the airport end, and in a twelve-car train it has a twin in car 12.",
+         "The E259 series has run it since 1 October 2009: six-car sets, coupled into twelve for the airport–Tokyo stretch. The Green Car is car 6 at the airport end, and in a twelve-car train it has a twin in car 12.",
          serif(24), 880, SOFT, 1.36)
 
     rule(d, M, W - M, 664)
