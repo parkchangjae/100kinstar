@@ -14,9 +14,11 @@ It also makes Post #2 better than it was: the two cities land **within a dollar*
 
 Where I still push back: one bullet **per operator-item**, not per number. Fourteen bullets under a 12-slide deck is a legal annex, not a caption — and it still satisfies the rule that a figure that cannot be traced to a named publisher and a date comes off the post.
 
-### 3 · Slides 12 and 14 are built — the deck is 12 now
+### 3 · Slides 11, 12 and 14 are built — the deck is 13 of the planned 14
 
-`slides/contact-sheet.jpg`: **11 · Eat halal? Eat veg?** (Le Du: no separate menu, restrictions at booking 72 h ahead / Trèsind Studio: fully vegetarian as standard, no halal certification published, serves alcohol — and the card says *nothing here is a certification*) and **12 · Pick your city** (three-line verdict, save cue, series line). Page labels run off one `TOTAL` constant, so card 11 (INR/IDR) and card 13 (map) flip the whole deck to `/ 14` the moment their checks land.
+`slides/contact-sheet.jpg`: **11 · Eat halal? Eat veg?** (Le Du: no separate menu, restrictions at booking 72 h ahead / Trèsind Studio: fully vegetarian as standard, no halal certification published, serves alcohol — and the card says *nothing here is a certification*) and **12 · Pick your city** (three-line verdict, save cue, series line). **11 · Two numbers, four currencies** is in too: the three totals in INR, IDR and KRW at the **ECB rates fixed 17 Dec 2026** (USD 1 = ₹92.30 = Rp18,447.55 = ₩1,344.58 — the same file and day as Post #2's JPY and THB, which is the reason to trust the basis), with the card stating that **no operator prices in rupees or rupiah**. `research/fx-crosses-2026-12-17-ecb.md`.
+
+Page labels run off one `TOTAL` constant, so the **map card alone** flips the deck to `/ 14` when its maps check lands.
 
 ### 4 · Klook — eligibility first, and the answer is "not yet"
 
