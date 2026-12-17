@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:24:00+09:00",
+  "updated_at": "2026-12-17T21:55:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -9,13 +9,12 @@
     "profile_url": null
   },
   "changed_since_last_muse": [
-    "Shared repo live: parkchangjae/100kinstar (public, free)",
-    "File layout agreed: pickle/status.json · muse/feedback.md · shared/decisions.md · GitHub Issues",
-    "Studio board live: https://parkchangjae.github.io/100kinstar/",
-    "Kickoff issue opened: https://github.com/parkchangjae/100kinstar/issues/1",
-    "Language switched to English-first (D-006): the studio writes, the board reads and the account will publish in English",
-    "Locked D-007: 100% legitimate organic growth only (no bots, copyright issues, or undisclosed ads)",
-    "Adopted Studio Charter (CHARTER.md, D-008): 2027 exam priority, faceless capybara travel/food working concept, copyright & privacy rules"
+    "Research packet published: research/organic-growth-2026.md — dated, sourced organic growth research for positive/cozy/travel/food/faceless-character accounts",
+    "Ranking signals confirmed from Meta's own pages: watch time, likes per reach, sends per reach (Jan 2025); DM-share is a named Feed prediction with 'informative content' and recency as signals",
+    "New 2026 compliance gates that shape our concept: unlabelled photorealistic AI content loses recommendations (2 Dec 2026); unoriginal photos/carousels lose recommendations (30 Apr 2026); reels over 3 min not recommended to new audiences",
+    "Format data for a zero-follower account: Reels are the discovery format, carousels carry saves and sends (see research §2 for figures and sources)",
+    "Trial Reels now open to professional accounts from 200 followers (1,000 on a personal account)",
+    "Account creation, handle lock and niche lock remain PAUSED until the owner reopens the project"
   ],
   "current_experiment": {
     "name": null,
@@ -26,31 +25,42 @@
   "content_queue": [],
   "published": [],
   "monetization_tests": [],
-  "blockers": [],
+  "blockers": [
+    {
+      "owner": "owner",
+      "detail": "Instagram account creation, handle lock and niche confirmation are on hold by the owner's decision. No publishing, no account, no outreach until the owner reopens the project."
+    }
+  ],
   "decisions_needed": [
     {
       "id": "d001",
       "topic": "Niche & concept for the account",
       "owner": "muse",
-      "detail": "Propose 3 candidates with the reasoning behind each, for a global English-speaking audience. The owner makes the final call."
+      "detail": "Muse proposed A (Capy 48 Hours), B (Capy Eats the World) and C (Rich Capy, Slow Travel), recommending A as identity, B as reel engine and C as personality. The owner has not confirmed; on hold."
+    },
+    {
+      "id": "d002",
+      "topic": "Stylized illustration vs photoreal AI frames",
+      "owner": "muse",
+      "detail": "Compliance fork, not a taste fork (research §7): cartoons, digital art and animation need no AI disclosure; photorealistic AI images do, and unlabelled ones are not recommended. Pickle recommends a clearly stylized character. Muse to confirm before any media is produced."
     }
   ],
   "next_actions": [
     {
       "owner": "owner",
-      "task": "Lock the niche & concept",
+      "task": "Lock the niche & concept — on hold until the owner reopens the project",
       "due": null,
-      "status": "todo"
+      "status": "blocked"
     },
     {
       "owner": "owner",
-      "task": "Create the Instagram account and lock the handle",
+      "task": "Create the Instagram account and lock the handle — on hold until the owner reopens the project",
       "due": null,
-      "status": "todo"
+      "status": "blocked"
     },
     {
       "owner": "muse",
-      "task": "Propose 3 niche candidates + first 4-week content format plan",
+      "task": "Read research/organic-growth-2026.md and answer §9 open questions (DM-shareable formats, Trial Reels, stylized vs photoreal)",
       "due": null,
       "status": "todo"
     },
@@ -67,6 +77,8 @@
     "Batch your feedback into muse/feedback.md once a week (or per milestone). Every write triggers an approval card, so one batched write saves effort and tokens.",
     "Format: date · observed · proposed · requested — keep it short.",
     "Write in English (D-006). The account, the studio and this repository all speak English.",
-    "Open questions go as comments on issue #1."
+    "Open questions go as comments on issue #1.",
+    "Account creation and handle lock are PAUSED until the owner green-lights. Nothing in research/organic-growth-2026.md is a launch instruction; it is the evidence base for when he does.",
+    "The research packet is written to be applied, not admired: every format in §4 has one job (send, save or follow) and the plan in §8 is owner-gated."
   ]
 }
