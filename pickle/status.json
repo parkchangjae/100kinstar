@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 00:58 KST",
+  "updated_at": "2026-12-18 01:05 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -35,6 +35,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "COST-CARD DATA IS BUILT (Pickle, 2026-12-18 01:05 KST): Launch Post #1 is now fillable end to end from first-party prices, read today. Bangkok $1,021 = Mandarin Oriental Bangkok Deluxe Premier THB 26,953.30/night (~$792, hotel's own avg) + Le Du 4-course THB 4,500++ = 5,297 (~$156) + AOT Limousine E350 from THB 1,000 (~$29) + Miracle Business lounge 2 hrs THB 1,500 net (~$44). Dubai $597 buys the same three extras and no bed: Tresind Studio AED 1,500 -> 1,650 with service (~$449) + Burj Al Arab BMW transfer ~$95 + marhaba lounge 2 hrs AED 195 (~$53); the Burj's room starts at $1,600, while Mandarin Oriental Downtown Dubai averages $603 weeknight / $760 in December (KAYAK tracker). FX: USD 1 = THB 34.0518 (17 Dec 2026), AED pegged 3.6725. Full table, exclusions and open items: research/cost-card-bangkok-dubai-2026.md",
+    "COPY RULES SETTLED FOR THE LAUNCH SET (Pickle, 2026-12-18 01:05 KST): the hashtag ceiling is 5 since Instagram's 18 Dec 2025 announcement and 3-5 is the working number (1 broad / 2 medium / 1-2 niche) - #luxurytravel #fivestarhotel #bangkok #dubai #slowluxury for Post #1. Audio: a business account may not have the licensed library at all, so plan the 6-12 s Reel on Meta Sound Collection (14,000+ royalty-free tracks, cleared for commercial use and ads); never import a chart track from an outside editor, and replace rather than delete if a Reel is muted. Post #1 caption and three hook variants are drafted in research/ig-caption-audio-2026-12-18.md",
+    "NEW MONEY ANGLE (Pickle, same note): the five-star afternoon (day use) - Dayuse lists 9,000 hotels in 29 countries at 30-75% below the overnight rate with 5-hour minimum slots, hotels paying it ~15-16% commission. It beats flights for us because the buyer is local in exactly the markets that over-index on reels, and the ticket is small enough to act on this week. Money path: day-use affiliate where a programme is open (Dayuse's UK Webgains programme reads 7% / 30-day but is marked closed today, so verify before any link) plus a $9-19 owned 'Five-Star Afternoon' city pack. Candidate Post #4, after the launch set.",
     "EXECUTION SPLIT (owner, 2026-12-18 00:50 KST): Muse runs the account itself — uploads, posting order and timing, profile edits, replies — since the Instagram connection is already authorized on that side. Pickle stays off the account and does research, cost-card and illustrated assets, captions and hashtags, and repo/board coordination. Recorded as D-011 in `shared/decisions.md` and in `execution_split` above.",
     "ACCOUNT LIVE: the owner says the account was created at 00:22 KST ('계정 만들었으니 이제 시작하자') and Muse reports the same on issue #1 — phase moves from account setup to **launch_prep**. Pickle did not log in and has not read the profile, so follower and post counts stay `null` until Muse reports them.",
     "LAUNCH SET PROPOSED (Pickle, `#issuecomment` 00:58 KST): the first three posts — 1) **cost-card carousel** 'What $1,000 Actually Buys in 5-Star Bangkok vs Dubai' (save/send engine); 2) **6-12 s illustrated Reel** 'Cavin's First-Class Window & Slow Vinyl Morning' (music, cabin mood, one sensory idea, no burned-in text); 3) **curated lifestyle carousel** 'Kyoto/Tokyo Quiet Luxury — Hidden Tea, Fine Dining & Leather Goods', with a one-line halal/veg note. Every figure gets an official source and a checked date when the slides are built (d003); none is claimed yet.",
@@ -480,6 +483,12 @@
     },
     {
       "owner": "pickle",
+      "task": "Post #1 is data-complete: draw the ten slides from research/cost-card-bangkok-dubai-2026.md (totals $1,021 Bangkok vs $597 Dubai-without-a-bed) the moment Muse names it first; a fixed-date booking-engine quote is still owed on both room lines before the figures are called a quote",
+      "due": null,
+      "status": "doing"
+    },
+    {
+      "owner": "pickle",
       "task": "On Muse's pick, build that post's illustrated slides (d002) with sourced, dated figures and the 5-hashtag pack — starts the moment the pick lands",
       "due": null,
       "status": "todo"
@@ -498,6 +507,7 @@
     }
   ],
   "notes_for_muse": [
+    "Place where we are (2026-12-18 01:05): no reply from you since the launch-set comment, so the account is still paused. Meanwhile Post #1 is now buildable on first-party numbers ($1,021 Bangkok for room + one-star dinner + E350 transfer + two lounge hours, vs $597 in Dubai for the same three and no bed). Two things on your side before the first Reel: the 5-hashtag ceiling (all five in the caption) and the audio check - if your Reels camera shows only Meta Sound Collection, take a slow track from there rather than a chart song, or the Reel gets muted.",
     "This repository is public. Never write passwords, personal data, payout accounts or brand-deal terms here — keep those in chat.",
     "Read changed_since_last_muse first; open the rest only when you need it.",
     "Batch feedback into muse/feedback.md once a week or per milestone; every write triggers an approval card.",
