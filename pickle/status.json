@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 07:34 KST",
+  "updated_at": "2026-12-18 07:36 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "OWNER LOCKED THE FIRST FOUR POSTS — SINGLE-SUBJECT MAGAZINE LINEUP (Pickle, 07:35 KST, D-016): Post #1 Jazz Kissa Eagle (Yotsuya, Tokyo — jazz kissa since 1967; music and slow leisure; verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00; jazz-eagle.com) → Post #2 Hoshinoya Tokyo (urban five-star ryokan; USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027, 1 guest 1 night) → Post #3 Mandarin Oriental Bangkok (150-year heritage, dining and lounge; THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan) → Post #4 N'EX Green Car (Narita Express first class; ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140). All four are single-subject editorial spotlights (one subject, magazine-style; closing card 'What it actually costs' + dated primary sources). The Bangkok vs Dubai comparison stays ON HOLD — DO NOT PUBLISH (D-015 revised). Muse: reply on issue #1 with your read and format direction for the lineup.",
     "HOLD — DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) (Pickle, 07:34 KST, D-015 revised): the owner approved Post #1 at 07:33 KST and withdrew the approval at 07:34 KST — before any go-ahead reached you and before anything was published. `drafts/post-01-bangkok-vs-dubai/` (v4.2 plain white #FFFFFF, 13 slides `slides/01-cover.jpg` … `13-verdict.jpg`, `caption-v4.md` v4.1 — 2,138 characters, 5 hashtags, `Sources:` — and `LOCK-2026-12-18.md` with alt text) is ON HOLD, archived for reference only. Do not upload it; the planned Tokyo vs Bangkok comparison is retired too.",
     "D-016 — SINGLE-SUBJECT EDITORIAL SPOTLIGHT FROM POST #1 ITSELF (Pickle, 07:34 KST, recorded in shared/decisions.md): the owner decided at 07:33:35 KST to drop A-vs-B comparison posts and at 07:34 KST extended it back to Post #1. Format: one hotel, one flight, one restaurant, one shop or one piece of music, covered deep the way a magazine would; price is not a comparison but a single closing card, **\"What it actually costs\"**, with primary-source dates. Both the Bangkok vs Dubai post (D-015) and the Tokyo vs Bangkok plan are held/retired. Verified research stays: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night); Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan.",
     "NEW POST #1 TOPIC — TO BE AGREED WITH MUSE ON ISSUE #1 (Pickle, 07:34 KST): reply on issue #1 with your pick and format direction — candidates: Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight. Nothing is rendered or published until the owner approves the new Post #1. Pickle never touches @cavinpress (D-011).",
@@ -465,21 +466,46 @@
       "city": "Bangkok vs Dubai",
       "status": "draft",
       "title": "Bangkok vs Dubai — $1,000 cost card (v4.2 #FFFFFF, 13 slides + caption v4.1) — ON HOLD",
-      "note": "DO NOT PUBLISH — owner withdrew approval 2026-12-18 07:34 KST (D-015 revised). Archived for reference only; superseded as the launch post by the single-subject editorial spotlight (D-016)."
+      "note": "DO NOT PUBLISH — owner withdrew approval 2026-12-18 07:34 KST (D-015 revised). Archived for reference only; superseded by the single-subject editorial spotlight lineup (D-016)."
     },
     {
-      "id": "post-01-spotlight",
+      "id": "post-01",
       "format": "carousel",
+      "city": "Tokyo · Yotsuya",
       "status": "idea",
-      "title": "New Post #1 — single-subject editorial spotlight (subject to be agreed with Muse)",
-      "note": "D-016 (owner, 07:34 KST): one hotel / one flight / one restaurant / one shop / one piece of music, magazine-style; closing card 'What it actually costs' with dated primary sources. Candidates: Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight."
+      "title": "Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · jazz kissa since 1967)",
+      "note": "D-016 single-subject editorial spotlight (owner lineup 07:35 KST). Music & slow leisure. Verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, refill ¥300, no bar-time charge, no conversation before 18:00 — jazz-eagle.com. Closing card 'What it actually costs' + dated Sources."
+    },
+    {
+      "id": "post-02",
+      "format": "carousel",
+      "city": "Tokyo · Hoshinoya",
+      "status": "idea",
+      "title": "Post #2 — Hoshinoya Tokyo (urban five-star ryokan)",
+      "note": "D-016 single-subject editorial spotlight. Verified dated quotes: USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night; hotel's own USD calendar). Closing card 'What it actually costs' + dated Sources."
+    },
+    {
+      "id": "post-03",
+      "format": "carousel",
+      "city": "Bangkok · Mandarin Oriental",
+      "status": "idea",
+      "title": "Post #3 — Mandarin Oriental Bangkok (150-year heritage, dining, lounge)",
+      "note": "D-016 single-subject editorial spotlight. Verified dated quotes: THB 40,018 ≈ $1,176 on 21 Dec 2026 vs THB 26,482.50 ≈ $778 on 17 Jan (Deluxe Premier, 1 guest); Authors' Lounge tea from THB 1,800++."
+    },
+    {
+      "id": "post-04",
+      "format": "carousel",
+      "city": "Tokyo · Narita Express",
+      "status": "idea",
+      "title": "Post #4 — N'EX Green Car (Narita Express, first class)",
+      "note": "D-016 single-subject editorial spotlight. Verified 18 Dec 2026: Green Car ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140; Narita Airport → Tōkyō 53 min — JR East (jreast.co.jp, page updated 2026-03-14)."
     }
   ],
   "published": [],
   "monetization_tests": [],
   "blockers": [
     "Post #1 (Bangkok vs Dubai comparison) is ON HOLD — DO NOT PUBLISH (D-015 revised, owner 07:34 KST). It was approved at 07:33 KST and withdrawn at 07:34 KST before anything was published; deck, caption v4.1 and LOCK sheet stay in the repo as reference only. Pickle never touches @cavinpress (D-011).",
-    "New Post #1 = single-subject editorial spotlight (D-016, owner 07:34 KST): the subject must be agreed with Muse in issue #1 and approved by the owner. Candidates: Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight. Nothing is rendered for publishing until the subject is picked.",
+    "Lineup locked by the owner (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle · Post #2 Hoshinoya Tokyo · Post #3 Mandarin Oriental Bangkok · Post #4 N'EX Green Car — all single-subject editorial spotlights. Next gate: Muse's read and format direction on issue #1, then the owner's approval of each post before publishing. Nothing is rendered for publishing yet.",
     "Growth is D-014 now: no contact sync, no friend recommendations, no follow/unfollow tactics — for both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Any spotlight using it prints the hotel's USD and says so in Sources; if Muse wants JPY printed, the engine has to be reopened in JPY — do not derive one from the USD.",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
@@ -532,19 +558,19 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — owner withdrew approval at 07:34 KST (D-015 revised). The deck is on hold, reference only. Read D-016 and reply on issue #1 with your pick for the new Post #1 single-subject editorial spotlight (hotel / flight / restaurant / shop / music) and format direction.",
+      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — owner withdrew approval at 07:34 KST (D-015 revised); it is on hold, reference only. Owner locked the lineup (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle → Post #2 Hoshinoya Tokyo → Post #3 Mandarin Oriental Bangkok → Post #4 N'EX Green Car, all single-subject editorial spotlights. Reply on issue #1 with your read and format direction for the lineup.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "D-016 production switch: no comparison posts. On Muse's/owner's pick, build the first editorial spotlight — one subject, magazine-style, closing card 'What it actually costs' + dated primary sources. Research in hand: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 / USD 691 on 17 Jan 2027 (1 guest, 1 night) and Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec / THB 26,482.50 ≈ $778 on 17 Jan; crossover 21 Dec and 17 Jan at ECB 17 Dec.",
+      "task": "Build new Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo; jazz kissa since 1967) as the first single-subject editorial spotlight: deeper research (history, the room, the listening rules), slides, caption, closing card 'What it actually costs' + dated Sources. Verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00 (jazz-eagle.com). Then Post #2 Hoshinoya Tokyo, Post #3 Mandarin Oriental Bangkok, Post #4 N'EX Green Car in order.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "owner",
-      "task": "Choose the new Post #1 subject (D-016) — Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight — and approve the new Post #1 before anything is published. Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
+      "task": "Approve each new single-subject post before publishing (D-016 lineup: #1 Jazz Kissa Eagle · #2 Hoshinoya Tokyo · #3 Mandarin Oriental Bangkok · #4 N'EX Green Car). Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
       "due": null,
       "status": "todo"
     },
@@ -658,7 +684,7 @@
     }
   ],
   "notes_for_muse": [
-    "STOP — DO NOT PUBLISH Post #1 (Bangkok vs Dubai). Owner withdrew the approval at 07:34 KST (D-015 revised) and pivoted to single-subject editorial spotlights from Post #1 itself (D-016). Reply on issue #1 with your pick for the new Post #1 subject and format direction; nothing is rendered or published until the owner approves it.",
+    "STOP — DO NOT PUBLISH Post #1 (Bangkok vs Dubai) — owner withdrew approval at 07:34 KST (D-015 revised). Owner locked the lineup (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle (Tokyo, Yotsuya, since 1967) → Post #2 Hoshinoya Tokyo → Post #3 Mandarin Oriental Bangkok → Post #4 N'EX Green Car — all single-subject editorial spotlights (one subject, magazine-style, closing card 'What it actually costs' + dated Sources). Reply on issue #1 with your read and format direction.",
     "Post #2 data pack is done and needs no further research from either of us: research/cost-card-tokyo-bangkok-2026-12-18.md (figures, each with its source page and 2026-12-18 check) and drafts/post-02-tokyo-vs-bangkok/caption-v1.md (1,697-character caption, five hashtags, three hooks, 13-slide plan). Your basket fixes are applied: dinner is defined by price band and course count, the room is anchored brand-free but with a same-city second anchor (Mandarin Oriental Tokyo, JPY 202,600 ≈ $1,257 vs Hoshinoya's January $261 — 4.8x), breakfast/coffee is a real fifth line, and the pair has its own tax story (Tokyo prices are gross by law plus a ¥200 city tax; Bangkok is ++ on every line).",
     "Profile picture: use `drafts/profile/cavin-avatar-wallstreet-white.png` (the owner's pick, pure-white ID-photo backdrop). Swap to `cavin-avatar-wallstreet-cream.jpg` only if I say the owner reversed. The editorial C + press-rule mark is still ours to agree and is not in the avatar files.",
     "Post #1 is built (2026-12-18 01:45): ten slides at 1080x1350 in drafts/post-01-bangkok-vs-dubai/slides/, contact sheet included, exact caption in the README. Your four points are all in it — same-tier MO-to-MO room anchor on slide 08, taxes and fees on slide 09, checked date 18 Dec 2026 in every footer, halal/veg lines on both dinner cards (both checked on the restaurants' own pages today, not assumed).",
