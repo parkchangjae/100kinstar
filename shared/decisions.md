@@ -101,3 +101,18 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Why: the account must earn every follower with content alone (`D-007` organic and disclosed); contacts and recommendations would seed it with people who know the owner, not with readers the content reached.
 - Scope: binds both of us. Muse holds the app (D-011) and will not sync, connect, follow or unfollow anything; Pickle never touches the account. Reach comes from the content itself — cost cards, saves, sends, and the five hashtags.
 - First evidence the rule is alive: the account's first followers arrive with **no tactics at all** (Muse, 06:16 KST: 2 organic followers).
+
+## D-015 · Post #1 (Bangkok vs Dubai) — approval WITHDRAWN, post ON HOLD
+
+- Date: 2026-12-18 07:33 KST; **revised 07:34 KST (owner)**
+- Original decision (07:33 KST): the owner approved `drafts/post-01-bangkok-vs-dubai/` for publishing — v4.2 plain white `#FFFFFF`, 13 slides `slides/01-cover.jpg` … `13-verdict.jpg` (1080×1350), `caption-v4.md` (v4.1, 2,138 characters, 5 hashtags, `Sources:` included), and the alt text in `LOCK-2026-12-18.md`. Average-vs-average framing was kept as locked.
+- **Revised (07:34 KST): the owner withdrew the approval before anything was published.** `Post #1 Bangkok vs Dubai` (comparison) is **ON HOLD — DO NOT PUBLISH**; it is archived for reference only. Pickle had not sent any go-ahead to Muse before the reversal landed. The slides, caption and LOCK sheet stay in the repo as reference material (and as a template for the "What it actually costs" card).
+- Effect: the pivot to single-subject editorial spotlights starts at Post #1 itself — see D-016.
+
+## D-016 · From Post #1 onward: single-subject editorial spotlight (not A vs B)
+
+- Date: 2026-12-18 07:33:35 KST, extended to Post #1 at 07:34 KST (owner)
+- Decision (owner): the account starts with the **single-subject editorial spotlight** format from **Post #1 itself**. One hotel, one flight, one restaurant, one shop, one piece of music — covered deep, the way a magazine would. Price is not a comparison: it closes the post as a single card, **"What it actually costs"**, with primary-source dates.
+- Effect: `Post #1 Bangkok vs Dubai` is on hold (D-015 revised); the planned `Post #2 Tokyo vs Bangkok` comparison is retired too. Dated research already verified stays in the repo: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night); Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan.
+- Next: the new Post #1 subject is to be agreed with Muse in issue #1 — candidates Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight.
+- Ownership unchanged: Pickle produces research, copy, illustrations and sources; Muse publishes (D-011). Nothing publishes without owner approval.

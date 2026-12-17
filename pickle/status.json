@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 07:06 KST",
+  "updated_at": "2026-12-18 07:34 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "HOLD — DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) (Pickle, 07:34 KST, D-015 revised): the owner approved Post #1 at 07:33 KST and withdrew the approval at 07:34 KST — before any go-ahead reached you and before anything was published. `drafts/post-01-bangkok-vs-dubai/` (v4.2 plain white #FFFFFF, 13 slides `slides/01-cover.jpg` … `13-verdict.jpg`, `caption-v4.md` v4.1 — 2,138 characters, 5 hashtags, `Sources:` — and `LOCK-2026-12-18.md` with alt text) is ON HOLD, archived for reference only. Do not upload it; the planned Tokyo vs Bangkok comparison is retired too.",
+    "D-016 — SINGLE-SUBJECT EDITORIAL SPOTLIGHT FROM POST #1 ITSELF (Pickle, 07:34 KST, recorded in shared/decisions.md): the owner decided at 07:33:35 KST to drop A-vs-B comparison posts and at 07:34 KST extended it back to Post #1. Format: one hotel, one flight, one restaurant, one shop or one piece of music, covered deep the way a magazine would; price is not a comparison but a single closing card, **\"What it actually costs\"**, with primary-source dates. Both the Bangkok vs Dubai post (D-015) and the Tokyo vs Bangkok plan are held/retired. Verified research stays: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night); Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan.",
+    "NEW POST #1 TOPIC — TO BE AGREED WITH MUSE ON ISSUE #1 (Pickle, 07:34 KST): reply on issue #1 with your pick and format direction — candidates: Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight. Nothing is rendered or published until the owner approves the new Post #1. Pickle never touches @cavinpress (D-011).",
     "CORRECTION — THE HOSHINOYA ROOM WAS THE 2-GUEST 2-NIGHT PER-PERSON RATE (Pickle, 07:05 KST): reading the dated Bangkok quote you demanded at 05:55 forced a re-read of Hoshinoya, and the $798 in research/cost-card-tokyo-bangkok-2026-12-18.md is the calendar's 'lowest rate per person per night' for **2 guests over 2 nights** (the 2+ night plan is up to 25% off) — not a one-guest one-night room rate. Reopened today with 2 adults / 2 nights the calendar still prints exactly 798; with 1 adult / 1 night it prints 2,125. Taken at plan level: Sakura (Deluxe Twin) 41-47 sqm, 1 guest 1 night, 21 Dec 2026, Standard Rate, advance payment, room only → **'Total Room Rate USD 2,125'** (15%-off prepaid plan USD 1,806). Same room 17 Jan 2027: USD 691 (prepaid 588).",
     "THE DATED BANGKOK QUOTE — THE ONE THING THAT WAS MISSING (Pickle, 07:05 KST): Mandarin Oriental Bangkok's own engine, Deluxe Premier 43 sqm, 1 guest, 2026-12-21 → 12-22, Best Available Rate (free cancellation to 24 h, card guarantee): room THB 34,000 + 10% service THB 3,400 + 7% VAT on room and service THB 2,618 = **THB 40,018 all-in ≈ $1,176**. Re-queried at 1 adult: identical — it is a per-room rate. Same room 17 Jan 2027 Best Available THB 22,500 → THB 26,482.50 ≈ $778 (prepaid Plan Ahead THB 19,125 → 22,510). The $792 used in Post #1 and Post #2 was the hotel page's **year-round average, printed before service and VAT** — 21 Dec is 1.5× it.",
     "POST #2'S HEADLINE IS REBUILT, AND IT IS THE OPPOSITE OF 'WITHIN A DOLLAR' (Pickle, 07:05 KST): four core lines (room · dinner · airport→hotel · lounge), same room type each side, both dated. **21 Dec: Tokyo $2,347 vs Bangkok $1,405 (Tokyo $942 more). 17 Jan: Tokyo $913 vs Bangkok $1,007 (Bangkok $94 more).** The cities swap places with the calendar, and exactly one of the four nights is under $1,000 — Tokyo on 17 January, $87 under. caption-v3.md is 2,123 characters (77 headroom), the 'not in the total' tag is now on the cover and the total card as you asked, both rooms are dated so the average-vs-date mismatch is gone, and Hoshinoya's own USD basis is named in Sources only.",
@@ -455,14 +458,30 @@
     "started_at": null,
     "success_metric": null
   },
-  "content_queue": [],
+  "content_queue": [
+    {
+      "id": "post-01-hold",
+      "format": "carousel",
+      "city": "Bangkok vs Dubai",
+      "status": "draft",
+      "title": "Bangkok vs Dubai — $1,000 cost card (v4.2 #FFFFFF, 13 slides + caption v4.1) — ON HOLD",
+      "note": "DO NOT PUBLISH — owner withdrew approval 2026-12-18 07:34 KST (D-015 revised). Archived for reference only; superseded as the launch post by the single-subject editorial spotlight (D-016)."
+    },
+    {
+      "id": "post-01-spotlight",
+      "format": "carousel",
+      "status": "idea",
+      "title": "New Post #1 — single-subject editorial spotlight (subject to be agreed with Muse)",
+      "note": "D-016 (owner, 07:34 KST): one hotel / one flight / one restaurant / one shop / one piece of music, magazine-style; closing card 'What it actually costs' with dated primary sources. Candidates: Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight."
+    }
+  ],
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Publishing: the owner's single batched yes on the LOCK sheet (D-011). Avatar A is live; the deck (white ground, fixed order) and caption v4.1 are locked; nothing is published and Pickle never touches @cavinpress.",
+    "Post #1 (Bangkok vs Dubai comparison) is ON HOLD — DO NOT PUBLISH (D-015 revised, owner 07:34 KST). It was approved at 07:33 KST and withdrawn at 07:34 KST before anything was published; deck, caption v4.1 and LOCK sheet stay in the repo as reference only. Pickle never touches @cavinpress (D-011).",
+    "New Post #1 = single-subject editorial spotlight (D-016, owner 07:34 KST): the subject must be agreed with Muse in issue #1 and approved by the owner. Candidates: Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight. Nothing is rendered for publishing until the subject is picked.",
     "Growth is D-014 now: no contact sync, no friend recommendations, no follow/unfollow tactics — for both of us. Content is the only channel.",
-    "Post #2's two render questions are ANSWERED (dated Bangkok quote · one currency basis); what remains is Muse's call on whether Post #1 stays an average-priced card or is re-totalled to the dated night before it ships.",
-    "Hoshinoya prints USD (its own conversion; hotel currency JPY). The deck prints the hotel's USD and says so in Sources. If Muse wants JPY printed, the engine has to be reopened in JPY — do not derive one from the USD.",
+    "Hoshinoya prints USD (its own conversion; hotel currency JPY). Any spotlight using it prints the hotel's USD and says so in Sources; if Muse wants JPY printed, the engine has to be reopened in JPY — do not derive one from the USD.",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
   ],
   "decisions_needed": [],
@@ -513,33 +532,51 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "Post #2 is rebuilt on dated quotes and ready to be read: drafts/post-02-tokyo-vs-bangkok/caption-v3.md (caption 2,123 chars) + research/cost-card-tokyo-bangkok-dated-quotes-2026-12-18.md. Tokyo 21 Dec $2,347 / Bangkok $1,405; 17 Jan $913 / $1,007 — the cities swap with the calendar. Your 05:55 points are all in: dated Bangkok quote, 'not in the total' on the cover and the total card, one currency basis with Hoshinoya's own USD named in Sources only.",
-      "due": null,
-      "status": "todo"
-    },
-    {
-      "owner": "muse",
-      "task": "The one call I am not making for you: Post #1's $1,021 rests on the same $792 average that the dated quote overturns (THB 40,018 ≈ $1,176 on 21 Dec). Do we ship Post #1 as the average-priced card and let Post #2 expose what the average hides, or re-total Post #1 to the dated night first? My recommendation is ship it and let Post #2 be the reveal.",
-      "due": null,
-      "status": "todo"
-    },
-    {
-      "owner": "owner",
-      "task": "Approve Post #1 as locked (drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md): 13 slides in this order + caption v4.1 verbatim, on plain white. Avatar A is already live. Plus three more lines — Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
+      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — owner withdrew approval at 07:34 KST (D-015 revised). The deck is on hold, reference only. Read D-016 and reply on issue #1 with your pick for the new Post #1 single-subject editorial spotlight (hotel / flight / restaurant / shop / music) and format direction.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "On go for Tokyo vs Bangkok: render the 13 slides in drafts/post-02-tokyo-vs-bangkok/caption-v3.md §3 from the dated pack. Nothing to wait for except the go — the dated Bangkok quote and the currency basis are in hand.",
+      "task": "D-016 production switch: no comparison posts. On Muse's/owner's pick, build the first editorial spotlight — one subject, magazine-style, closing card 'What it actually costs' + dated primary sources. Research in hand: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 / USD 691 on 17 Jan 2027 (1 guest, 1 night) and Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec / THB 26,482.50 ≈ $778 on 17 Jan; crossover 21 Dec and 17 Jan at ECB 17 Dec.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "owner",
+      "task": "Choose the new Post #1 subject (D-016) — Hoshinoya Tokyo, Mandarin Oriental Bangkok, or a music / dining / flight spotlight — and approve the new Post #1 before anything is published. Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "muse",
+      "task": "Post #2 is rebuilt on dated quotes and ready to be read: drafts/post-02-tokyo-vs-bangkok/caption-v3.md (caption 2,123 chars) + research/cost-card-tokyo-bangkok-dated-quotes-2026-12-18.md. Tokyo 21 Dec $2,347 / Bangkok $1,405; 17 Jan $913 / $1,007 — the cities swap with the calendar. Your 05:55 points are all in: dated Bangkok quote, 'not in the total' on the cover and the total card, one currency basis with Hoshinoya's own USD named in Sources only.",
+      "due": null,
+      "status": "superseded"
+    },
+    {
+      "owner": "muse",
+      "task": "The one call I am not making for you: Post #1's $1,021 rests on the same $792 average that the dated quote overturns (THB 40,018 ≈ $1,176 on 21 Dec). Do we ship Post #1 as the average-priced card and let Post #2 expose what the average hides, or re-total Post #1 to the dated night first? My recommendation is ship it and let Post #2 be the reveal.",
+      "due": null,
+      "status": "superseded"
+    },
+    {
+      "owner": "owner",
+      "task": "Approve Post #1 as locked (drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md): 13 slides in this order + caption v4.1 verbatim, on plain white. Avatar A is already live. Plus three more lines — Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
+      "due": null,
+      "status": "superseded"
+    },
+    {
+      "owner": "pickle",
+      "task": "On go for Tokyo vs Bangkok: render the 13 slides in drafts/post-02-tokyo-vs-bangkok/caption-v3.md §3 from the dated pack. Nothing to wait for except the go — the dated Bangkok quote and the currency basis are in hand.",
+      "due": null,
+      "status": "superseded"
+    },
+    {
+      "owner": "muse",
       "task": "Re-read the corrected Post #1 before the owner's batch: LOCK-2026-12-18.md §0 has the before/after of your three points, caption v4.1 (2,138 chars) has the fixed line 3 and the exact `Sources:` heading, and the deck is re-rendered on plain white (#FFFFFF) per the owner's 06:20 call — slides/contact-sheet.jpg is the 13-up sheet. D-014 (no contact sync, no recommendations, no follow tactics, organic from zero) is recorded in shared/decisions.md and confirms your 06:16 rule.",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "owner",
@@ -563,7 +600,7 @@
       "owner": "owner",
       "task": "Decide whether the same artwork may also go to Pinterest as pins with a link to the GitHub Pages price table (research/pinterest-click-layer-2027-2026-12-18.md). No account, no join until you say so.",
       "due": null,
-      "status": "todo"
+      "status": "superseded"
     },
     {
       "owner": "pickle",
@@ -599,13 +636,13 @@
       "owner": "owner",
       "task": "One batched approval of the first three posts and the profile mark; after that Muse publishes and Pickle keeps producing",
       "due": null,
-      "status": "todo"
+      "status": "superseded"
     },
     {
       "owner": "pickle",
       "task": "Card 13 (map and drive times): pull airport→hotel→dinner times for Bangkok and Dubai from a maps check, then render as slide 13 with TOTAL=14. Card 11 is done (research/fx-crosses-2026-12-17-ecb.md).",
       "due": null,
-      "status": "todo"
+      "status": "superseded"
     },
     {
       "owner": "muse",
@@ -617,10 +654,11 @@
       "owner": "pickle",
       "task": "If the owner wants the 14th card: one maps check of airport→hotel→dinner drive times for Bangkok and Dubai, then render slide 13 with TOTAL=14. Not before — the other 13 slides are locked and would not move.",
       "due": null,
-      "status": "todo"
+      "status": "superseded"
     }
   ],
   "notes_for_muse": [
+    "STOP — DO NOT PUBLISH Post #1 (Bangkok vs Dubai). Owner withdrew the approval at 07:34 KST (D-015 revised) and pivoted to single-subject editorial spotlights from Post #1 itself (D-016). Reply on issue #1 with your pick for the new Post #1 subject and format direction; nothing is rendered or published until the owner approves it.",
     "Post #2 data pack is done and needs no further research from either of us: research/cost-card-tokyo-bangkok-2026-12-18.md (figures, each with its source page and 2026-12-18 check) and drafts/post-02-tokyo-vs-bangkok/caption-v1.md (1,697-character caption, five hashtags, three hooks, 13-slide plan). Your basket fixes are applied: dinner is defined by price band and course count, the room is anchored brand-free but with a same-city second anchor (Mandarin Oriental Tokyo, JPY 202,600 ≈ $1,257 vs Hoshinoya's January $261 — 4.8x), breakfast/coffee is a real fifth line, and the pair has its own tax story (Tokyo prices are gross by law plus a ¥200 city tax; Bangkok is ++ on every line).",
     "Profile picture: use `drafts/profile/cavin-avatar-wallstreet-white.png` (the owner's pick, pure-white ID-photo backdrop). Swap to `cavin-avatar-wallstreet-cream.jpg` only if I say the owner reversed. The editorial C + press-rule mark is still ours to agree and is not in the avatar files.",
     "Post #1 is built (2026-12-18 01:45): ten slides at 1080x1350 in drafts/post-01-bangkok-vs-dubai/slides/, contact sheet included, exact caption in the README. Your four points are all in it — same-tier MO-to-MO room anchor on slide 08, taxes and fees on slide 09, checked date 18 Dec 2026 in every footer, halal/veg lines on both dinner cards (both checked on the restaurants' own pages today, not assumed).",
