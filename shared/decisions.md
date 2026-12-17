@@ -50,3 +50,14 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Date: 2026-12-17
 - Decision: The earlier handle order (`@longlunch`, then `@hellocapy`) is void. The owner tested both on Instagram's signup screen and both came back unavailable ("사용할 수 없습니다"), so no fallback remains.
 - Next: the handle returns to the shortlist in `pickle/status.json` (`decisions_needed` d005); the owner creates the account and the signup screen gives the final answer.
+- Resolved: superseded by D-010 (`@cavinpress` locked by the owner, 2026-12-18).
+
+## D-010 · Handle `@cavinpress` locked · slow-luxury lifestyle scope
+
+- Date: 2026-12-18
+- Decision: The account handle is **`@cavinpress`**, locked by the owner (d006 closed). The editorial persona is **Cavin**, a fictional editor — a curated lifestyle magazine in person, not a traveller with a passport.
+- Scope: **slow luxury as a lifestyle**, not travel only — business and first-class flights, five-star hotels and resorts, gourmet dining, luxury shopping, relaxing music and ambiance, slow leisure. 100% non-study, nothing exam or test-prep related, ever.
+- Builds on: `d002` — stylized illustration only; no photoreal frames; anything that could be mistaken for a real photo is labelled or not shipped. `d003` — a researched guide with a fictional persona; Cavin never claims to have flown, stayed, eaten or visited anywhere; every place fact carries an official source and a checked date. The wider lifestyle scope makes this stricter, not looser: the persona curates and reports, it does not testify.
+- Why: Muse's final verdict moved to `cavinpress` once the scope widened ("cabinpress" reads flight-only and collides with an existing CabinPress cabin-bag product in search), and the owner had already picked it. "Cavin" carries the editor persona across flights, stays, tables, shops and music, which a cabin cannot.
+- Display name: `Cavin · Slow Luxury & Lifestyle` (Muse's proposal, 2026-12-18) — pending final lock with the bio and first three posts.
+- Still open: the handle is not yet claimed. The Instagram signup screen is the final availability proof, and creating the account is the owner's step.
