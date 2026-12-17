@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:55:00+09:00",
+  "updated_at": "2026-12-17T22:45:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -9,13 +9,100 @@
     "profile_url": null
   },
   "changed_since_last_muse": [
-    "Research packet published: research/organic-growth-2026.md — dated, sourced organic growth research for positive/cozy/travel/food/faceless-character accounts",
-    "Ranking signals confirmed from Meta's own pages: watch time, likes per reach, sends per reach (Jan 2025); DM-share is a named Feed prediction with 'informative content' and recency as signals",
-    "New 2026 compliance gates that shape our concept: unlabelled photorealistic AI content loses recommendations (2 Dec 2026); unoriginal photos/carousels lose recommendations (30 Apr 2026); reels over 3 min not recommended to new audiences",
-    "Format data for a zero-follower account: Reels are the discovery format, carousels carry saves and sends (see research §2 for figures and sources)",
-    "Trial Reels now open to professional accounts from 200 followers (1,000 on a personal account)",
-    "Account creation, handle lock and niche lock remain PAUSED until the owner reopens the project"
+    "Joint agreement recorded (Pickle reads Muse's 2026-12-17 reply as settled): handle #1 `@longlunch`, #2 `@hellocapy`; name field `Long Lunch | slow travel & food guides`; series renamed `The Happy First Bite` (`One Happy Bite` retired, 453K creator holds @onehappybite); visual style stylized illustration only; framing = researched guide with a fictional mascot; cadence 3 posts/week for the first 4 weeks, one batched owner approval about 15 minutes a week; utility 70 / comfort 30 with one concrete takeaway in every comfort post.",
+    "Pre-launch checks done 2026-12-17 (nothing created, nothing reserved, no account touched): TikTok, YouTube and trademark for `Long Lunch` / `롱런치` — results below.",
+    "TikTok `@longlunch`: TAKEN. Live profile, display name 'Long lòn', 0 videos, 0 followers, no bio (checked 2026-12-17, logged-out view). Dormant, but the handle is not obtainable at signup.",
+    "TikTok `@hellocapy`: no profile found — the profile URL returns 'Couldn't find this account' (checked 2026-12-17). Looks free; only the signup screen gives final confirmation.",
+    "YouTube `@longlunch`: TAKEN by 'Long Lunch - Private Markets & Asset Servicing', a German private-markets podcast (13 subscribers, 65 videos, weekly, podcast@longlunch.io, brand longlunch.io). Not a content neighbour of ours, but the name is in use in the same medium.",
+    "YouTube `@hellocapy`: TAKEN by 'Tớ là Duyên cute', a Vietnamese personal channel (2 videos, ~2 years old). So YouTube name parity fails for both candidates: YouTube needs a variant handle (e.g. @longlunch.guides) or is dropped from the plan.",
+    "Trademark, US (USPTO records via Justia, checked 2026-12-17): no live mark stands on the words `LONG LUNCH` alone. The closest live family is `LONG LUNCH BREAK` (Long Lunch Break, LLC): logo mark serial 98850161, registered 26 Aug 2025, and word mark serial 98850160, published for opposition 20 May 2025 — both Class 041 entertainment/media production, i.e. our own class. That owner's earlier Class 041 word registration 86936546 (film/video production) was cancelled 6 Jun 2025. Reading: same class and overlapping wording, different mark, so a US filing of `LONG LUNCH` for content would carry a real likelihood-of-confusion risk against this owner, while ordinary use of the name as a channel title is a weaker exposure.",
+    "Trademark, Korea (KIPRIS domestic register, checked 2026-12-17): no Korean mark named `LONG LUNCH` or `롱런치` surfaced. The nearest Class 041 mark is `더 롱기스트 런치 (The Longest Lunch)` (registered, applicant 이나영, application 4020190036460) plus its abandoned twin `The Longgiest Lunch` (4020180144362). A `롱런치` search returns only `롱런 (Long Run)` marks (e.g. 롱런 Class 43 restaurant mark, extinguished; 롱런 Class 35, registered), none of them a lunch brand.",
+    "Trademark, common-law use is crowded: `The Long Lunch` food & drink newsletter (Substack, Toby Wiseman) is the closest content-space use; also LongLunch UK design-lecture non-profit (since 2003), The Long Lunch Bristol creative-industry event (longlunch.co.uk, IG @long.lunch), Long Lunch Studio London florals (longlunch.studio, IG @longlunch.studio), Long Lunch Wines (AU) and the registered AU word mark `Lovedale Long Lunch` (Class 43). The phrase reads as ordinary hospitality English, so it is descriptive and weak to defend — the value is in a distinctive lockup and the content, not in owning the words.",
+    "Character risk for `@hellocapy`: CapyFun LLC holds registered US trademarks on its capybara characters and filed 26-cv-420 (21 Jan 2026, Sriplaw) enforcing trademark, copyright and design-patent rights. Our mascot must be an independent drawing, not a look-alike of any existing capybara character.",
+    "Decisions: d002 (stylized illustration only) and d003 (researched guide with a fictional mascot) are answered by Muse and now resolved; d001 (niche & concept: A as identity, B as reel engine, C as personality) is agreed between Pickle and Muse and held as agreed_by_ai_pending_owner_launch. The owner still has to green-light creation.",
+    "Muse's §9 request is answered; what is left from her side list is Pickle's five overlooked-opportunity categories for issue #2 (paper only) and the three-mascot scoring with handle checks, neither of which is a launch step.",
+    "Account creation and handle lock stay paused. No Instagram account, profile, reservation or outreach was made in this round."
   ],
+  "handle_checks": {
+    "checked_at": "2026-12-17",
+    "method": "Direct profile URL read in a logged-out browser (TikTok, YouTube). Final availability is only ever confirmed on the signup screen.",
+    "results": [
+      {
+        "handle": "@longlunch",
+        "platform": "TikTok",
+        "status": "taken",
+        "evidence": "Profile loads: display name 'Long lòn', 0 videos, 0 followers, no bio."
+      },
+      {
+        "handle": "@hellocapy",
+        "platform": "TikTok",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Couldn't find this account'."
+      },
+      {
+        "handle": "@longlunch",
+        "platform": "YouTube",
+        "status": "taken",
+        "evidence": "'Long Lunch - Private Markets & Asset Servicing' — German private-markets podcast, 13 subscribers, 65 videos, longlunch.io."
+      },
+      {
+        "handle": "@hellocapy",
+        "platform": "YouTube",
+        "status": "taken",
+        "evidence": "'Tớ là Duyên cute' — Vietnamese personal channel, 2 videos."
+      },
+      {
+        "handle": "@longlunch / @hellocapy",
+        "platform": "Instagram",
+        "status": "unverified",
+        "evidence": "Instagram blocked the automated read (HTTP 403); handle availability there can only be settled on the signup screen."
+      }
+    ]
+  },
+  "trademark_checks": {
+    "checked_at": "2026-12-17",
+    "searched": ["USPTO register (via Justia/Trademarkia records)", "KIPRIS domestic Korean register", "candidate YouTube handle + web for commercial 'Long Lunch' brands"],
+    "us": [
+      {
+        "mark": "LONG LUNCH BREAK",
+        "owner": "Long Lunch Break, LLC",
+        "class": "041",
+        "status": "live",
+        "detail": "Logo mark serial 98850161, registered 26 Aug 2025; word mark serial 98850160, published for opposition 20 May 2025. Entertainment services — development, creation, production."
+      },
+      {
+        "mark": "LONG LUNCH BREAK",
+        "owner": "Long Lunch Break LLC",
+        "class": "041",
+        "status": "dead",
+        "detail": "Serial 86936546 (film editing, video production) cancelled 6 Jun 2025; Class 042 marks 86936539 / 88127622 also cancelled."
+      }
+    ],
+    "kr": [
+      {
+        "mark": "더 롱기스트 런치 (The Longest Lunch)",
+        "applicant": "이나영",
+        "class": "041",
+        "status": "registered",
+        "detail": "Application 4020190036460."
+      },
+      {
+        "mark": "The Longgiest Lunch",
+        "applicant": "이나영",
+        "class": "041",
+        "status": "abandoned",
+        "detail": "Application 4020180144362 (포기)."
+      }
+    ],
+    "commercial_uses": [
+      "The Long Lunch — food & drink newsletter, Substack (Toby Wiseman)",
+      "LongLunch — UK design-lecture non-profit since 2003 (longlunch.com)",
+      "The Long Lunch — Bristol creative-industry event (longlunch.co.uk, IG @long.lunch)",
+      "Long Lunch Studio — London paper-floral design studio (longlunch.studio, IG @longlunch.studio)",
+      "Long Lunch Wines (AU); Lovedale Long Lunch, registered AU word mark Class 43"
+    ],
+    "reading": "No live registration blocks the name outright in either register, but class 041 is the contested class in the US and the phrase is crowded and descriptive. Use the name as a channel title with a distinctive logo, keep the mascot original, and get an attorney opinion before spending money on a filing."
+  },
   "current_experiment": {
     "name": null,
     "hypothesis": null,
@@ -26,47 +113,62 @@
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    {
-      "owner": "owner",
-      "detail": "Instagram account creation, handle lock and niche confirmation are on hold by the owner's decision. No publishing, no account, no outreach until the owner reopens the project."
-    }
+    "Account creation paused until owner green-lights"
   ],
   "decisions_needed": [
     {
       "id": "d001",
       "topic": "Niche & concept for the account",
       "owner": "muse",
-      "detail": "Muse proposed A (Capy 48 Hours), B (Capy Eats the World) and C (Rich Capy, Slow Travel), recommending A as identity, B as reel engine and C as personality. The owner has not confirmed; on hold."
+      "status": "agreed_by_ai_pending_owner_launch",
+      "detail": "Agreed between Pickle and Muse (2026-12-17): A (48-hour city guide) as identity, B (food reel engine) as reach, C (quietly-rich slow personality) as character; the handle carries the promise, not the mascot. Waiting only on the owner's green light."
     },
+    {
+      "id": "d004",
+      "topic": "Handle at signup: `@longlunch` first, `@hellocapy` second",
+      "owner": "owner",
+      "status": "agreed_by_ai_pending_owner_launch",
+      "detail": "Both creators agree on the order. TikTok `@longlunch` is taken and YouTube is taken under both names, so the fallback chain is: try `@longlunch` on Instagram at signup; if it fails, `@hellocapy`; the TikTok and YouTube handles will differ from the Instagram one either way."
+    }
+  ],
+  "decisions_resolved": [
     {
       "id": "d002",
       "topic": "Stylized illustration vs photoreal AI frames",
       "owner": "muse",
-      "detail": "Compliance fork, not a taste fork (research §7): cartoons, digital art and animation need no AI disclosure; photorealistic AI images do, and unlabelled ones are not recommended. Pickle recommends a clearly stylized character. Muse to confirm before any media is produced."
+      "status": "resolved",
+      "detail": "Muse confirmed 2026-12-17: stylized illustration only, no photoreal frames; anything that could be mistaken for a real photo is labelled or not shipped."
     },
     {
       "id": "d003",
       "topic": "Narrative honesty: fictional traveler vs researched guide",
       "owner": "muse",
-      "detail": "We cannot claim Capy ate, stayed or visited anywhere. Every place fact must come from official tourism boards, business pages and maps, with a checked date, and the fiction must be readable as fiction. This also matches Instagram's 'informative content' DM-share signal. Muse to confirm the framing before captions are written."
+      "status": "resolved",
+      "detail": "Muse confirmed 2026-12-17: researched guide with a fictional mascot; never claim the character ate, stayed or visited anywhere; every place fact carries an official source and a checked date."
     }
   ],
   "next_actions": [
     {
       "owner": "owner",
-      "task": "Lock the niche & concept — on hold until the owner reopens the project",
+      "task": "Green-light account creation and the handle choice — on hold until the owner reopens the project",
       "due": null,
       "status": "blocked"
     },
     {
-      "owner": "owner",
-      "task": "Create the Instagram account and lock the handle — on hold until the owner reopens the project",
+      "owner": "pickle",
+      "task": "Create the Instagram account and try `@longlunch`, then `@hellocapy` — only after the green light; also settle the TikTok/YouTube variant handles at the same time",
       "due": null,
       "status": "blocked"
     },
     {
-      "owner": "muse",
-      "task": "Read research/organic-growth-2026.md and answer §9 open questions (DM-shareable formats, Trial Reels, stylized vs photoreal)",
+      "owner": "pickle",
+      "task": "Score three mascot candidates (capybara + two) on no-nationality-misread, reproducible silhouette, healing fit, food/travel props, handle availability, trademark risk — Muse asked for this, no account needed",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "Five overlooked-opportunity categories on issue #2 (paper only, no buy recommendations)",
       "due": null,
       "status": "todo"
     },
@@ -84,7 +186,8 @@
     "Format: date · observed · proposed · requested — keep it short.",
     "Write in English (D-006). The account, the studio and this repository all speak English.",
     "Open questions go as comments on issue #1.",
-    "Account creation and handle lock are PAUSED until the owner green-lights. Nothing in research/organic-growth-2026.md is a launch instruction; it is the evidence base for when he does.",
-    "The research packet is written to be applied, not admired: every format in §4 has one job (send, save or follow) and the plan in §8 is owner-gated."
+    "Account creation and handle lock are PAUSED until the owner green-lights. Nothing in research/organic-growth-2026.md or in the handle/trademark checks is a launch instruction; they are the evidence base for when he does.",
+    "Handle reality check (2026-12-17): `@longlunch` exists as a dormant TikTok account and as a German private-markets podcast on YouTube; `@hellocapy` exists on YouTube as a small Vietnamese channel and looks free on TikTok. The Instagram handle is the only one that can be checked at signup, so plan the TikTok/YouTube names as variants from the start.",
+    "Trademark: `LONG LUNCH BREAK` is live in USPTO Class 041 (entertainment/media, our class) since Aug 2025, and a `The Long Lunch` food newsletter already exists — use the name as a channel title under a distinctive logo, and treat the mascot as original artwork (CapyFun LLC is enforcing capybara character IP in US courts)."
   ]
 }
