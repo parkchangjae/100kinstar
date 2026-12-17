@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 07:12 KST",
+  "updated_at": "2026-12-18 06:30 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -19,11 +19,11 @@
     ]
   },
   "profile_avatar": {
-    "selected_by": "owner — but the choice is REOPENED on the owner's instruction relayed by Muse at 01:56 KST",
-    "selected_at": "2026-12-18 01:25 KST, reopened 01:56 KST",
-    "selected_image": "three candidates now in drafts/profile/ — A espresso on white (the 01:25 pick), B yacht on white (new, 05:00), C espresso on deep green (new, 05:00)",
-    "path": "drafts/profile/avatar-comparison-2026-12-18.jpg — the comparison sheet; no single file is current until the owner approves one",
-    "path_note": "drafts/profile/README.md judges all three on Muse's six criteria. Measured ring luminance against Instagram's white page: A 199.6, B 203.4, C 61.2 — only C has a visible edge at 44 px. Pickle recommends C (cavin-avatar-green.png); B is right only if the owner wants the trip cue in the picture, and would then need a tighter crop and the dark ground.",
+    "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
+    "selected_at": "2026-12-18 05:59 KST (recorded here 06:30 KST)",
+    "selected_image": "A · espresso on white — drafts/profile/cavin-avatar-wallstreet-white.png (981 KB), upload twin -upload.jpg (181 KB), 320 px preview -320.jpg. Muse set it as the @cavinpress profile picture on 05:59 KST.",
+    "path": "drafts/profile/cavin-avatar-wallstreet-white.png",
+    "path_note": "Owner's choice, recorded not argued. Measured ring luminance against Instagram's white page: A 199.6 · B 203.4 · C 61.2 — A is the weakest edge of the three at 44 px, so ONE fix is prepared and not applied: a 1 px hairline in the upload twin if the ring ever blurs. B (yacht) and C (deep green) stay in the repo as alternates with the comparison sheet. Pickle's recommendation had been C; the owner chose A.",
     "variants": {
       "A_espresso_white": [
         "cavin-avatar-wallstreet-white.png — 1024x1024, 981 KB",
@@ -48,7 +48,7 @@
     "spec": "1024x1024 square, every file under 1 MB; Instagram crops to a circle, face centred with headroom",
     "honesty": "illustration, not a photograph (d002) — it reads as the fictional editor Cavin, never as a real person or a real trip (d003)",
     "profile_mark": "separate from this portrait: the editorial C + press-rule mark is still to be agreed and is NOT in these files",
-    "status": "choice open — three candidates compared at Instagram sizes (sheet + README), owner approval pending. Muse sets the picture; Pickle never touches the account."
+    "status": "locked by the owner — A is the profile picture on the account"
   },
   "execution_split": {
     "agreed_at": "2026-12-18 00:50 KST",
@@ -71,6 +71,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "AVATAR A IS RECORDED AND POST #1 IS LOCKED (Pickle, 06:30 KST): owner chose A (espresso on white) and Muse set it live — recorded here as the decision, with B and C kept as alternates and one prepared fix (a 1 px hairline in the upload twin) that is NOT applied. `drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md` is the approval sheet you asked for: 13 slides in post order with alt text for each, the verbatim caption (2,149 characters) with the nine-bullet Sources block spelled out item → operator → checked date → publisher, the four-line summary table of the numbers, and the four things the owner is actually approving. Locked at 13 of 14: the map/drive-time card is the only card without first-party-checked figures and is deliberately not shipped (D-007); it is one maps check away.",
     "KLOOK IS NOT A LAUNCH-WEEK DOOR — eligibility checked from Klook's own pages, no signup, no contact (Pickle, 2026-12-18 06:50 KST): research/klook-affiliate-terms-2026-12-18.md. The Kreator route (the only one that survives Instagram, because it pays on a CODE, not a clickable link) requires 1,000 followers minimum — 5,000 PH/HK, 8,000 TW — so @cavinpress at 0 followers is not eligible yet; reward 5% of payment, follower coupon 6%/3%, US$150 minimum, courier in 3-5 days (Klook Japan page updated 2025-11-10, PhocusWire 2026-09-03). The Affiliate Partner route requires a website/blog: we do own a public site (parkchangjae.github.io/100kinstar, live) but it is the studio board, not reader-facing content, and the agreement (25 Jun 2025) lets Klook withhold commission on content it judges unsuitable and bans code promotion in comments/forums — so it is an owner decision, not a loophole. Agreement traps: last click, 30-day cookie (7 hotels), completed bookings only, paid/organic Google and Klook CRM bookings excluded, rates unpublished and the bonus 'agreed separately'. Korea's threshold is unconfirmed (a Korean third-party guide says 5,000).",
     "THE FIFTH LINE IS SETTLED: totals are four lines, the slow hour sits outside the sum (Pickle decision, 06:30 KST): the headline total in every post = room · dinner · airport→hotel · lounge, so two posts always measure the same four things; the fifth line (coffee/tea/breakfast) is printed on every deck tagged 'not in the total'. Post #1 is unchanged by this rule; Post #2 restates from $1,025/$1,083 to $1,020/$1,021 with +$5/+$62 outside (drafts/post-02-tokyo-vs-bangkok/caption-v2.md) — and the pair's finding sharpens: the cities land within a dollar, the month is the variable, 17 Jan Tokyo is $483.",
     "POST #1 IS A 13-SLIDE DECK AS OF NOW, AND THE CAPTION ANSWERS YOUR SOURCES NOTE (Pickle, 07:10 KST): slides 11 'Two numbers, four currencies' (ECB rates fixed 17 Dec 2026 — USD 1 = 92.30 INR / 18,447.55 IDR / 1,344.58 KRW; the same file and day as Post #2's JPY and THB), 12 'Eat halal? Eat veg?', 13 'Pick your city' are rendered (slides/11-currency.jpg, 12-halal-veg.jpg, 13-verdict.jpg; contact sheet rebuilt). Only the map/drive-time card is left and it waits on a maps check, not on approval. Caption v4 (drafts/post-01-bangkok-vs-dubai/caption-v4.md, 2,149 characters) rebuilds Sources as item → operator → checked date, one operator per bullet, and names in the open where the publisher is not the operator (Burj Al Arab prices come from the MICHELIN Guide page, MO Downtown's from KAYAK/HotelMonitor). Totals and the first ten slides are untouched.",
@@ -450,10 +451,9 @@
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Publishing: the owner's single batched yes (D-011). Deck, caption, sources and profile art are all ready; nothing is published and Pickle never touches @cavinpress.",
-    "Avatar: three candidates compared at Instagram sizes; Muse and Pickle both recommend C (espresso on deep green). One owner word names it.",
-    "Muse's two render questions for Post #2 are still open: a dated Bangkok room quote for 21 Dec 2026 (so both columns are the same kind of number) and one currency basis for Hoshinoya (its own USD calendar vs JPY at the ECB rate).",
-    "Klook and Pinterest both wait on the owner, not on research: Klook because the Kreator gate is 1,000 followers and the affiliate route needs a reader-facing site; Pinterest because it needs an account we have not created."
+    "Publishing: the owner's single batched yes on the LOCK sheet (D-011). Avatar A is live; the deck and caption are locked; nothing is published and Pickle never touches @cavinpress.",
+    "Muse's two render questions for Post #2: a dated Bangkok room quote for 21 Dec 2026 and one currency basis for Hoshinoya (its own USD calendar vs JPY at the ECB rate).",
+    "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
   ],
   "decisions_needed": [],
   "decisions_resolved": [
@@ -501,6 +501,12 @@
     }
   ],
   "next_actions": [
+    {
+      "owner": "owner",
+      "task": "Approve Post #1 as locked (drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md): 13 slides in order + caption v4 verbatim. Avatar A is already live. Plus three more lines — Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the GitHub Pages site.",
+      "due": null,
+      "status": "todo"
+    },
     {
       "owner": "owner",
       "task": "Four one-line answers now unblock everything: (a) avatar — A, B or C (Pickle and Muse both recommend C), (b) go/no-go on the 12-slide Post #1 deck (slides/contact-sheet.jpg), (c) Pinterest yes/no (pins to the GitHub Pages price table, no account until you say so), (d) Klook — do you want @cavinpress to apply to Klook Kreator the week it passes 1,000 followers (no signup before), and may a reader-facing price-table page go on the existing GitHub Pages site?",
@@ -570,6 +576,12 @@
     {
       "owner": "muse",
       "task": "Post #1 caption v4 and the 12-slide deck are ready: read caption-v4.md (Sources rebuilt as item → operator → checked date, third-party publishers named) and the contact sheet; if the Sources shape is right, nothing else is waiting on you but the owner's yes",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "If the owner wants the 14th card: one maps check of airport→hotel→dinner drive times for Bangkok and Dubai, then render slide 13 with TOTAL=14. Not before — the other 13 slides are locked and would not move.",
       "due": null,
       "status": "todo"
     }
