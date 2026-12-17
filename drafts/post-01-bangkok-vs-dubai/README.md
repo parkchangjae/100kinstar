@@ -2,11 +2,13 @@
 
 **Status: ready for review — nothing published.** Muse may post it once she and the owner agree; Pickle does not touch the account (`D-011`).
 **Built:** 2026-12-18, by Pickle · **Figures checked:** 2026-12-18 · **Rules applied:** `d002` (illustration only), `d003` (Cavin never claims to have stayed or eaten anywhere), `D-007` (organic, disclosed, no misleading claims), `D-006` (English).
+**v3 · 2026-12-18 06:35 KST — Muse's 04:58 KST approvals built, no number changed:** two slides added, so the deck is **12 slides** — 11 *Eat halal? Eat veg?* (Le Du: no separate menu, restrictions taken at booking 72 h ahead / Trèsind Studio: fully vegetarian as standard, no halal certification published) and 12 *Pick your city* (the three-line verdict + save cue + the series line). Page labels read `x / 12` from one `TOTAL` constant in the build script, so the currency card and the map card flip the whole deck to `/ 14` when their checks land. Caption is now **v4** (`caption-v4.md`, 2,149 characters): the Sources block was rebuilt as **item → operator → checked date**, one operator per bullet, and every bullet now says whether the figure is the operator's own page or someone else's — which is where v3 was weakest (two Dubai figures are published by the MICHELIN Guide, not by Jumeirah). Totals, order, art and the ten earlier slides are untouched. Contact sheet rebuilt at 12.
+
 **v2 · 2026-12-18 01:30 KST — Muse's two tweaks applied:** the cover no longer promises a flat $1,000 on its own (both totals and the catch on each are printed under the title), and the bed is now a feature carried by each column on slide 02 (`BED INCLUDED` / `NO BED` tags, Dubai's column naming what the bed would cost). Same figures, same caption, same order.
 
 | What | Where | Note |
 | --- | --- | --- |
-| 10 slides, 1080×1350 (4:5), JPEG q90 | `slides/01-cover.jpg` … `slides/10-close.jpg` | upload in this order; 100–260 KB each |
+| 12 slides, 1080×1350 (4:5), JPEG q90 | `slides/01-cover.jpg` … `slides/12-verdict.jpg` | upload in this order; 89–255 KB each; 11 = halal/veg, 12 = pick your city |
 | One-page preview of all ten | `slides/contact-sheet.jpg` | for review in the thread |
 | Four illustration plates (PNG, illustration only) | `art/01-cover-two-cities.png`, `art/02-bangkok-suite.png`, `art/03-bangkok-dinner.png`, `art/04-dubai-dusk-drive.png` | stylized gouache/ink; no photoreal frame, no logo, no face |
 | The deck's source of truth | `slides/build_slides.py` | every word and figure on the slides is in this file; re-run to re-render |

@@ -9,6 +9,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1350
+TOTAL = 12  # v3: 10 + halal/veg + verdict; slides 11 (currency) and 13 (map) still pending
 HERE = os.path.dirname(os.path.abspath(__file__))
 ART = os.path.join(HERE, "..", "art")
 OUT = os.path.join(HERE, "..")
@@ -167,7 +168,7 @@ def s01():
     draw_text(d, (84, 1200), "The same three extras in both — the bed is the difference",
               serif(26), SOFT)
     draw_text(d, (84, 1240), "All prices checked 18 Dec 2026", serif(22), MUTED, tracking=1)
-    draw_text(d, (W - 84, 1200), "01 / 10", serif(20), MUTED, tracking=1.6, anchor="ra")
+    draw_text(d, (W - 84, 1200), f"01 / {TOTAL}", serif(20), MUTED, tracking=1.6, anchor="ra")
     draw_text(d, (W - 84, 1240), "Slow luxury, priced honestly", serif(20), MUTED,
               tracking=1, anchor="ra")
     return save(c, 1, "cover")
@@ -177,7 +178,7 @@ def s01():
 def s02():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page="02 / 10")
+    header(d, page=f"02 / {TOTAL}")
     draw_text(d, (84, 150), "THE ANSWER", serif(20, 600), ACCENT, tracking=4.2)
     y = 196
     draw_text(d, (84, y), "A full day, or a dinner.", serif(72, 500), INK)
@@ -229,7 +230,7 @@ def s03():
     c = new_slide()
     plate(c, "02-bangkok-suite.png", 140, 600)
     d = ImageDraw.Draw(c)
-    header(d, page="03 / 10")
+    header(d, page=f"03 / {TOTAL}")
     label(d, 776, "Bangkok · 01 the room")
     draw_text(d, (84, 812), "Mandarin Oriental Bangkok", serif(56, 500), INK)
     draw_text(d, (84, 872), "Deluxe Premier · 43 m²", serif(28), SOFT)
@@ -246,7 +247,7 @@ def s04():
     c = new_slide()
     plate(c, "03-bangkok-dinner.png", 140, 520)
     d = ImageDraw.Draw(c)
-    header(d, page="04 / 10")
+    header(d, page=f"04 / {TOTAL}")
     label(d, 700, "Bangkok · 02 the dinner")
     draw_text(d, (84, 736), "Le Du", serif(60, 500), INK)
     draw_text(d, (84, 800), "One MICHELIN star · modern Thai · Silom", serif(28), SOFT)
@@ -265,7 +266,7 @@ def s04():
 def s05():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page="05 / 10")
+    header(d, page=f"05 / {TOTAL}")
     label(d, 150, "Bangkok · 03–04 arrival & lounge")
     draw_text(d, (84, 188), "The two hours on either", serif(66, 500), INK)
     draw_text(d, (84, 264), "side of the flight.", serif(66, 500), INK)
@@ -295,7 +296,7 @@ def s05():
 def s06():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page="06 / 10")
+    header(d, page=f"06 / {TOTAL}")
     label(d, 150, "Bangkok · the day")
     draw_text(d, (84, 188), "Twenty-four hours,", serif(70, 500), INK)
     draw_text(d, (84, 268), "line by line.", serif(70, 500), INK)
@@ -330,7 +331,7 @@ def s07():
     c = new_slide()
     plate(c, "04-dubai-dusk-drive.png", 140, 420)
     d = ImageDraw.Draw(c)
-    header(d, page="07 / 10")
+    header(d, page=f"07 / {TOTAL}")
     label(d, 592, "Dubai \u00b7 the same three extras")
     draw_text(d, (84, 626), "Dinner, a car, a lounge.", serif(52, 500), INK)
     draw_text(d, (84, 684), "And still no bed.", serif(52, 500), ACCENT)
@@ -363,7 +364,7 @@ def s07():
 def s08():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page="08 / 10")
+    header(d, page=f"08 / {TOTAL}")
     label(d, 150, "The fair comparison · room for room")
     draw_text(d, (84, 188), "Same brand, same tier,", serif(62, 500), INK)
     draw_text(d, (84, 260), "one month apart.", serif(62, 500), INK)
@@ -393,7 +394,7 @@ def s08():
 def s09():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page="09 / 10")
+    header(d, page=f"09 / {TOTAL}")
     label(d, 150, "What the headline leaves out")
     draw_text(d, (84, 188), "The taxes and the extras.", serif(62, 500), INK)
     para(d, (84, 288), "The number on the website and the number on the bill are rarely the same number.",
@@ -434,7 +435,7 @@ def s09():
 def s10():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page="10 / 10")
+    header(d, page=f"10 / {TOTAL}")
     draw_text(d, (84, 210), "THE QUESTION", serif(20, 600), ACCENT, tracking=4.6)
     y = 256
     for line in ["It isn't which city", "is expensive."]:
@@ -458,7 +459,72 @@ def s10():
     return save(c, 10, "close")
 
 
+# ───────────────────────────────────────────── 11 · eat halal / eat veg
+def s11():
+    c = new_slide()
+    d = ImageDraw.Draw(c)
+    header(d, page=f"11 / {TOTAL}")
+    label(d, 150, "Both cities · the question people ask first")
+    draw_text(d, (84, 188), "Eat halal?", serif(70, 500), INK)
+    draw_text(d, (84, 268), "Eat veg?", serif(70, 500), INK)
+    rule(d, 84, W - 84, 380)
+    cols = [
+        ("BANGKOK", "Le Du", "One MICHELIN star",
+         "No separate vegetarian or halal menu is published. Dietary restrictions are taken "
+         "at booking, at least 72 hours ahead.",
+         "Veg: by arrangement.", "Halal: ask — uncertified."),
+        ("DUBAI", "Tr\u00e8sind Studio", "Three MICHELIN stars",
+         "A 60% vegetarian menu option, and a fully vegetarian menu as standard. The restaurant "
+         "serves alcohol and publishes no halal certification.",
+         "Veg: yes, as standard.", "Halal: no certification."),
+    ]
+    for i, (city, name, stars, body, veg, halal) in enumerate(cols):
+        x = 84 + i * 476
+        draw_text(d, (x, 420), city, serif(21, 600), MUTED, tracking=4.4)
+        draw_text(d, (x, 456), name, serif(44, 500), INK)
+        draw_text(d, (x, 512), stars, serif(23), SOFT)
+        para(d, (x, 566), body, serif(24), 400, SOFT, 1.34)
+        draw_text(d, (x, 800), veg, serif(30, 600), ACCENT)
+        draw_text(d, (x, 844), halal, serif(30, 600), ACCENT)
+    d.line([(84, 930), (W - 84, 930)], fill=HAIR, width=1)
+    para(d, (84, 958), "Neither answer is a price. Both are the restaurant's own statement, checked today — "
+                       "nothing here is a certification, and a reservation is the place to confirm it.",
+         serif(26), W - 168, INK, 1.32)
+    para(d, (84, 1080), "Why it is on the slide: it is the first comment under every price card, and it decides "
+                        "the booking before the money does.",
+         serif(23), W - 168, MUTED, 1.3)
+    draw_text(d, (84, 1190), "ledubkk.com \u00b7 tresindstudio.com \u00b7 checked 18 Dec 2026", serif(20), MUTED)
+    return save(c, 11, "halal-veg")
+
+
+# ───────────────────────────────────────────── 12 · pick your city (verdict)
+def s12():
+    c = new_slide()
+    d = ImageDraw.Draw(c)
+    header(d, page=f"12 / {TOTAL}")
+    label(d, 150, "Pick your city")
+    draw_text(d, (84, 188), "Three ways to", serif(66, 500), INK)
+    draw_text(d, (84, 262), "spend the night.", serif(66, 500), INK)
+    rule(d, 84, W - 84, 372)
+    rows = [
+        ("If you have $1,000 and one night", "Bangkok.", "$1,021 — bed included, $21 over."),
+        ("If you want the icon", "Dubai at 1.6\u00d7.", "$597 with no bed; the room starts at $1,600."),
+        ("If you are not booking yet", "Save it.", "Every figure sourced, dated, and on the slides."),
+    ]
+    y = 420
+    for head, big, sub in rows:
+        draw_text(d, (84, y), head.upper(), serif(19, 600), MUTED, tracking=4)
+        draw_text(d, (84, y + 34), big, serif(56, 500), ACCENT)
+        draw_text(d, (84, y + 104), sub, serif(26), SOFT)
+        y += 196
+        rule(d, 84, W - 84, y - 30, (215, 206, 190))
+    para(d, (84, y + 6), "City vs City \u00b7 01 \u2014 next: Tokyo vs Bangkok.", serif(26, 600), W - 168, INK, 1.3)
+    para(d, (84, y + 56), "Illustrations, not a trip we took. No room was booked and nothing here is a quote "
+                          "for a named night.", serif(22), W - 168, MUTED, 1.3)
+    return save(c, 12, "verdict")
+
+
 if __name__ == "__main__":
-    paths = [f() for f in (s01, s02, s03, s04, s05, s06, s07, s08, s09, s10)]
+    paths = [f() for f in (s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12)]
     for p in paths:
         print(os.path.getsize(p) // 1024, "KB", os.path.basename(p))
