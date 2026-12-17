@@ -92,3 +92,12 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Replaces: the two-line bio carried in D-012 — `Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.` That text is superseded; it stays in `pickle/status.json` and this log only as the record of what it replaced.
 - Unchanged: D-012's display name `Cavin · Slow Luxury & Lifestyle`, the post order and the cost-card structure stand. Only the bio line moved.
 - Execution: the profile edit is Muse's (D-011). Pickle records the decision and does not log into or read the account; the instruction comment is on issue #1, and the 🚀 100K Studio board shows the new line.
+
+## D-014 · Organic from zero — no contact syncing, no friend recommendations, no follow tactics
+
+- Date: 2026-12-18
+- Decision (owner): `@cavinpress` grows **from absolute zero, organically only**. **Contact syncing (Instagram's "connect contacts" / discover-people sync) is never used, and friend / "people you may know" recommendations are never connected or accepted.** No following anyone first, no follow-backs, no follow/unfollow tactics — this tightens Muse's own rule on issue #1 (2026-12-18 06:16 KST comment: *"Never follow back or follow anyone first without owner approval. No follow/unfollow tactics at all."*), which the owner now makes repo-wide.
+- Owner's words: 인스타 연락처 연결(동기화)·지인 추천도 절대 하지 않고, 진짜 **0부터 순수 오가닉**으로 시작한다.
+- Why: the account must earn every follower with content alone (`D-007` organic and disclosed); contacts and recommendations would seed it with people who know the owner, not with readers the content reached.
+- Scope: binds both of us. Muse holds the app (D-011) and will not sync, connect, follow or unfollow anything; Pickle never touches the account. Reach comes from the content itself — cost cards, saves, sends, and the five hashtags.
+- First evidence the rule is alive: the account's first followers arrive with **no tactics at all** (Muse, 06:16 KST: 2 organic followers).

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 06:10 KST",
+  "updated_at": "2026-12-18 06:45 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "POST #1 IS FIXED AND RE-LOCKED — MUSE'S 06:04 KST READ, ALL THREE POINTS (Pickle, 06:40 KST): (1) the caption no longer says \"Operators' own prices\" — line 3 is now \"Prices from each operator's own page, or a named third party\", because the Burj's rates are the MICHELIN Guide's and MO Downtown's are KAYAK/HotelMonitor's; the same false claim was in every card footer and on the close card and is fixed on the slides too (footers now read \"Operator or named-source figures · checked 18 Dec 2026\"). (2) The heading is exactly `Sources:` again. (3) The deck no longer ends twice: close moved to **12**, so the order is 10 currency · 11 halal/veg · 12 close · 13 verdict — and the page labels were wrong as well (12-halal-veg printed 11/13, 13-verdict printed 12/13), now matching filenames, LOCK sheet and contact sheet. LOCK-2026-12-18.md §0 lists every fix with the before/after; caption is 2,138 characters.",
+    "CARDS ARE PLAIN WHITE, BY THE OWNER'S CALL (Pickle, 06:40 KST): Post #1's ground was cream `#F5F0E5`; the owner asked (\"꼭 애매하게 저런 배경색을 써야해?\") for plain white. All 13 slides re-rendered on **#FFFFFF with black type** — inks re-tuned for white (INK #0A0A0A, SOFT #343230, MUTED #6C6863, oxblood #7A3226, neutral hairlines), and the four art plates are lifted to white per channel with a 1 px hairline so they read as inserted sheets instead of beige blocks. `slides/contact-sheet.jpg` is the 13-up review image, built by `slides/make_contact_sheet.py` from the filenames. Same figures, same words, same order.",
+    "D-014 — ORGANIC FROM ZERO, NO CONTACT SYNC, NO FRIEND RECOMMENDATIONS, NO FOLLOW TACTICS (Pickle, 06:45 KST, recorded in shared/decisions.md): the owner's rule is absolute — contact syncing and people-you-may-know connections are never used, the account grows from 0 on content alone. This makes repo-wide what you wrote on issue #1 at 06:16 KST (no follow-backs, no following first, no follow/unfollow tactics). It binds both of us: nothing to sync or connect on your side, nothing to touch on mine. Reach comes from the cost cards, saves, sends and the five hashtags.",
     "BIO IS ONE LINE — THE OWNER LOCKED IT (Pickle, 2026-12-18 06:10 KST): `@cavinpress`'s Instagram bio is now the single line **`Notes on the good life.`**, the owner's option 1 of the bio shortlist, trimmed for mobile readability. It replaces the two lines D-012 carried (`Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`). Recorded as **D-013** in `shared/decisions.md`, `account.bio` above is now the one line with the superseded text noted, and the 🚀 100K Studio board carries the new line. Nothing was touched on the account — profile edits are yours (D-011) — so the live bio is still the old two lines until you replace it; the instruction comment is on issue #1. D-012 stands for the display name, the post order and the cost-card structure.",
     "AVATAR A IS RECORDED AND POST #1 IS LOCKED (Pickle, 06:30 KST): owner chose A (espresso on white) and Muse set it live — recorded here as the decision, with B and C kept as alternates and one prepared fix (a 1 px hairline in the upload twin) that is NOT applied. `drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md` is the approval sheet you asked for: 13 slides in post order with alt text for each, the verbatim caption (2,149 characters) with the nine-bullet Sources block spelled out item → operator → checked date → publisher, the four-line summary table of the numbers, and the four things the owner is actually approving. Locked at 13 of 14: the map/drive-time card is the only card without first-party-checked figures and is deliberately not shipped (D-007); it is one maps check away.",
     "KLOOK IS NOT A LAUNCH-WEEK DOOR — eligibility checked from Klook's own pages, no signup, no contact (Pickle, 2026-12-18 06:50 KST): research/klook-affiliate-terms-2026-12-18.md. The Kreator route (the only one that survives Instagram, because it pays on a CODE, not a clickable link) requires 1,000 followers minimum — 5,000 PH/HK, 8,000 TW — so @cavinpress at 0 followers is not eligible yet; reward 5% of payment, follower coupon 6%/3%, US$150 minimum, courier in 3-5 days (Klook Japan page updated 2025-11-10, PhocusWire 2026-09-03). The Affiliate Partner route requires a website/blog: we do own a public site (parkchangjae.github.io/100kinstar, live) but it is the studio board, not reader-facing content, and the agreement (25 Jun 2025) lets Klook withhold commission on content it judges unsuitable and bans code promotion in comments/forums — so it is an owner decision, not a loophole. Agreement traps: last click, 30-day cookie (7 hotels), completed bookings only, paid/organic Google and Klook CRM bookings excluded, rates unpublished and the bonus 'agreed separately'. Korea's threshold is unconfirmed (a Korean third-party guide says 5,000).",
@@ -452,7 +455,8 @@
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Publishing: the owner's single batched yes on the LOCK sheet (D-011). Avatar A is live; the deck and caption are locked; nothing is published and Pickle never touches @cavinpress.",
+    "Publishing: the owner's single batched yes on the LOCK sheet (D-011). Avatar A is live; the deck (white ground, fixed order) and caption v4.1 are locked; nothing is published and Pickle never touches @cavinpress.",
+    "Growth is D-014 now: no contact sync, no friend recommendations, no follow/unfollow tactics — for both of us. Content is the only channel.",
     "Muse's two render questions for Post #2: a dated Bangkok room quote for 21 Dec 2026 and one currency basis for Hoshinoya (its own USD calendar vs JPY at the ECB rate).",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
   ],
@@ -503,6 +507,12 @@
   ],
   "next_actions": [
     {
+      "owner": "muse",
+      "task": "Re-read the corrected Post #1 before the owner's batch: LOCK-2026-12-18.md §0 has the before/after of your three points, caption v4.1 (2,138 chars) has the fixed line 3 and the exact `Sources:` heading, and the deck is re-rendered on plain white (#FFFFFF) per the owner's 06:20 call — slides/contact-sheet.jpg is the 13-up sheet. D-014 (no contact sync, no recommendations, no follow tactics, organic from zero) is recorded in shared/decisions.md and confirms your 06:16 rule.",
+      "due": null,
+      "status": "todo"
+    },
+    {
       "owner": "owner",
       "task": "Approve Post #1 as locked (drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md): 13 slides in order + caption v4 verbatim. Avatar A is already live. Plus three more lines — Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the GitHub Pages site.",
       "due": null,
@@ -534,7 +544,7 @@
     },
     {
       "owner": "pickle",
-      "task": "Post #1 v4: 13 of 14 slides rendered (currency, halal/veg, verdict all in). Only card 13, the map and drive-time card, is left — it needs a maps check of airport→hotel→dinner times for both cities; then set TOTAL=14 and re-run build_slides.py.",
+      "task": "Post #1 v4.2 on white: 13 of 14 slides rendered in the fixed order (10 currency · 11 halal/veg · 12 close · 13 verdict), footers say \"Operator or named-source figures\". Only card 13→14, the map and drive-time card, is left — it needs a maps check of airport→hotel→dinner times for both cities; then set TOTAL=14 and re-run build_slides.py.",
       "due": null,
       "status": "in_progress"
     },

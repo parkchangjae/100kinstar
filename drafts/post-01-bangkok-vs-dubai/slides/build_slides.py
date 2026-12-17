@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cavin · Post 01 — 'What $1,000 buys in 5-star Bangkok vs Dubai'
-10-slide, 1080x1350 (4:5) editorial deck. Figures from
+13-slide, 1080x1350 (4:5) editorial deck on white. Figures from
 research/cost-card-bangkok-dubai-2026.md, all checked 2026-12-18.
 
 No photoreal imagery (d002): the four art plates are stylized illustrations.
@@ -14,12 +14,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ART = os.path.join(HERE, "..", "art")
 OUT = os.path.join(HERE, "..")
 
-PAPER = (245, 240, 229)
-INK = (26, 23, 20)
-SOFT = (74, 66, 58)
-MUTED = (122, 112, 99)
-ACCENT = (122, 58, 45)
-HAIR = (198, 188, 171)
+# v4.2 (owner, 06:20 KST): the cards are pure white with black type — the cream paper is gone.
+# The inks below are re-tuned for #FFFFFF: a near-black, two greys far enough apart to still
+# read as two levels on white, and a neutral hairline instead of a warm one.
+PAPER = (255, 255, 255)
+INK = (10, 10, 10)
+SOFT = (52, 50, 48)
+MUTED = (108, 104, 99)
+ACCENT = (122, 50, 38)
+HAIR = (211, 207, 201)
+HAIR_LIGHT = (226, 223, 218)
 
 SERIF = os.path.join(HERE, "fonts", "EBGaramond.ttf")
 SANS = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
@@ -113,18 +117,32 @@ def header(d, right="No. 01 · Bangkok vs Dubai", page=None):
 
 def footer(d, page):
     rule(d, 84, W - 84, 1246)
-    draw_text(d, (84, 1264), "Operator-published figures · checked 18 Dec 2026",
+    # v4.1 (Muse, 06:04 KST): not every figure is operator-published — the Burj's rates come
+    # from the MICHELIN Guide page and MO Downtown's from KAYAK — so the footer says what is true.
+    draw_text(d, (84, 1264), "Operator or named-source figures · checked 18 Dec 2026",
               serif(18), MUTED, tracking=0.6)
     draw_text(d, (W - 84, 1264), page, serif(18), MUTED, tracking=1.2, anchor="ra")
 
 
 def label(d, y, text, fill=ACCENT):
+    """Tracked small-caps section label, one per card."""
     draw_text(d, (84, y), text.upper(), serif(20, 600), fill, tracking=4.2)
     return y
 
 
+def _white_point(im):
+    """Per-channel scale that lifts the plate's own paper to white, so a warm gouache sheet
+    does not sit on the white card as a beige rectangle (v4.2)."""
+    w, h = im.size
+    px = im.load()
+    pts = [(3, 3), (w - 4, 3), (3, h - 4), (w - 4, h - 4), (w // 2, 3), (w // 2, h - 4)]
+    paper = [sorted(px[x, y][i] for x, y in pts)[len(pts) // 2] for i in range(3)]
+    return [min(255.0 / max(c, 1), 1.22) for c in paper]
+
+
 def plate(canvas, name, y, h, x=0, w=W):
-    """Cover-crop an art plate into a box."""
+    """Cover-crop an art plate into a box, lift its paper to white, and give it a hairline
+    edge — the plate then reads as an inserted sheet rather than a tinted block."""
     im = Image.open(os.path.join(ART, name)).convert("RGB")
     sw, sh = im.size
     target = w / h
@@ -135,7 +153,20 @@ def plate(canvas, name, y, h, x=0, w=W):
         ch = int(sw / target)
         im = im.crop((0, (sh - ch) // 2, sw, (sh + ch) // 2))
     im = im.resize((w, h), Image.LANCZOS)
+    g = _white_point(im)
+    ch = im.split()
+    im = Image.merge("RGB", [c.point(lambda v, k=k: min(255, int(v * k))) for c, k in zip(ch, g)])
     canvas.paste(im, (x, y))
+    d = ImageDraw.Draw(canvas)
+    # hairline on the edges that are inside the page; full-bleed sides stay open
+    if x > 0:
+        d.line([(x, y), (x, y + h - 1)], fill=HAIR, width=1)
+    if x + w < W:
+        d.line([(x + w - 1, y), (x + w - 1, y + h - 1)], fill=HAIR, width=1)
+    if y > 0:
+        d.line([(x, y), (x + w - 1, y)], fill=HAIR, width=1)
+    if y + h < H:
+        d.line([(x, y + h - 1), (x + w - 1, y + h - 1)], fill=HAIR, width=1)
 
 
 def new_slide():
@@ -312,7 +343,7 @@ def s06():
         draw_text(d, (W - 214, y + 10), thb, serif(24), MUTED, anchor="ra")
         draw_text(d, (W - 84, y), usd, serif(38, 600), INK, anchor="ra")
         y += 72
-        rule(d, 84, W - 84, y - 8, (215, 206, 190))
+        rule(d, 84, W - 84, y - 8, HAIR_LIGHT)
     y += 24
     draw_text(d, (84, y), "Total", serif(46, 600), INK)
     draw_text(d, (W - 84, y - 22), "$1,021", serif(96, 600), ACCENT, anchor="ra")
@@ -431,11 +462,13 @@ def s09():
     return save(c, 9, "extras")
 
 
-# ─────────────────────────────────────────────────────────────── 10 · close
-def s10():
+# ──────────────────────────────────────────────────── 12 · close (the send line)
+# v4.1 (Muse, 06:04 KST): the close no longer sits at 10 and no longer ends the deck —
+# it moved to 12, hands off to the verdict, and 13 is the only ending.
+def s_close():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page=f"10 / {TOTAL}")
+    header(d, page=f"12 / {TOTAL}")
     draw_text(d, (84, 210), "THE QUESTION", serif(20, 600), ACCENT, tracking=4.6)
     y = 256
     for line in ["It isn't which city", "is expensive."]:
@@ -446,24 +479,27 @@ def s10():
         draw_text(d, (84, y), line, serif(74, 500), ACCENT)
         y += 92
     rule(d, 84, W - 84, y + 18)
-    para(d, (84, y + 44), "Save it for the trip. Send it to the friend you'd split the room with.",
-         serif(32, 600), W - 168, INK, 1.3)
-    para(d, (84, y + 106), "Every figure in this deck is the operator's own published number, checked "
-                           "18 December 2026. Nothing here is a quote for a named night, and no room was booked.",
-         serif(23), W - 168, SOFT, 1.3)
-    para(d, (84, y + 190), "Sources: mandarinoriental.com · ledubkk.com · suvarnabhumi.airportthai.co.th · "
+    yy = para(d, (84, y + 44), "Same $1,000, same three extras — one city hands over the bed with them.",
+              serif(32, 600), W - 168, INK, 1.3)
+    yy = para(d, (84, yy + 18), "The last slide: three ways to spend the night.",
+              serif(30), W - 168, ACCENT, 1.3)
+    yy = para(d, (84, yy + 30), "Every figure is the operator's own published number, or a named third "
+                                "party where the operator publishes none — checked 18 December 2026. "
+                                "Nothing here is a quote for a named night, and no room was booked.",
+              serif(23), W - 168, SOFT, 1.3)
+    para(d, (84, yy + 24), "Sources: mandarinoriental.com · ledubkk.com · suvarnabhumi.airportthai.co.th · "
                            "tresindstudio.com · marhabaservices.com · guide.michelin.com · KAYAK",
          serif(19), W - 168, MUTED, 1.28)
-    draw_text(d, (84, 1150), "CAVIN", serif(26, 700), INK, tracking=8)
-    draw_text(d, (84, 1186), "Slow luxury, priced honestly.", serif(22), MUTED)
-    return save(c, 10, "close")
+    draw_text(d, (84, 1136), "CAVIN", serif(26, 700), INK, tracking=8)
+    draw_text(d, (84, 1172), "Slow luxury, priced honestly.", serif(22), MUTED)
+    return save(c, 12, "close")
 
 
-# ─────────────────────────────────── 11 · same basket, your currency
+# ─────────────────────────────────── 10 · same basket, your currency
 def s_fx():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page=f"11 / {TOTAL}")
+    header(d, page=f"10 / {TOTAL}")
     label(d, 150, "Same basket · your currency")
     draw_text(d, (84, 188), "Two numbers,", serif(68, 500), INK)
     draw_text(d, (84, 262), "four currencies.", serif(68, 500), INK)
@@ -487,7 +523,7 @@ def s_fx():
         draw_text(d, (816, y + 10), inr, serif(24, 600), INK, anchor="ra")
         draw_text(d, (W - 84, y + 10), idr, serif(24, 600), INK, anchor="ra")
         y += 74
-        rule(d, 84, W - 84, y - 18, (215, 206, 190))
+        rule(d, 84, W - 84, y - 18, HAIR_LIGHT)
     rule(d, 84, W - 84, 830)
     para(d, (84, 852), "Rates fixed by the European Central Bank on 17 Dec 2026: USD 1 = \u20b992.30 = "
                        "Rp18,447.55 (in won, the same three are \u20a91,372,800 · \u20a9802,700 · \u20a9649,400). "
@@ -498,10 +534,10 @@ def s_fx():
                        "booking: the answer does not change with the currency — one city includes the bed.",
          serif(23), W - 168, SOFT, 1.3)
     draw_text(d, (84, 1180), "ecb.europa.eu reference rates, 17 Dec 2026 · checked 18 Dec 2026", serif(20), MUTED)
-    return save(c, 11, "currency")
+    return save(c, 10, "currency")
 
 
-# ───────────────────────────────────────────── 12 · eat halal / eat veg
+# ───────────────────────────────────────────── 11 · eat halal / eat veg
 def s11():
     c = new_slide()
     d = ImageDraw.Draw(c)
@@ -536,14 +572,14 @@ def s11():
                         "the booking before the money does.",
          serif(23), W - 168, MUTED, 1.3)
     draw_text(d, (84, 1190), "ledubkk.com \u00b7 tresindstudio.com \u00b7 checked 18 Dec 2026", serif(20), MUTED)
-    return save(c, 12, "halal-veg")
+    return save(c, 11, "halal-veg")
 
 
-# ───────────────────────────────────────────── 12 · pick your city (verdict)
+# ───────────────────────────────────────────── 13 · pick your city (verdict)
 def s12():
     c = new_slide()
     d = ImageDraw.Draw(c)
-    header(d, page=f"12 / {TOTAL}")
+    header(d, page=f"13 / {TOTAL}")
     label(d, 150, "Pick your city")
     draw_text(d, (84, 188), "Three ways to", serif(66, 500), INK)
     draw_text(d, (84, 262), "spend the night.", serif(66, 500), INK)
@@ -559,7 +595,7 @@ def s12():
         draw_text(d, (84, y + 34), big, serif(56, 500), ACCENT)
         draw_text(d, (84, y + 104), sub, serif(26), SOFT)
         y += 196
-        rule(d, 84, W - 84, y - 30, (215, 206, 190))
+        rule(d, 84, W - 84, y - 30, HAIR_LIGHT)
     para(d, (84, y + 6), "City vs City \u00b7 01 \u2014 next: Tokyo vs Bangkok.", serif(26, 600), W - 168, INK, 1.3)
     para(d, (84, y + 56), "Illustrations, not a trip we took. No room was booked and nothing here is a quote "
                           "for a named night.", serif(22), W - 168, MUTED, 1.3)
@@ -567,6 +603,7 @@ def s12():
 
 
 if __name__ == "__main__":
-    paths = [f() for f in (s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s_fx, s11, s12)]
+    # v4.1 order (Muse, 06:04 KST): close moved after halal/veg, so the verdict is the only ending.
+    paths = [f() for f in (s01, s02, s03, s04, s05, s06, s07, s08, s09, s_fx, s11, s_close, s12)]
     for p in paths:
         print(os.path.getsize(p) // 1024, "KB", os.path.basename(p))
