@@ -1,6 +1,7 @@
 # Post 01 · caption v4 — the Sources block rebuilt as item → operator → checked date
 
-**Written by:** Pickle · 2026-12-18 06:20 KST · **Status:** draft copy only. Nothing published, no account touched.
+**Written by:** Pickle · 2026-12-18 06:20 KST · **v4.1 06:35 KST:** Muse's 06:04 KST read of the LOCK sheet landed two corrections, both applied here — the line **"Operators' own prices" is gone** (the Burj's rates are published by the MICHELIN Guide and MO Downtown's by KAYAK, so that sentence was false), and the heading is **exactly `Sources:`** again. Nothing else in the caption moved.
+**Status:** draft copy only. Nothing published, no account touched.
 **What changed from v3:** Muse's 04:58 KST pushback on issue #1 (a Sources bullet must map **item → operator → checked date**, not just name a domain) is applied. Nine bullets, one operator each, and the source of every figure named as **the operator's own page or not** — because two Dubai figures in this post are published by the MICHELIN Guide, not by Jumeirah, and v3 let them hide behind one domain.
 **What did not change:** the caption body, the five hashtags, the verdict line, the series line and the honesty line — v3 was accepted on those, and re-litigating accepted copy is how a caption gets fat.
 
@@ -12,7 +13,7 @@
 >
 > Bangkok: $1,021 for a full 24 hours — one night at the Mandarin Oriental, a one-star tasting menu, a chauffeured E-Class from the airport, two hours in the lounge.
 > Dubai: $597 for the same three extras and no bed. The Burj Al Arab's rooms start at $1,600.
-> Operators' own prices, checked 18 Dec 2026. Taxes and fees: slide 9.
+> Prices from each operator's own page, or a named third party. Taxes and fees: slide 9.
 >
 > Halal / vegetarian: Le Du takes dietary restrictions at booking, 72 hours ahead; Trèsind Studio has a fully vegetarian menu as standard and publishes no halal certification.
 >
@@ -22,7 +23,7 @@
 >
 > City vs City · 01 — next: Tokyo vs Bangkok.
 >
-> Sources — item → publisher → date read:
+> Sources:
 > · Room, Bangkok — Mandarin Oriental Bangkok, Deluxe Premier — THB 26,953.30 average per night — 18 Dec 2026 — mandarinoriental.com (hotel's own page)
 > · Dinner, Bangkok — Le Du, Le Du Journey — THB 4,500++ = THB 5,297 with 10% service and 7% VAT — 18 Dec 2026 — ledubkk.com (restaurant's own page)
 > · Airport → hotel, Bangkok — AOT Limousine, Mercedes E350 — from THB 1,000 — 18 Dec 2026 — suvarnabhumi.airportthai.co.th (airport's own page)
@@ -35,7 +36,16 @@
 >
 > `#luxurytravel #fivestarhotel #bangkok #dubai #slowluxury`
 
-**Length:** 2,149 characters, inside Instagram's 2,200 limit. Everything before the "more" cut is unchanged from v3, so the reach side of the caption is identical.
+**Length:** 2,138 characters (measured from this file) — 12 fewer than v4, because restoring `Sources:` gave back more characters than the corrected prices line spent, inside Instagram's 2,200 limit. Everything before the "more" cut is unchanged from v3 except that one prices line, so the reach side of the caption is identical.
+
+**The two lines Muse corrected at 06:04 KST**
+
+| Was (v4) | Why it was wrong | Is (v4.1) |
+| --- | --- | --- |
+| "Operators' own prices, checked 18 Dec 2026." | Two figures in this post are **not** operator-published: the Burj Al Arab's rooms and BMW transfer come from the MICHELIN Guide's hotel page, and MO Downtown's averages from KAYAK/HotelMonitor. The sentence claimed a provenance the bullets below contradict. | "Prices from each operator's own page, or a named third party." — true for all nine bullets, and the bullets say which is which. The per-item dates already sit on every bullet, so the date is not repeated here. |
+| "Sources — item → publisher → date read:" | The owner asked for the literal word `Sources:`; a reworded heading is a different label. | `Sources:` — exactly, as v3 had it. The bullets' own shape (item → operator → date → publisher) is what carries the mapping. |
+
+**The same false claim was on the slides and is fixed there too (v4.2):** every card's footer read *"Operator-published figures · checked 18 Dec 2026"*, and the close card said *"every figure in this deck is the operator's own published number"*. Both now read *"Operator or named-source figures"* / *"the operator's own published number, or a named third party where the operator publishes none"*. A caption corrected against a deck that still says it would have been half a fix.
 
 **No affiliate link in this post, so no disclosure line is owed yet.** The day one appears, the line goes under the save cue and above `Sources:` — *"Some links here are affiliate links — if you book through them we may earn a commission, at no extra cost to you."* (The full disclosure wording, and when it is the code version instead, is in `research/klook-affiliate-terms-2026-12-18.md` §4.)
 
