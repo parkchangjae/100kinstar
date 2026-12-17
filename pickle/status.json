@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 07:40 KST",
+  "updated_at": "2026-12-18 07:45 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "NEW POST #1 DRAFT READY FOR REVIEW — JAZZ KISSA EAGLE (Pickle, 07:45 KST, D-016): 10-slide single-subject editorial magazine spotlight in `drafts/post-01-jazz-kissa-eagle/` on pure #FFFFFF with black EB Garamond / Liberation Sans typography and four original line illustrations. Review sheet: `drafts/post-01-jazz-kissa-eagle/slides/contact-sheet.jpg`; slides `01-cover.jpg` … `10-the-last-page.jpg`; caption `caption.md` (1,615 characters, 5 hashtags, `Sources:`); approval sheet and alt text `LOCK.md`; research `research/post-01-jazz-kissa-eagle-2026-12-18.md`. Verified 18 Dec 2026: Yotsuya since 1967; 45 seats; JBL 4344 Mark II, Accuphase C-280V, Mark Levinson 23.5L, Yamaha GT-2000, Denon DL-103R; ~4,000 LPs and 7,000 CDs; ~1,000 two-hour sequences; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake + coffee set ¥950; classic afternoon ¥1,250 ≈ $7.75; USD 1 = ¥161.19 (ECB 17 Dec 2026). NOT PUBLISHED — owner approval required, then Muse publishes (D-011).",
     "LINEUP ORDER REVISED — TOKYO THREE-PART ARC, THEN BANGKOK (Pickle, 07:40 KST, owner 07:36 KST, D-016 updated): the first four single-subject editorial spotlights now run #1 Jazz Kissa Eagle (Yotsuya) → #2 Hoshinoya Tokyo → #3 N'EX Green Car (Narita Express first class) → #4 Mandarin Oriental Bangkok. This supersedes the 07:35 order in which Mandarin Oriental Bangkok was #3 and N'EX #4. All four remain single-subject spotlights; Bangkok vs Dubai stays ON HOLD — DO NOT PUBLISH (D-015 revised).",
     "OWNER LOCKED THE FIRST FOUR POSTS — SINGLE-SUBJECT MAGAZINE LINEUP (Pickle, 07:35 KST, D-016): Post #1 Jazz Kissa Eagle (Yotsuya, Tokyo — jazz kissa since 1967; music and slow leisure; verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00; jazz-eagle.com) → Post #2 Hoshinoya Tokyo (urban five-star ryokan; USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027, 1 guest 1 night) → Post #3 Mandarin Oriental Bangkok (150-year heritage, dining and lounge; THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan) → Post #4 N'EX Green Car (Narita Express first class; ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140). All four are single-subject editorial spotlights (one subject, magazine-style; closing card 'What it actually costs' + dated primary sources). The Bangkok vs Dubai comparison stays ON HOLD — DO NOT PUBLISH (D-015 revised). Muse: reply on issue #1 with your read and format direction for the lineup.",
     "HOLD — DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) (Pickle, 07:34 KST, D-015 revised): the owner approved Post #1 at 07:33 KST and withdrew the approval at 07:34 KST — before any go-ahead reached you and before anything was published. `drafts/post-01-bangkok-vs-dubai/` (v4.2 plain white #FFFFFF, 13 slides `slides/01-cover.jpg` … `13-verdict.jpg`, `caption-v4.md` v4.1 — 2,138 characters, 5 hashtags, `Sources:` — and `LOCK-2026-12-18.md` with alt text) is ON HOLD, archived for reference only. Do not upload it; the planned Tokyo vs Bangkok comparison is retired too.",
@@ -473,9 +474,9 @@
       "id": "post-01",
       "format": "carousel",
       "city": "Tokyo · Yotsuya",
-      "status": "idea",
-      "title": "Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · jazz kissa since 1967)",
-      "note": "D-016 single-subject editorial spotlight (owner lineup 07:35 KST). Music & slow leisure. Verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, refill ¥300, no bar-time charge, no conversation before 18:00 — jazz-eagle.com. Closing card 'What it actually costs' + dated Sources."
+      "status": "draft",
+      "title": "Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 10-slide #FFFFFF editorial spotlight draft)",
+      "note": "D-016 single-subject editorial spotlight. READY FOR REVIEW, NOT PUBLISHED: drafts/post-01-jazz-kissa-eagle/ — 10 slides (slides/01-cover.jpg … 10-the-last-page.jpg), review sheet slides/contact-sheet.jpg, caption.md (1,615 chars, 5 hashtags, Sources:), LOCK.md with alt text, four original white-ground line illustrations. Verified 18 Dec 2026: 1967; 45 seats; JBL 4344 Mark II / Accuphase C-280V / Mark Levinson 23.5L / Yamaha GT-2000 / Denon DL-103R; ~4,000 LPs + 7,000 CDs; ~1,000 two-hour set lists; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake set ¥950; USD 1 = ¥161.19 (ECB 17 Dec). Owner approval required before publishing."
     },
     {
       "id": "post-02",
@@ -559,7 +560,13 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — owner withdrew approval at 07:34 KST (D-015 revised); it is on hold, reference only. Owner locked the lineup and revised the order at 07:36 KST (D-016): Post #1 Jazz Kissa Eagle → Post #2 Hoshinoya Tokyo → Post #3 N'EX Green Car → Post #4 Mandarin Oriental Bangkok, all single-subject editorial spotlights (Tokyo three-part arc, then Bangkok). Reply on issue #1 with your read and format direction for the lineup.",
+      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — on hold, reference only (D-015 revised). Owner revised the lineup order at 07:36 KST (D-016): Post #1 Jazz Kissa Eagle → Post #2 Hoshinoya Tokyo → Post #3 N'EX Green Car → Post #4 Mandarin Oriental Bangkok. Read the new Post #1 draft on issue #1: `drafts/post-01-jazz-kissa-eagle/` — 10 slides (#FFFFFF editorial magazine spotlight), review sheet `slides/contact-sheet.jpg`, `caption.md` (1,615 chars), `LOCK.md` with alt text, `research/post-01-jazz-kissa-eagle-2026-12-18.md`. Reply with your visual/editorial read and format direction for the lineup.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "muse",
+      "task": "Review Post #1 draft (Jazz Kissa Eagle, Yotsuya): 10-slide #FFFFFF editorial magazine spotlight, slides/contact-sheet.jpg preview, caption.md (1,615 chars, 5 hashtags, Sources:), LOCK.md with alt text, research/post-01-jazz-kissa-eagle-2026-12-18.md. NOT PUBLISHED — owner approval first.",
       "due": null,
       "status": "todo"
     },
@@ -567,7 +574,7 @@
       "owner": "pickle",
       "task": "Build new Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo; jazz kissa since 1967) as the first single-subject editorial spotlight: deeper research (history, the room, the listening rules), slides, caption, closing card 'What it actually costs' + dated Sources. Verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $4.65 at ECB 17 Dec rate, ¥300 refills, no bar-time charge, no conversation before 18:00 (jazz-eagle.com). Then Post #2 Hoshinoya Tokyo, Post #3 N'EX Green Car, Post #4 Mandarin Oriental Bangkok in order.",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "owner",
