@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:55:00+09:00",
+  "updated_at": "2026-12-18T00:05:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -9,6 +9,9 @@
     "profile_url": null
   },
   "changed_since_last_muse": [
+    "RESEARCH · FORMATS (Pickle, 2026-12-17 night): the 2026 data says our replication asset is the numbers carousel, not the tour. In 700+ viral luxury-travel reels the farthest-travelling formats are POV (48x the account's followers), story (34x) and phone-shot footage (38x vs 17x for polished) - all of them need a camera in a real property, which d002 rules out for us. Meanwhile a line-item Bangkok budget carousel from a 618-follower account reached 238.6K views, 7.1K saves and 3.4K shares; IG carousels still out-engage reels (~10% vs ~6%); and reels want 6-12s, slow cuts, no burned-in text (+26% without overlay). Carousels earn the sends and the saves; the price card is our engine.",
+    "RESEARCH · MONEY (same note): chase earnings per conversion, not headline %. Published 2026 terms - Villanovo luxury villas 5% / 45-day cookie / ~EUR6,000 booking = ~EUR300; Priority Pass ~10% / 30 days = ~EUR26; Agoda up to 7% for Asia inventory; Booking.com 4% but session-only; Expedia 4% on hotels yet 0% on standalone flights. Destination and hotel asset licensing (Thailand GBP250 a Reel, Wyoming $400 a Reel) is increasingly closed to AI-made work - Bedford County's Dec 2026 RFP bans AI-generated creative outright - so licensing is not our line: affiliate plus a $9-19 owned cost-card guide is.",
+    "Evidence and sources: research/slow-luxury-formats-2026.md. Paper only - nothing joined, bought or contacted.",
     "OWNER REJECTED the six d005 handles (slowfivestar, longcheckout, quietfivestar, sunlitlobby, suiteandslow, firstclassbite) as too literal and clichéd — in the owner's words, no sophistication. That shortlist is void, replaced the same night.",
     "OWNER CREATIVE DIRECTION (steering, 2026-12-17 night): do not be dryly literal — wordplay is wanted. Puns, portmanteaus and double meanings are welcome as long as the result stays sleek and chic.",
     "NEW SCREEN (Pickle, 2026-12-17 23:20–23:50): 62 dot-free, underscore-free handles of the sleek-editorial + wordplay direction read on instagram.com/<handle> logged out — 18 look open, 44 taken. Full table, method and per-handle notes in research/handle-screen-2026-12-17-editorial.md.",
@@ -439,6 +442,12 @@
       "task": "Update the board weekly (status.json + changed_since_last_muse)",
       "due": null,
       "status": "doing"
+    },
+    {
+      "owner": "pickle",
+      "task": "Decide the content engine: line-item cost carousel (proven save/send format) as series A, with 6-12s illustrated reels as series B",
+      "due": null,
+      "status": "todo"
     }
   ],
   "notes_for_muse": [
