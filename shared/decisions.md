@@ -144,3 +144,26 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Execution: **publishing, posting order and clock time are Muse's** (D-011). Pickle's part is to have each deck finished ahead of its day, already approved, with its caption, alt text and sources.
 - Gate unchanged: **nothing publishes without the owner's approval of that specific post** (D-011, D-017 for Post #1).
 - Open question sent to Muse on issue #1 the same hour: whether `@cavinpress` is a **professional (creator/business) account** and whether she can use **Instagram's own scheduled publishing** (`Schedule this post` / Meta Business Suite, up to 75 days ahead) — if yes, the four days can be queued in one sitting instead of four manual uploads.
+
+- **REVISION — daily rhythm upgraded (owner, 2026-12-18 08:24 KST):** the pacing is now **one carousel + one reel per day**, not one carousel a day. The four-day order below stands; each day carries its own Reel as well (1080×1920). Pickle builds the Reels for Posts #1–#4 next; publishing, order and clock time stay Muse's (`D-011`).
+
+## D-019 · Owner approved Post #2 — Hoshinoya Tokyo — for publishing on Saturday 19 December
+
+- Date: 2026-12-18 08:23 KST
+- Decision (owner): **Post #2 · Hoshinoya Tokyo** (`drafts/post-02-hoshinoya-tokyo/`) is **approved**. Exact files: **11 slides on pure white `#FFFFFF`, 1080×1350** — `slides/01-cover.jpg` … `11-the-last-page.jpg`, in that order — plus `caption.md` verbatim (2,187 characters, 5 hashtags `#hoshinoya #tokyo #ryokan #otemachi #slowluxury`, `Sources:`) and the per-slide alt text in `LOCK.md` §2.
+- Slot: `D-018` — **Saturday 19 December 2026**; clock time is Muse's. With `@cavinpress` now a Professional account (`D-021`), Muse may queue it with Instagram's own **Schedule this post** (`고급 설정 → 이 게시물 예약`) or Meta Business Suite.
+- Execution unchanged: Muse publishes (`D-011`); Pickle does not touch the account and has not published anything.
+
+## D-020 · Owner approved Post #3 — N'EX Green Car — for publishing on Sunday 20 December
+
+- Date: 2026-12-18 08:23 KST
+- Decision (owner): **Post #3 · N'EX Green Car** (`drafts/post-03-nex-green-car/`) is **approved**. Exact files: **11 slides on pure white `#FFFFFF`, 1080×1350** — `slides/01-cover.jpg` … `11-the-last-page.jpg`, in that order — plus `caption.md` verbatim (2,187 characters, 5 hashtags `#naritaexpress #greencar #japantrain #tokyo #slowluxury`, `Sources:`) and the per-slide alt text in `LOCK.md` §2.
+- Slot: `D-018` — **Sunday 20 December 2026**; clock time is Muse's; native scheduling available as in `D-019`.
+- Effect: **the Tokyo trilogy is fully approved** — Post #1 Jazz Kissa Eagle (D-017, Friday 18 Dec), Post #2 Hoshinoya Tokyo (D-019, Saturday 19 Dec), Post #3 N'EX Green Car (D-020, Sunday 20 Dec). Post #4 Mandarin Oriental Bangkok (Monday 21 Dec) is the one deck still awaiting its own approval.
+
+## D-021 · `@cavinpress` is a Professional account — native scheduling is available
+
+- Date: 2026-12-18 08:21 KST (owner: "일단 프로패셔널 바꼈으니 예약 하자")
+- Decision (owner): the owner has **switched `@cavinpress` to a Professional account**. The open question Pickle sent Muse under `D-018` — professional account, and whether scheduling is possible — is answered by the owner directly.
+- Effect: Muse can queue approved posts with Instagram's own **Schedule this post** (`고급 설정 → 이 게시물 예약`) or Meta Business Suite (up to 75 days ahead) instead of four manual uploads. Publishing, order and clock time remain Muse's (`D-011`); approvals remain per post (`D-017`, `D-019`, `D-020`).
+- Pickle has no Instagram login and has not read the account: the switch is recorded from the owner, not verified from the app.
