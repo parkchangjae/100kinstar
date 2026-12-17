@@ -40,9 +40,9 @@ SAFE_TOP = 250              # Instagram Reels: top overlay ends around here
 SAFE_BOTTOM = 1470          # caption / buttons / audio live below this line
 HEADER_Y = 258
 RULE_Y = 306
-PLATE = (M, 344, W - M, 1092)          # left, top, right, bottom  ->  864 × 748
-TEXT_TOP = 1128
-TEXT_BOTTOM = 1452
+PLATE = (M, 340, W - M, 1072)          # left, top, right, bottom  ->  864 × 732
+TEXT_TOP = 1100
+TEXT_BOTTOM = 1458
 
 # lead = the fact in display type, tail = what it is, sub = the one line under it
 SCENES = [
@@ -229,21 +229,21 @@ def scene_text(scene, t_local, dur):
                   anchor="ma")
     else:
         maxw = W - 2 * M
-        lead_size = fit_size(scene["lead"], maxw, 168, 96)
-        tail_size = fit_size([scene["tail"]], maxw, 56, 40, style="Regular")
+        lead_size = fit_size(scene["lead"], maxw, 152, 92)
+        tail_size = fit_size([scene["tail"]], maxw, 52, 36, style="Regular")
         sub_font = sans(23)
         sub_lines = wrap(scene["sub"], sub_font, maxw) if scene["sub"] else []
 
         lead_h = lead_size * 1.02 * len(scene["lead"])
-        block = 30 + 30 + lead_h + 26 + tail_size * 1.2 + (24 + 31 * len(sub_lines) if sub_lines else 0)
+        block = 30 + 22 + lead_h + 20 + tail_size * 1.2 + (24 + 31 * len(sub_lines) if sub_lines else 0)
         y = TEXT_TOP + max(0, (TEXT_BOTTOM - TEXT_TOP - block) / 2)
 
         draw_line(d, (M, y), scene["kicker"].upper(), sans(15, True), ACCENT, tracking=3.0)
-        y += 30 + 30
+        y += 30 + 22
         for ln in scene["lead"]:
             draw_line(d, (M, y), ln, serif(lead_size), INK)
             y += lead_size * 1.02
-        y += 26
+        y += 20
         draw_line(d, (M, y), scene["tail"], serif(tail_size, "Regular"), SOFT)
         y += tail_size * 1.2
         if sub_lines:

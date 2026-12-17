@@ -17,7 +17,7 @@ The type stands still and fades; the illustration plate breathes (slow push, pul
 
 | File | What it is |
 | --- | --- |
-| `reel-01-jazz-kissa-eagle.mp4` | the Reel · 1080×1920 · 30 fps · 9.60 s · H.264 High · **no audio stream** · 3.1 MB |
+| `reel-01-jazz-kissa-eagle.mp4` | the Reel · 1080×1920 · 30 fps · 9.60 s · H.264 High · **no audio stream** · 3.0 MB |
 | `preview-sheet.jpg` | review sheet, frames pulled back out of the encoded file |
 | `caption.md` | 825 characters · 5 hashtags · `Sources:` |
 | `LOCK.md` | file spec, beat sheet, safe zones, the audio instruction for Muse, numbers and sources |
