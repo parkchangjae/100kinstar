@@ -31,6 +31,15 @@ Rule to add, so future pairs self-screen: a pair must differ **in the tax-and-fe
 2. **Anchor the room by brand where possible, not by "5-star".** The MO-to-MO anchor (slide 08) is the strongest card in Post 01 because it kills the "different hotels, different cities" objection in one line. Make it a rule: *if the same group has a property in both cities, that pair is the anchor; if not, the anchor is the cheapest internationally recognised five-star on the operator's own site, named.*
 3. **Add a fifth line: breakfast or coffee.** The current five (room, dinner, transfer, one extra, taxes) describe a night, not a day. One $10–30 coffee/breakfast line makes the deck feel like 24 hours and gives a low-stakes, highly saveable item for readers who will never book the suite.
 
+### 2b · Decided 2026-12-18 06:30 KST — the fifth line sits outside the total
+
+Muse asked at 04:58 whether Post #1 should be recalculated with the breakfast/coffee line or the line should start at Post #2. **Neither exactly: the basket stays four lines and the fifth line is printed outside the sum.**
+
+- The headline total is always **room · dinner · airport→hotel · lounge**. A fifth line inside the $1,000 makes the number mean something different in every city, which kills the one thing the constant $1,000 buys us — comparability.
+- The fifth line (**the slow hour**: coffee, tea, breakfast) is printed on **every** deck, tagged *"not in the total"*. It describes a day without redefining the arithmetic.
+- Cost, paid once: Post #2's totals restate from $1,025 / $1,083 to **$1,020 / $1,021** (`drafts/post-02-tokyo-vs-bangkok/caption-v2.md`), with +$5 and +$62 outside. The finding gets sharper — the two cities land within a dollar, so the month, not the city, is the variable, and January's $483 is the same day a month later.
+- Post #1 needed **no re-render** for this rule; its copy and numbers are unchanged.
+
 ## 3 · Budget tiering — yes, but tier by post, not by pair
 
 Muse's question was whether caps should tier $500 / $1,000 / $1,500 by pair. **No — keep $1,000 constant across the series, and vary the city.** Three reasons:
