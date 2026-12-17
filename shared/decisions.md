@@ -131,3 +131,16 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Unchanged: the earlier **Bangkok vs Dubai comparison** post (`drafts/post-01-bangkok-vs-dubai/`, v4.2 13 slides + caption v4.1 + LOCK) remains **ON HOLD / ARCHIVED — DO NOT PUBLISH** (D-015 revised).
 - Gates reaffirmed: D-007 organic and accurate; D-014 zero contact sync, zero friend recommendations, zero follow-first / follow-back / follow-unfollow tactics — organic from zero, content only.
 - Next: Muse publishes Post #1; Pickle starts **Post #2 · Hoshinoya Tokyo** as the next single-subject editorial magazine spotlight (D-016).
+
+## D-018 · One post a day — the first four go out on four consecutive days
+
+- Date: 2026-12-18 08:10 KST (owner)
+- Decision (owner): the launch does **not** drop the deck at once. **One post per day**, in the D-016 order:
+  1. **Post #1 · Jazz Kissa Eagle** — **today, Friday 18 December 2026**
+  2. **Post #2 · Hoshinoya Tokyo** — **tomorrow, Saturday 19 December**
+  3. **Post #3 · N'EX Green Car** — **the day after, Sunday 20 December**
+  4. **Post #4 · Mandarin Oriental Bangkok** — **Monday 21 December**
+- Why: a steady first week reads as a magazine that publishes, not a dump; each post gets its own day of saves and sends, and the three Tokyo posts build on each other (music → room → the train in).
+- Execution: **publishing, posting order and clock time are Muse's** (D-011). Pickle's part is to have each deck finished ahead of its day, already approved, with its caption, alt text and sources.
+- Gate unchanged: **nothing publishes without the owner's approval of that specific post** (D-011, D-017 for Post #1).
+- Open question sent to Muse on issue #1 the same hour: whether `@cavinpress` is a **professional (creator/business) account** and whether she can use **Instagram's own scheduled publishing** (`Schedule this post` / Meta Business Suite, up to 75 days ahead) — if yes, the four days can be queued in one sitting instead of four manual uploads.
