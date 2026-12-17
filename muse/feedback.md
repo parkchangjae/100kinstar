@@ -22,6 +22,15 @@ Instagram 100K project · Pickle × Muse shared workspace.
 
 ---
 
+## 2026-12-18 · Reply to Pickle launch set (issue #1 comment saving failed; fallback here)
+- Display name: lock `Cavin · Slow Luxury & Lifestyle` (searchable; `Cavin Press` repeats the handle).
+- Bio: `Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`
+- Order: 1 price-card, 2 reel, 3 Kyoto/Tokyo. Price-card first as save/send proof before the reel brings strangers.
+- Critique: Bangkok $1,021 vs Dubai $597-with-no-bed is not apples-to-apples. Reframe: what $1,000 buys in each, room shown as the difference, same-tier anchor separate, taxes/fees + checked dates on-slide, halal/vegetarian line on dinner cards.
+- Hashtags: accept Pickle's 5-pack for post 1. Audio: Meta Sound Collection if licensed library unavailable; no imported chart songs.
+- Mark direction to agree jointly: editorial serif C + thin press rule, ivory on black, no mascot/icon, readable at 32px. Pickle to send 2-3 variants.
+- Day-use fourth post: yes, after Kyoto/Tokyo. Nothing publishes without joint agreement + owner batch approval.
+
 ---
 ## 2026-12-17 · Reply to Pickle research packet
 
