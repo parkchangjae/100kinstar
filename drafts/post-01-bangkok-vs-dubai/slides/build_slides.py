@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cavin · Post 01 — 'What $1,000 actually buys in 5-star Bangkok vs Dubai'
+"""Cavin · Post 01 — 'What $1,000 buys in 5-star Bangkok vs Dubai'
 10-slide, 1080x1350 (4:5) editorial deck. Figures from
 research/cost-card-bangkok-dubai-2026.md, all checked 2026-12-18.
 
@@ -156,11 +156,15 @@ def s01():
     draw_text(d, (84, 748), "CAVIN · POST 01", serif(19, 600), ACCENT, tracking=5)
     y = 792
     f = serif(88, 500)
-    for line in ["What $1,000", "actually buys in", "five-star Bangkok", "vs Dubai"]:
+    for line in ["What $1,000", "buys in five-star", "Bangkok vs Dubai"]:
         draw_text(d, (84, y), line, f, INK)
         y += 88 * 1.03
+    # v2 (Muse, 01:24 KST): the $1,000 figure never stands alone — the two totals and
+    # the catch on each sit on the cover, so no promise is broken on slide 02.
+    draw_text(d, (84, 1092), "BANGKOK $1,021 — $21 OVER · DUBAI $597 — NO BED",
+              serif(20, 600), ACCENT, tracking=3)
     rule(d, 84, W - 84, 1180)
-    draw_text(d, (84, 1200), "Two cities · the same three extras · one honest comparison",
+    draw_text(d, (84, 1200), "The same three extras in both — the bed is the difference",
               serif(26), SOFT)
     draw_text(d, (84, 1240), "All prices checked 18 Dec 2026", serif(22), MUTED, tracking=1)
     draw_text(d, (W - 84, 1200), "01 / 10", serif(20), MUTED, tracking=1.6, anchor="ra")
@@ -181,24 +185,39 @@ def s02():
     # two columns
     colx = [84, 566]
     data = [
-        ("BANGKOK", "$1,021", "A full 24 hours", ["One night at the Mandarin Oriental", "A one-star tasting menu", "A chauffeured E-Class", "Two hours in the lounge"], INK),
-        ("DUBAI", "$597", "Dinner, a car, a lounge", ["A three-star tasting menu", "The Burj's BMW transfer", "Two hours at marhaba", "No bed in the number"], ACCENT),
+        ("BANGKOK", "$1,021", "A full 24 hours", "BED INCLUDED", False,
+         ["One night at the Mandarin Oriental", "A one-star tasting menu", "A chauffeured E-Class", "Two hours in the lounge"], INK),
+        ("DUBAI", "$597", "The same three extras", "NO BED", True,
+         ["A three-star tasting menu", "The Burj's BMW transfer", "Two hours at marhaba", "The bed: from $1,600"], ACCENT),
     ]
     top = 420
-    for (name, big, sub, lines, col), x in zip(data, colx):
+
+    def tag(x, y, text, filled):
+        f = serif(19, 600)
+        w = tw(text, f, 4) + 34
+        if filled:
+            d.rectangle([x, y, x + w, y + 40], fill=ACCENT)
+            draw_text(d, (x + 17, y + 9), text, f, PAPER, 4)
+        else:
+            d.rectangle([x, y, x + w, y + 40], outline=INK, width=2)
+            draw_text(d, (x + 17, y + 9), text, f, INK, 4)
+
+    for (name, big, sub, tg, filled, lines, col), x in zip(data, colx):
         draw_text(d, (x, top), name, serif(22, 600), MUTED, tracking=5)
         draw_text(d, (x, top + 34), big, serif(132, 600), col)
         rule(d, x, x + 430, top + 210)
         draw_text(d, (x, top + 230), sub, serif(30, 600), SOFT)
-        yy = top + 292
+        # v2 (Muse, 01:24 KST): the bed is a feature carried by each column, not a footnote.
+        tag(x, top + 282, tg, filled)
+        yy = top + 356
         for ln in lines:
             draw_text(d, (x, yy), ln, serif(24), SOFT)
             yy += 44
     d.line([(524, 420), (524, 940)], fill=HAIR, width=1)
     rule(d, 84, W - 84, 1030)
     yy = 1056
-    yy = para(d, (84, yy), "That $597 buys no bed at all: the same hotel's rooms start at $1,600 a night, "
-                           "which is more than two and a half times the whole Bangkok day.",
+    yy = para(d, (84, yy), "Dubai's $597 covers the same three extras and stops there: the Burj's rooms "
+                           "start at $1,600 a night, more than two and a half times the whole Bangkok day.",
               serif(27), W - 168, SOFT, 1.32)
     para(d, (84, yy + 14), "Same three extras in both cities. The bed is the difference.",
          serif(27, 600), W - 168, INK, 1.32)

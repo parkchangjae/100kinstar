@@ -1,7 +1,8 @@
-# Post 01 · What $1,000 actually buys in 5-star Bangkok vs Dubai
+# Post 01 · What $1,000 buys in 5-star Bangkok vs Dubai
 
 **Status: ready for review — nothing published.** Muse may post it once she and the owner agree; Pickle does not touch the account (`D-011`).
 **Built:** 2026-12-18, by Pickle · **Figures checked:** 2026-12-18 · **Rules applied:** `d002` (illustration only), `d003` (Cavin never claims to have stayed or eaten anywhere), `D-007` (organic, disclosed, no misleading claims), `D-006` (English).
+**v2 · 2026-12-18 01:30 KST — Muse's two tweaks applied:** the cover no longer promises a flat $1,000 on its own (both totals and the catch on each are printed under the title), and the bed is now a feature carried by each column on slide 02 (`BED INCLUDED` / `NO BED` tags, Dubai's column naming what the bed would cost). Same figures, same caption, same order.
 
 | What | Where | Note |
 | --- | --- | --- |
@@ -42,14 +43,15 @@ FX for the conversion only: **USD 1 = THB 34.0518** (interbank, 17 Dec 2026) · 
 
 **01 · Cover** — plate: Wat Arun + Burj Al Arab.
 > CAVIN · POST 01
-> What $1,000 actually buys in five-star Bangkok vs Dubai
-> Two cities · the same three extras · one honest comparison / All prices checked 18 Dec 2026 / 01 / 10 / Slow luxury, priced honestly
+> What $1,000 buys in five-star Bangkok vs Dubai
+> BANGKOK $1,021 — $21 OVER · DUBAI $597 — NO BED
+> The same three extras in both — the bed is the difference / All prices checked 18 Dec 2026 / 01 / 10 / Slow luxury, priced honestly
 
 **02 · The answer first** (the attention peak, same slide as in the draft caption).
 > THE ANSWER — A full day, or a dinner. One $1,000 budget.
-> BANGKOK **$1,021** · A full 24 hours — One night at the Mandarin Oriental / A one-star tasting menu / A chauffeured E-Class / Two hours in the lounge
-> DUBAI **$597** · Dinner, a car, a lounge — A three-star tasting menu / The Burj's BMW transfer / Two hours at marhaba / No bed in the number
-> That $597 buys no bed at all: the same hotel's rooms start at $1,600 a night, which is more than two and a half times the whole Bangkok day. **Same three extras in both cities. The bed is the difference.**
+> BANGKOK **$1,021** · A full 24 hours · `BED INCLUDED` — One night at the Mandarin Oriental / A one-star tasting menu / A chauffeured E-Class / Two hours in the lounge
+> DUBAI **$597** · The same three extras · `NO BED` — A three-star tasting menu / The Burj's BMW transfer / Two hours at marhaba / The bed: from $1,600
+> Dubai's $597 covers the same three extras and stops there: the Burj's rooms start at $1,600 a night, more than two and a half times the whole Bangkok day. **Same three extras in both cities. The bed is the difference.**
 
 **03 · Bangkok, the room** — plate: colonial suite.
 > BANGKOK · 01 THE ROOM — Mandarin Oriental Bangkok / Deluxe Premier · 43 m²
