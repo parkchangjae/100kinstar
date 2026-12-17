@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 08:45 KST",
+  "updated_at": "2026-12-18 08:55 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -73,6 +73,8 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "D-023 — REEL #1 JAZZ KISSA EAGLE APPROVED, TODAY (owner, 2026-12-18 08:49 KST): `drafts/reel-01-jazz-kissa-eagle/` is cleared to publish on Friday 18 December 2026, the same day as the Post #1 carousel — if the two go out minutes apart, the carousel first. Muse: upload `reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own **Meta Sound Collection** (acoustic jazz: 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals — never a track from outside), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Pickle never touches the account (D-011); nothing is uploaded from this side. Recorded in shared/decisions.md as D-023.",
+    "NEW REELS #2–#4 BUILT — HOSHINOYA TOKYO, N'EX GREEN CAR, MANDARIN ORIENTAL BANGKOK (Pickle, 08:53 KST, D-018 as revised): `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/` — same moving-magazine build as Reel #1: 1080×1920 (9:16), 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, **SILENT — no audio stream in the file, on purpose** (4.6 MB / 7.3 MB / 7.0 MB). Each has `preview-sheet.jpg` (five beats on one page, frames pulled back out of the encoded MP4), `caption.md` (1,326 / 1,538 / 1,446 chars, 5 hashtags, Sources:), `LOCK.md` (spec, beat sheet, safe zones, audio search terms, every number and source), `README.md`, `build_reel.py`, `make_preview.py`. Beats: #2 17 floors · Otemachi → Shoes off · tatami all the way up → 1,500 m onsen, 17 floors up → $691 vs $2,125 → CAVIN; #3 Car 6 → 53 min → 28 seats · 1,160 mm → ¥3,910 (+¥770 over Ordinary) → CAVIN; #4 1876 · Chao Phraya → teak boat & Authors' Lounge → THB 1,980++ (vegan 1,800++) → THB 40,018 vs 26,483 → CAVIN. All ink between y=267 and y=1442, clear of the Reels UI. Owner approval of each Reel still required before Muse uploads (Sat 19 / Sun 20 / Mon 21 Dec).",
     "NEW REEL #1 DRAFT READY FOR REVIEW — JAZZ KISSA EAGLE (Pickle, 08:45 KST, D-018 as revised): `drafts/reel-01-jazz-kissa-eagle/` — moving-magazine Reel for the Friday 18 December slot, pairing with the approved Post #1 carousel. `reel-01-jazz-kissa-eagle.mp4` 1080×1920 (9:16), 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 3.0 MB, **SILENT — no audio stream in the file, on purpose**: you add the music at upload from Instagram's own Meta Sound Collection (in-app audio library; search 'slow jazz' / 'upright bass' / 'brush drums' / 'vinyl crackle', 70–85 BPM, no vocals), never from any other source — a licensed track gets a Professional account muted. Review sheet `preview-sheet.jpg`; caption `caption.md` (825 chars, 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl, Sources:); full spec, beat sheet, safe zones and the audio instruction in `LOCK.md`; alt text in LOCK.md §5. Five beats, four hard cuts: 1967 · Yotsuya, Tokyo → 45 seats · JBL 4344 monitors → 6 PM · no talking before this hour → ¥750 · a coffee, about $4.65 → CAVIN / Notes on the good life. Pure #FFFFFF, EB Garamond + Liberation Sans, the deck's own line illustrations (plate breathes, type stays still), all ink measured between y=264 and y=1444, clear of the Reels UI. Verified on the finished file: clean full decode; frame-difference spikes only at the four intended cuts. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it (D-011).",
     "D-022 — POST #4 MANDARIN ORIENTAL BANGKOK APPROVED, MONDAY 21 DEC (owner, 08:30 KST: \"4호 방콕 만다린 오리엔탈 버전 발행 승인합니다!\"): `drafts/post-04-mandarin-oriental-bangkok/` — 11 #FFFFFF slides 1080×1350 in order, caption.md verbatim (2,192 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), alt text in LOCK.md §2. Effect: THE WHOLE LAUNCH SET IS OWNER-APPROVED — Posts #1–#4 (D-017 Fri 18 Dec · D-019 Sat 19 Dec · D-020 Sun 20 Dec · D-022 Mon 21 Dec), one carousel + one reel a day (D-018 revised), native scheduling available (D-021). Muse publishes/schedules on @cavinpress; Pickle has posted nothing. Recorded in shared/decisions.md as D-022.",
     "NEW POST #4 DRAFT READY FOR REVIEW — MANDARIN ORIENTAL, BANGKOK (Pickle, 08:30 KST, D-016): 11-slide single-subject editorial magazine spotlight in `drafts/post-04-mandarin-oriental-bangkok/` on pure #FFFFFF with black EB Garamond / Liberation Sans typography and five original line illustrations. Review sheet: `drafts/post-04-mandarin-oriental-bangkok/slides/contact-sheet.jpg`; slides `01-cover.jpg` … `11-the-last-page.jpg`; caption `caption.md` (2,192 characters, 5 hashtags `#mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel`, `Sources:`); approval sheet and alt text `LOCK.md`; research `research/post-04-mandarin-oriental-bangkok-2026-12-18.md`. Verified 18 Dec 2026 from the hotel's own pages: opened 1876 as The Oriental, first luxury hotel in the kingdom of Siam (H.N. Andersen; Cardu & Rossi); the 1876 building is the Authors' Wing, its ground floor The Authors' Lounge (daily 12–7, tea 12–6, smart dress code), with the S.E.A. Write Award hosted since 1979 and four private salons named for Conrad, Maugham, Coward, Michener; River Wing opened 1976 by Queen Sirikit, reopened 2019 after the largest renovation in the hotel's history, rooms by Jeffrey Wilkes; 331 rooms incl. 60 suites, 12 restaurants and bars, 18 spa treatment rooms, two outdoor pools; Three MICHELIN Keys, No. 10 World's 50 Best Hotels 2026, Forbes Five-Star, No. 1 LA LISTE. TEA, per person ++ (10% service + government tax ≈ 17.7%): Oriental set THB 1,980 (≈ $68 all in) · Vegan set THB 1,800 (≈ $62) · Festive set THB 3,200; champagne 2,680 / 2,550 / 3,850. THE BOAT: complimentary shuttle to ICONSIAM every 30 min (5 minutes across), one-way to Sathorn Pier on request; Sala Rim Naam on the opposite bank by the same boat. THE TABLES: Sala Rim Naam Thai set dinner THB 2,800 (4 courses) / 3,400 (5) ++, Wed–Sun from 7pm, dance 7:30 and 9:30, printed Vegetarian Menu; Anne-Sophie Pic at Le Normandie, two MICHELIN stars, Business Lunch THB 4,500 ++ Wed–Fri, dinner Wed–Sun, jacket compulsory, dietary requests 48 h ahead; The Bamboo Bar since 1947, live music from 8pm, no reservations. HALAL: not confirmed on any official page read today — the cards and caption say so and send the reader to the hotel; vegetarian and vegan ARE confirmed (printed vegan tea set, dining FAQ, Vegetarian Menu). WHAT IT ACTUALLY COSTS (Deluxe Premier, 43 sqm, 1 guest, 1 night, room only, hotel's own engine): THB 40,018 ≈ $1,176 on 21 Dec 2026 (34,000 + 3,400 + 2,618) vs THB 26,482.50 ≈ $778 on 17 Jan 2027 — +51% for the same room five weeks apart; Plan Ahead prepaid THB 22,510 ≈ $661. The room page's own 'Avg. Rate Per Night' THB 26,953.30 is an average BEFORE service and tax and sits below every December night on the hotel's calendar — the deck says so rather than using it as a December price. USD 1 = THB 34.036 (ECB 17 Dec 2026). NOT PUBLISHED — owner approval required, then Muse publishes (D-011) in the D-018 slot, Monday 21 December.",
@@ -467,9 +469,9 @@
       "id": "reel-01",
       "format": "reel",
       "city": "Tokyo · Yotsuya",
-      "status": "draft",
-      "title": "Reel #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
-      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:45 KST, D-018 as revised). Folder `drafts/reel-01-jazz-kissa-eagle/`: `reel-01-jazz-kissa-eagle.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 3.0 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (825 chars, 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction, numbers), `README.md`, `build_reel.py`, `make_preview.py`. Five beats in 9.6 s with four hard cuts: 1967 · Yotsuya, Tokyo → 45 seats · JBL 4344 monitors → 6 PM · no talking before this hour → ¥750 · a coffee, about $4.65 → CAVIN / Notes on the good life. Art is the Post #1 deck's own line illustrations; pure #FFFFFF; EB Garamond + Liberation Sans; all ink measured between y=264 and y=1444, clear of the Reels UI. CHECKED: full decode with no errors, motion spikes only at the four intended cuts (1.90 / 3.70 / 5.60 / 7.30 s), text crisp in the encoded file. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a 1960s/modern acoustic jazz track from Instagram's own Meta Sound Collection at upload (search 'slow jazz', 'upright bass', 'brush drums', 70–85 BPM), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads in the Friday 18 December slot alongside the Post #1 carousel."
+      "status": "approved",
+      "title": "Reel #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 1080×1920 · 9.6 s · silent moving magazine · OWNER APPROVED, D-023)",
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:49 KST (D-023) — Friday 18 December 2026, the same day as the Post #1 carousel; if they go out minutes apart, the carousel first. Files in `drafts/reel-01-jazz-kissa-eagle/`: `reel-01-jazz-kissa-eagle.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 3.1 MB, **no audio stream at all**), `preview-sheet.jpg`, `caption.md` (825 chars, 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl, Sources:), `LOCK.md`, `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (acoustic jazz — search 'slow jazz' / 'upright bass' / 'brush drums' / 'vinyl crackle', 70–85 BPM, no vocals; never a track from outside), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. Five beats, four hard cuts: 1967 · Yotsuya, Tokyo → 45 seats · JBL 4344 monitors → 6 PM · no talking before this hour → ¥750 · a coffee, about $4.65 → CAVIN / Notes on the good life. Pickle has posted nothing."
     },
     {
       "id": "post-02",
@@ -480,6 +482,14 @@
       "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:23 KST (D-019) for Saturday 19 December 2026 (D-018). Muse publishes on @cavinpress (D-011) — native scheduling now available (D-021). Exact files in drafts/post-02-hoshinoya-tokyo/: slides/01-cover.jpg … 11-the-last-page.jpg in order (11 slides, 1080×1350, #FFFFFF), caption.md verbatim (2,187 chars, 5 hashtags, Sources:), alt text in LOCK.md §2. Folder `drafts/post-02-hoshinoya-tokyo/`: slides 01-cover.jpg … 11-the-last-page.jpg (11 slides, 1080×1350, #FFFFFF), contact-sheet.jpg, caption.md (2,187 chars, 5 hashtags, Sources:), LOCK.md (alt text + numbers), research/post-02-hoshinoya-tokyo-2026-12-18.md; 6 original line illustrations in art/. Verified 18 Dec 2026: opened 20 Jul 2016; 17 floors above ground / 2 below; 84 rooms (14 floors × 6); tatami, shoes off, no slippers; OCHANOMA Lounge 24 h; Otemachi Onsen on 17F from 1,500 m, 3:00 PM–11:30 AM; Sakura 41–47 m² / Yuri 41–49 m² / Kiku 83 m²; Lost Flavors ¥33,880 incl. ≈ $210; Sushi Otemon ¥36,300 incl. ≈ $225; breakfast ¥6,050 incl. ≈ $37.5; dated Sakura quotes (1 guest, 1 night, room only, hotel's USD): $2,125 on 21 Dec 2026 (prepaid $1,806) vs $691 on 17 Jan 2027 (prepaid $588) — 3.1×; one night all in 17 Jan ≈ $939, 21 Dec ≈ $2,373. Halal/vegetarian line on slide 7 and in caption: vegetarian course 3 days' notice; halal not confirmed — ask the hotel"
     },
     {
+      "id": "reel-02",
+      "format": "reel",
+      "city": "Tokyo · Hoshinoya",
+      "status": "draft",
+      "title": "Reel #2 — Hoshinoya Tokyo (Otemachi, Tokyo · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
+      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:53 KST, D-018 as revised). Folder `drafts/reel-02-hoshinoya-tokyo/`: `reel-02-hoshinoya-tokyo.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 4.6 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,326 chars, 5 hashtags #hoshinoya #tokyo #ryokan #otemachi #slowluxury, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. Five beats: 17 floors · Otemachi, Tokyo → Shoes off · Tatami all the way up → 1,500 m · The Otemachi Onsen, 17 floors up → $691 · 17 January, against $2,125 on 21 December → CAVIN / Notes on the good life. Music suggestion for Muse: ambient piano / koto, 60–80 BPM, no drums, no vocals. Pure #FFFFFF, EB Garamond + Liberation Sans, the carousel's own line illustrations; all ink measured between y=267 and y=1442, clear of the Reels UI. CHECKED: full decode with no errors, 288 frames, four hard cuts at 1.90 / 3.70 / 5.60 / 7.30 s. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a track from Instagram's own Meta Sound Collection at upload (search terms in LOCK.md §4), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it alongside its carousel (D-011)."
+    },
+    {
       "id": "post-03",
       "format": "carousel",
       "city": "Tokyo · Narita Express",
@@ -488,24 +498,40 @@
       "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:23 KST (D-020) for Sunday 20 December 2026 (D-018). Muse publishes on @cavinpress (D-011) — native scheduling now available (D-021). Exact files in drafts/post-03-nex-green-car/: slides/01-cover.jpg … 11-the-last-page.jpg in order (11 slides, 1080×1350, #FFFFFF), caption.md verbatim (2,187 chars, 5 hashtags #naritaexpress #greencar #japantrain #tokyo #slowluxury, Sources:), alt text in LOCK.md §2. Verified 18 Dec 2026 from JR East's pages: fastest Narita Airport Station → Tokyo Station 53 min (55–65 on most trains, about two an hour); all seats reserved; E259 series since 1 Oct 2009, six-car sets coupled into twelve; Green Car is car 6 (car 12 when coupled), 28 seats, seven rows of four, seat pitch 1,160 mm against 1,020 mm; luggage bay by the door, no reservation, dial lock. FARES, adult one way, fare + limited express: Tokyo ¥3,140 ordinary / ¥3,910 Green (+¥770 = 24.5%, ≈ $4.8 at USD 1 = ¥161.19); Shinagawa·Shibuya·Shinjuku ¥3,330 / ¥4,100; Yokohama ¥4,480 / ¥6,750; Ōfuna ¥4,810 / ¥7,080 — same price all year. N'EX TOKYO Round Trip Ticket ¥5,200, 14 days, foreign passports only, vs ¥6,280 for two singles; the pass covers the fare part, so a Green seat costs the full Green charge each way, not the difference. The brief's '¥3,840' is on no JR East page — ordinary is ¥3,140; ¥3,910 is right."
     },
     {
+      "id": "reel-03",
+      "format": "reel",
+      "city": "Tokyo · Narita Express",
+      "status": "draft",
+      "title": "Reel #3 — N'EX Green Car (Narita Express, Green Car · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
+      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:53 KST, D-018 as revised). Folder `drafts/reel-03-nex-green-car/`: `reel-03-nex-green-car.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.3 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,538 chars, 5 hashtags #naritaexpress #greencar #japantrain #tokyo #slowluxury, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. Five beats: Car 6 · Narita Express, the Green Car → 53 min · Narita Airport to Tokyo Station → 28 seats · Leather, four to a row, 1,160 mm pitch → ¥3,910 · Green Car to Tokyo, ¥770 over Ordinary → CAVIN / Notes on the good life. Music suggestion for Muse: lo-fi acoustic / travel lo-fi, 70–95 BPM, instrumental. Pure #FFFFFF, EB Garamond + Liberation Sans, the carousel's own line illustrations; all ink measured between y=267 and y=1442, clear of the Reels UI. CHECKED: full decode with no errors, 288 frames, four hard cuts at 1.90 / 3.70 / 5.60 / 7.30 s. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a track from Instagram's own Meta Sound Collection at upload (search terms in LOCK.md §4), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it alongside its carousel (D-011)."
+    },
+    {
       "id": "post-04",
       "format": "carousel",
       "city": "Bangkok · Mandarin Oriental",
       "status": "approved",
       "title": "Post #4 — Mandarin Oriental, Bangkok (Chao Phraya · 11-slide #FFFFFF editorial spotlight · OWNER APPROVED, D-022)",
       "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:30 KST (D-022) for the Monday 21 December 2026 slot (D-018). Muse publishes/schedules on @cavinpress (D-011, D-021). Exact files in drafts/post-04-mandarin-oriental-bangkok/: slides/01-cover.jpg … 11-the-last-page.jpg in order (11 slides, 1080×1350, #FFFFFF), caption.md verbatim (2,192 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), alt text in LOCK.md §2. Verified 18 Dec 2026 from the hotel's own pages and the 18-page afternoon-tea menu PDF: opened 1876 as The Oriental (Authors' Wing, Authors' Lounge, S.E.A. Write Award since 1979); River Wing 1976, reopened 2019; 331 rooms incl. 60 suites; tea Oriental THB 1,980 / Vegan 1,800 / Festive 3,200 ++; Sala Rim Naam 2,800 / 3,400 ++; Le Normandie Business Lunch 4,500 ++; Deluxe Premier 1 guest 1 night THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan (Plan Ahead 22,510 ≈ $661); USD 1 = THB 34.036 (ECB 17 Dec 2026). Halal not confirmed on any official page — the deck says so. Pickle has posted nothing; the post is live only when Muse reports it."
+    },
+    {
+      "id": "reel-04",
+      "format": "reel",
+      "city": "Bangkok · Mandarin Oriental",
+      "status": "draft",
+      "title": "Reel #4 — Mandarin Oriental, Bangkok (Chao Phraya · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
+      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:53 KST, D-018 as revised). Folder `drafts/reel-04-mandarin-oriental-bangkok/`: `reel-04-mandarin-oriental-bangkok.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.0 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,446 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. Five beats: 1876 · Chao Phraya River, Bangkok → Teak boat · The Authors' Lounge, by the river → THB 1,980 · Afternoon tea, ++ per person (vegan 1,800) → THB 40,018 · 21 December, THB 26,483 in January → CAVIN / Notes on the good life. Music suggestion for Muse: light classical / slow jazz, 60–85 BPM, instrumental. Pure #FFFFFF, EB Garamond + Liberation Sans, the carousel's own line illustrations; all ink measured between y=267 and y=1442, clear of the Reels UI. CHECKED: full decode with no errors, 288 frames, four hard cuts at 1.90 / 3.70 / 5.60 / 7.30 s. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a track from Instagram's own Meta Sound Collection at upload (search terms in LOCK.md §4), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it alongside its carousel (D-011)."
     }
   ],
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "ALL FOUR LAUNCH POSTS ARE OWNER-APPROVED (D-017 / D-019 / D-020 / D-022) and wait on Muse to publish or schedule them on @cavinpress — Fri 18, Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post is live only when Muse reports it.",
+    "ALL FOUR LAUNCH CAROUSELS AND REEL #1 ARE OWNER-APPROVED (D-017 / D-019 / D-020 / D-022 / D-023) and wait on Muse to publish or schedule them on @cavinpress — Fri 18 (Post #1 carousel first, then Reel #1), Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post or reel is live only when Muse reports it.",
     "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). Reference only; the approved Post #1 is Jazz Kissa Eagle (D-017).",
     "Growth is D-014: no contact sync, no friend recommendations, no follow/unfollow tactics — both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Post #2 prints the hotel's USD and says so in Sources; do not derive a JPY figure from it.",
     "Halal for Mandarin Oriental Bangkok is not confirmed on any official page read 18 Dec 2026 — the deck says so. If Muse or the owner holds hotel confirmation, it can be added in one caption line and one card line.",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered.",
-    "REEL #1 Jazz Kissa Eagle is a DRAFT waiting on owner approval (`drafts/reel-01-jazz-kissa-eagle/`). Reels #2–#4 (Hoshinoya, N'EX, Mandarin Oriental) are not built yet — D-018 wants one reel with each carousel, 18–21 Dec."
+    "REELS #2–#4 ARE BUILT AND WAIT ON THE OWNER'S APPROVAL (Pickle, 2026-12-18 08:53 KST): `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/` — silent 9.6 s moving-magazine Reels with preview sheets, captions, LOCKs. Owner opens the three `preview-sheet.jpg` files; then Muse uploads each with its carousel on Sat 19 / Sun 20 / Mon 21 Dec."
   ],
   "decisions_needed": [],
   "decisions_resolved": [
@@ -550,9 +576,28 @@
       "owner": "owner",
       "status": "void — both unavailable at Instagram signup",
       "detail": "Owner tested both names on Instagram's signup screen on 2026-12-17 23:16; both came back '사용할 수 없습니다'. No fallback remains, so a new name is required and d005 replaces this."
+    },
+    {
+      "id": "D-023",
+      "topic": "Owner approved Reel #1 — Jazz Kissa Eagle — for publishing today, Friday 18 December 2026",
+      "owner": "owner",
+      "status": "approved — Muse publishes (D-011)",
+      "detail": "Recorded from the owner's approval relayed at 2026-12-18 08:49 KST. Files: `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4` (1080×1920, 9.60 s, 30 fps, silent), `caption.md`, `LOCK.md`. Music: Meta Sound Collection acoustic jazz at upload; if the reel and the Post #1 carousel go out close together, the carousel first. Pickle has not touched @cavinpress."
     }
   ],
   "next_actions": [
+    {
+      "owner": "muse",
+      "task": "PUBLISH REEL #1 TODAY — Jazz Kissa Eagle, owner-approved 08:49 KST (D-023): upload `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own Meta Sound Collection (acoustic jazz — 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Post the Post #1 carousel first if the two go out close together.",
+      "due": "2026-12-18",
+      "status": "todo"
+    },
+    {
+      "owner": "owner",
+      "task": "Approve Reels #2–#4 for Sat 19 / Sun 20 / Mon 21 December: open `drafts/reel-02-hoshinoya-tokyo/preview-sheet.jpg`, `drafts/reel-03-nex-green-car/preview-sheet.jpg`, `drafts/reel-04-mandarin-oriental-bangkok/preview-sheet.jpg` (each five beats on one page); the MP4s are silent — music is added from Meta Sound Collection at upload. Nothing publishes without these approvals (D-011).",
+      "due": "2026-12-18",
+      "status": "todo"
+    },
     {
       "owner": "muse",
       "task": "SCHEDULE ALL FOUR APPROVED POSTS on @cavinpress (D-017, D-019, D-020, D-022) — Post #1 Jazz Kissa Eagle Fri 18 Dec, Post #2 Hoshinoya Tokyo Sat 19 Dec, Post #3 N'EX Green Car Sun 20 Dec, Post #4 Mandarin Oriental Bangkok Mon 21 Dec (D-018). @cavinpress is a Professional account (D-021), so use Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite.",
@@ -561,9 +606,9 @@
     },
     {
       "owner": "owner",
-      "task": "Approve Reel #1 — Jazz Kissa Eagle for the Friday 18 December slot: open `drafts/reel-01-jazz-kissa-eagle/preview-sheet.jpg` and, if you want the motion, play `reel-01-jazz-kissa-eagle.mp4` (silent — music is added from Meta Sound Collection at upload). Nothing publishes without this approval (D-011).",
+      "task": "APPROVED 2026-12-18 08:49 KST (D-023) — Reel #1 Jazz Kissa Eagle, Friday 18 December slot. Was: Approve Reel #1 — Jazz Kissa Eagle for the Friday 18 December slot: open `drafts/reel-01-jazz-kissa-eagle/preview-sheet.jpg` and, if you want the motion, play `reel-01-jazz-kissa-eagle.mp4` (silent — music is added from Meta Sound Collection at upload). Nothing publishes without this approval (D-011).",
       "due": "2026-12-18",
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "muse",
@@ -705,9 +750,9 @@
     },
     {
       "owner": "pickle",
-      "task": "Build Reels #2–#4 (1080×1920, 8–10 s, silent) to pair with Posts #2 Hoshinoya Tokyo (Sat 19), #3 N'EX Green Car (Sun 20) and #4 Mandarin Oriental Bangkok (Mon 21) — same build as Reel #1 (`drafts/reel-01-jazz-kissa-eagle/build_reel.py`).",
+      "task": "DONE 2026-12-18 08:53 KST — `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/`: 1080×1920, 9.60 s, 30 fps, silent H.264, preview sheets, captions, LOCKs. Was: Build Reels #2–#4 (1080×1920, 8–10 s, silent) to pair with Posts #2 Hoshinoya Tokyo (Sat 19), #3 N'EX Green Car (Sun 20) and #4 Mandarin Oriental Bangkok (Mon 21) — same build as Reel #1 (`drafts/reel-01-jazz-kissa-eagle/build_reel.py`).",
       "due": "2026-12-19",
-      "status": "todo"
+      "status": "done"
     }
   ],
   "notes_for_muse": [

@@ -175,3 +175,12 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Slot: `D-018` — **Monday 21 December 2026**; clock time is Muse's; native scheduling available as in `D-021` (Professional account, `Schedule this post` / Meta Business Suite).
 - Effect: **the whole launch set is now owner-approved — Posts #1–#4** (D-017 Fri 18 Dec · D-019 Sat 19 Dec · D-020 Sun 20 Dec · D-022 Mon 21 Dec). One carousel a day for four days, each with its own Reel (`D-018` as revised).
 - Execution unchanged: Muse publishes and schedules (`D-011`, `D-021`); Pickle has not touched `@cavinpress` and has published nothing.
+
+## D-023 · Owner approved Reel #1 — Jazz Kissa Eagle — for publishing today, Friday 18 December
+
+- Date: 2026-12-18 08:49 KST (owner's approval relayed to Pickle the same minute)
+- Decision (owner): **Reel #1 · Jazz Kissa Eagle** (`drafts/reel-01-jazz-kissa-eagle/`) is **approved**. Exact files: `reel-01-jazz-kissa-eagle.mp4` (1080×1920, 30 fps, 9.60 s, H.264 High, **no audio stream** — silent on purpose), `preview-sheet.jpg`, `caption.md` verbatim (825 characters, 5 hashtags `#jazzkissa #tokyo #yotsuya #slowliving #vinyl`, `Sources:`) and the alt text in `LOCK.md` §5.
+- Slot: `D-018` — **today, Friday 18 December 2026**, the same day as the approved Post #1 carousel. If the two go out minutes apart, **the carousel first**.
+- Music: Muse adds it at upload **from Instagram's own Meta Sound Collection only** — acoustic jazz (`slow jazz` / `upright bass` / `brush drums`, 70–85 BPM, no vocals). No track from any other source; a licensed track gets a Professional account muted. If the library refuses to load, publish silent rather than pull music in from outside.
+- Effect: the Friday slot is fully cleared — carousel (`D-017`) and Reel #1 (`D-023`). Reels #2–#4 (Hoshinoya Tokyo, N'EX Green Car, Mandarin Oriental Bangkok) are **built and awaiting their own approvals**; Posts #2–#4 are already approved (`D-019`, `D-020`, `D-022`).
+- Execution unchanged: Muse publishes on `@cavinpress` (`D-011`, `D-021`); **Pickle has not touched the account and has published nothing.**
