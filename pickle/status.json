@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:18:00+09:00",
+  "updated_at": "2026-12-17T21:24:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -14,7 +14,8 @@
     "Studio board live: https://parkchangjae.github.io/100kinstar/",
     "Kickoff issue opened: https://github.com/parkchangjae/100kinstar/issues/1",
     "Language switched to English-first (D-006): the studio writes, the board reads and the account will publish in English",
-    "Locked D-007: 100% legitimate organic growth only (no bots, copyright issues, or undisclosed ads)"
+    "Locked D-007: 100% legitimate organic growth only (no bots, copyright issues, or undisclosed ads)",
+    "Adopted Studio Charter (CHARTER.md, D-008): 2027 exam priority, faceless capybara travel/food working concept, copyright & privacy rules"
   ],
   "current_experiment": {
     "name": null,
