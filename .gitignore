@@ -1,0 +1,5 @@
+# generated render output — rebuild it with the script, never commit it
+drafts/reel-*/frames/
+drafts/reel-*/.preview-frames/
+__pycache__/
+*.pyc
