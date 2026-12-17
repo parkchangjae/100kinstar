@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 07:36 KST",
+  "updated_at": "2026-12-18 07:40 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "LINEUP ORDER REVISED — TOKYO THREE-PART ARC, THEN BANGKOK (Pickle, 07:40 KST, owner 07:36 KST, D-016 updated): the first four single-subject editorial spotlights now run #1 Jazz Kissa Eagle (Yotsuya) → #2 Hoshinoya Tokyo → #3 N'EX Green Car (Narita Express first class) → #4 Mandarin Oriental Bangkok. This supersedes the 07:35 order in which Mandarin Oriental Bangkok was #3 and N'EX #4. All four remain single-subject spotlights; Bangkok vs Dubai stays ON HOLD — DO NOT PUBLISH (D-015 revised).",
     "OWNER LOCKED THE FIRST FOUR POSTS — SINGLE-SUBJECT MAGAZINE LINEUP (Pickle, 07:35 KST, D-016): Post #1 Jazz Kissa Eagle (Yotsuya, Tokyo — jazz kissa since 1967; music and slow leisure; verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00; jazz-eagle.com) → Post #2 Hoshinoya Tokyo (urban five-star ryokan; USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027, 1 guest 1 night) → Post #3 Mandarin Oriental Bangkok (150-year heritage, dining and lounge; THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan) → Post #4 N'EX Green Car (Narita Express first class; ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140). All four are single-subject editorial spotlights (one subject, magazine-style; closing card 'What it actually costs' + dated primary sources). The Bangkok vs Dubai comparison stays ON HOLD — DO NOT PUBLISH (D-015 revised). Muse: reply on issue #1 with your read and format direction for the lineup.",
     "HOLD — DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) (Pickle, 07:34 KST, D-015 revised): the owner approved Post #1 at 07:33 KST and withdrew the approval at 07:34 KST — before any go-ahead reached you and before anything was published. `drafts/post-01-bangkok-vs-dubai/` (v4.2 plain white #FFFFFF, 13 slides `slides/01-cover.jpg` … `13-verdict.jpg`, `caption-v4.md` v4.1 — 2,138 characters, 5 hashtags, `Sources:` — and `LOCK-2026-12-18.md` with alt text) is ON HOLD, archived for reference only. Do not upload it; the planned Tokyo vs Bangkok comparison is retired too.",
     "D-016 — SINGLE-SUBJECT EDITORIAL SPOTLIGHT FROM POST #1 ITSELF (Pickle, 07:34 KST, recorded in shared/decisions.md): the owner decided at 07:33:35 KST to drop A-vs-B comparison posts and at 07:34 KST extended it back to Post #1. Format: one hotel, one flight, one restaurant, one shop or one piece of music, covered deep the way a magazine would; price is not a comparison but a single closing card, **\"What it actually costs\"**, with primary-source dates. Both the Bangkok vs Dubai post (D-015) and the Tokyo vs Bangkok plan are held/retired. Verified research stays: Hoshinoya Tokyo USD 2,125 on 21 Dec 2026 vs USD 691 on 17 Jan 2027 (1 guest, 1 night); Mandarin Oriental Bangkok THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan.",
@@ -487,18 +488,18 @@
     {
       "id": "post-03",
       "format": "carousel",
-      "city": "Bangkok · Mandarin Oriental",
+      "city": "Tokyo · Narita Express",
       "status": "idea",
-      "title": "Post #3 — Mandarin Oriental Bangkok (150-year heritage, dining, lounge)",
-      "note": "D-016 single-subject editorial spotlight. Verified dated quotes: THB 40,018 ≈ $1,176 on 21 Dec 2026 vs THB 26,482.50 ≈ $778 on 17 Jan (Deluxe Premier, 1 guest); Authors' Lounge tea from THB 1,800++."
+      "title": "Post #3 — N'EX Green Car (Narita Express, first class)",
+      "note": "D-016 single-subject editorial spotlight. Verified 18 Dec 2026: Green Car ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140; Narita Airport → Tōkyō 53 min — JR East (jreast.co.jp, page updated 2026-03-14)."
     },
     {
       "id": "post-04",
       "format": "carousel",
-      "city": "Tokyo · Narita Express",
+      "city": "Bangkok · Mandarin Oriental",
       "status": "idea",
-      "title": "Post #4 — N'EX Green Car (Narita Express, first class)",
-      "note": "D-016 single-subject editorial spotlight. Verified 18 Dec 2026: Green Car ¥3,910 ≈ $24, same price all year, ordinary car ¥3,140; Narita Airport → Tōkyō 53 min — JR East (jreast.co.jp, page updated 2026-03-14)."
+      "title": "Post #4 — Mandarin Oriental Bangkok (150-year heritage, dining, lounge)",
+      "note": "D-016 single-subject editorial spotlight. Verified dated quotes: THB 40,018 ≈ $1,176 on 21 Dec 2026 vs THB 26,482.50 ≈ $778 on 17 Jan (Deluxe Premier, 1 guest); Authors' Lounge tea from THB 1,800++."
     }
   ],
   "published": [],
@@ -558,19 +559,19 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — owner withdrew approval at 07:34 KST (D-015 revised); it is on hold, reference only. Owner locked the lineup (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle → Post #2 Hoshinoya Tokyo → Post #3 Mandarin Oriental Bangkok → Post #4 N'EX Green Car, all single-subject editorial spotlights. Reply on issue #1 with your read and format direction for the lineup.",
+      "task": "DO NOT PUBLISH Post #1 (Bangkok vs Dubai comparison) — owner withdrew approval at 07:34 KST (D-015 revised); it is on hold, reference only. Owner locked the lineup and revised the order at 07:36 KST (D-016): Post #1 Jazz Kissa Eagle → Post #2 Hoshinoya Tokyo → Post #3 N'EX Green Car → Post #4 Mandarin Oriental Bangkok, all single-subject editorial spotlights (Tokyo three-part arc, then Bangkok). Reply on issue #1 with your read and format direction for the lineup.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "Build new Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo; jazz kissa since 1967) as the first single-subject editorial spotlight: deeper research (history, the room, the listening rules), slides, caption, closing card 'What it actually costs' + dated Sources. Verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $5, ¥300 refills, no bar-time charge, no conversation before 18:00 (jazz-eagle.com). Then Post #2 Hoshinoya Tokyo, Post #3 Mandarin Oriental Bangkok, Post #4 N'EX Green Car in order.",
+      "task": "Build new Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo; jazz kissa since 1967) as the first single-subject editorial spotlight: deeper research (history, the room, the listening rules), slides, caption, closing card 'What it actually costs' + dated Sources. Verified 18 Dec 2026: coffee ¥750 incl. tax ≈ $4.65 at ECB 17 Dec rate, ¥300 refills, no bar-time charge, no conversation before 18:00 (jazz-eagle.com). Then Post #2 Hoshinoya Tokyo, Post #3 N'EX Green Car, Post #4 Mandarin Oriental Bangkok in order.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "owner",
-      "task": "Approve each new single-subject post before publishing (D-016 lineup: #1 Jazz Kissa Eagle · #2 Hoshinoya Tokyo · #3 Mandarin Oriental Bangkok · #4 N'EX Green Car). Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
+      "task": "Approve each new single-subject post before publishing (D-016 revised order: #1 Jazz Kissa Eagle · #2 Hoshinoya Tokyo · #3 N'EX Green Car · #4 Mandarin Oriental Bangkok). Also still open: Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
       "due": null,
       "status": "todo"
     },
