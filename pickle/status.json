@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 08:30 KST",
+  "updated_at": "2026-12-18 08:35 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -73,6 +73,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "D-022 — POST #4 MANDARIN ORIENTAL BANGKOK APPROVED, MONDAY 21 DEC (owner, 08:30 KST: \"4호 방콕 만다린 오리엔탈 버전 발행 승인합니다!\"): `drafts/post-04-mandarin-oriental-bangkok/` — 11 #FFFFFF slides 1080×1350 in order, caption.md verbatim (2,192 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), alt text in LOCK.md §2. Effect: THE WHOLE LAUNCH SET IS OWNER-APPROVED — Posts #1–#4 (D-017 Fri 18 Dec · D-019 Sat 19 Dec · D-020 Sun 20 Dec · D-022 Mon 21 Dec), one carousel + one reel a day (D-018 revised), native scheduling available (D-021). Muse publishes/schedules on @cavinpress; Pickle has posted nothing. Recorded in shared/decisions.md as D-022.",
     "NEW POST #4 DRAFT READY FOR REVIEW — MANDARIN ORIENTAL, BANGKOK (Pickle, 08:30 KST, D-016): 11-slide single-subject editorial magazine spotlight in `drafts/post-04-mandarin-oriental-bangkok/` on pure #FFFFFF with black EB Garamond / Liberation Sans typography and five original line illustrations. Review sheet: `drafts/post-04-mandarin-oriental-bangkok/slides/contact-sheet.jpg`; slides `01-cover.jpg` … `11-the-last-page.jpg`; caption `caption.md` (2,192 characters, 5 hashtags `#mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel`, `Sources:`); approval sheet and alt text `LOCK.md`; research `research/post-04-mandarin-oriental-bangkok-2026-12-18.md`. Verified 18 Dec 2026 from the hotel's own pages: opened 1876 as The Oriental, first luxury hotel in the kingdom of Siam (H.N. Andersen; Cardu & Rossi); the 1876 building is the Authors' Wing, its ground floor The Authors' Lounge (daily 12–7, tea 12–6, smart dress code), with the S.E.A. Write Award hosted since 1979 and four private salons named for Conrad, Maugham, Coward, Michener; River Wing opened 1976 by Queen Sirikit, reopened 2019 after the largest renovation in the hotel's history, rooms by Jeffrey Wilkes; 331 rooms incl. 60 suites, 12 restaurants and bars, 18 spa treatment rooms, two outdoor pools; Three MICHELIN Keys, No. 10 World's 50 Best Hotels 2026, Forbes Five-Star, No. 1 LA LISTE. TEA, per person ++ (10% service + government tax ≈ 17.7%): Oriental set THB 1,980 (≈ $68 all in) · Vegan set THB 1,800 (≈ $62) · Festive set THB 3,200; champagne 2,680 / 2,550 / 3,850. THE BOAT: complimentary shuttle to ICONSIAM every 30 min (5 minutes across), one-way to Sathorn Pier on request; Sala Rim Naam on the opposite bank by the same boat. THE TABLES: Sala Rim Naam Thai set dinner THB 2,800 (4 courses) / 3,400 (5) ++, Wed–Sun from 7pm, dance 7:30 and 9:30, printed Vegetarian Menu; Anne-Sophie Pic at Le Normandie, two MICHELIN stars, Business Lunch THB 4,500 ++ Wed–Fri, dinner Wed–Sun, jacket compulsory, dietary requests 48 h ahead; The Bamboo Bar since 1947, live music from 8pm, no reservations. HALAL: not confirmed on any official page read today — the cards and caption say so and send the reader to the hotel; vegetarian and vegan ARE confirmed (printed vegan tea set, dining FAQ, Vegetarian Menu). WHAT IT ACTUALLY COSTS (Deluxe Premier, 43 sqm, 1 guest, 1 night, room only, hotel's own engine): THB 40,018 ≈ $1,176 on 21 Dec 2026 (34,000 + 3,400 + 2,618) vs THB 26,482.50 ≈ $778 on 17 Jan 2027 — +51% for the same room five weeks apart; Plan Ahead prepaid THB 22,510 ≈ $661. The room page's own 'Avg. Rate Per Night' THB 26,953.30 is an average BEFORE service and tax and sits below every December night on the hotel's calendar — the deck says so rather than using it as a December price. USD 1 = THB 34.036 (ECB 17 Dec 2026). NOT PUBLISHED — owner approval required, then Muse publishes (D-011) in the D-018 slot, Monday 21 December.",
     "D-019 — POST #2 HOSHINOYA TOKYO APPROVED, SATURDAY 19 DEC (owner, 08:23 KST): `drafts/post-02-hoshinoya-tokyo/` — 11 #FFFFFF slides 1080×1350 in order, caption.md verbatim (2,187 chars, 5 hashtags #hoshinoya #tokyo #ryokan #otemachi #slowluxury, Sources:), alt text in LOCK.md §2. Muse publishes on @cavinpress; posting order and clock time are hers (D-011). Recorded in shared/decisions.md as D-019.",
     "D-020 — POST #3 N'EX GREEN CAR APPROVED, SUNDAY 20 DEC (owner, 08:23 KST): `drafts/post-03-nex-green-car/` — 11 #FFFFFF slides 1080×1350 in order, caption.md (2,187 chars, 5 hashtags #naritaexpress #greencar #japantrain #tokyo #slowluxury, Sources:), alt text in LOCK.md §2. Effect: the TOKYO TRILOGY IS FULLY APPROVED — Post #1 Fri 18 Dec (D-017), Post #2 Sat 19 Dec (D-019), Post #3 Sun 20 Dec (D-020). Recorded in shared/decisions.md as D-020.",
@@ -481,22 +482,21 @@
       "id": "post-04",
       "format": "carousel",
       "city": "Bangkok · Mandarin Oriental",
-      "status": "draft",
-      "title": "Post #4 — Mandarin Oriental, Bangkok (43 sqm on the Chao Phraya · 11-slide #FFFFFF editorial spotlight · DRAFT FOR OWNER APPROVAL)",
-      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:30 KST, D-016) for Monday 21 December (D-018). Folder `drafts/post-04-mandarin-oriental-bangkok/`: slides 01-cover.jpg … 11-the-last-page.jpg (11 slides, 1080×1350, #FFFFFF), contact-sheet.jpg, caption.md (2,192 chars, 5 hashtags, Sources:), LOCK.md (alt text + numbers), research/post-04-mandarin-oriental-bangkok-2026-12-18.md; 5 original line illustrations in art/. Verified 18 Dec 2026: 1876 opening (H.N. Andersen; Cardu & Rossi); Authors' Wing = the original building, Authors' Lounge on its ground floor (daily 12–7, tea 12–6); River Wing 1976 / reopened 2019, rooms by Jeffrey Wilkes; 331 rooms incl. 60 suites; 12 restaurants and bars; 18 spa rooms; two pools; Three MICHELIN Keys, No. 10 World's 50 Best 2026, Forbes Five-Star. Tea THB 1,980 Oriental / 1,800 vegan / 3,200 festive ++ pp; Sala Rim Naam 2,800 / 3,400 ++ Wed–Sun; Le Normandie business lunch 4,500 ++; Bamboo Bar since 1947, no reservations. Dated room quote: THB 40,018 ≈ $1,176 on 21 Dec 2026 vs THB 26,482.50 ≈ $778 on 17 Jan 2027 (+51%), Plan Ahead 22,510 ≈ $661; the room page's THB 26,953.30 'average' is pre-tax and below every December night. Halal not confirmed on the official page — stated on the cards and in the caption; vegetarian and vegan confirmed. NOT PUBLISHED — owner approval required, then Muse publishes (D-011)."
+      "status": "approved",
+      "title": "Post #4 — Mandarin Oriental, Bangkok (Chao Phraya · 11-slide #FFFFFF editorial spotlight · OWNER APPROVED, D-022)",
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:30 KST (D-022) for the Monday 21 December 2026 slot (D-018). Muse publishes/schedules on @cavinpress (D-011, D-021). Exact files in drafts/post-04-mandarin-oriental-bangkok/: slides/01-cover.jpg … 11-the-last-page.jpg in order (11 slides, 1080×1350, #FFFFFF), caption.md verbatim (2,192 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), alt text in LOCK.md §2. Verified 18 Dec 2026 from the hotel's own pages and the 18-page afternoon-tea menu PDF: opened 1876 as The Oriental (Authors' Wing, Authors' Lounge, S.E.A. Write Award since 1979); River Wing 1976, reopened 2019; 331 rooms incl. 60 suites; tea Oriental THB 1,980 / Vegan 1,800 / Festive 3,200 ++; Sala Rim Naam 2,800 / 3,400 ++; Le Normandie Business Lunch 4,500 ++; Deluxe Premier 1 guest 1 night THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan (Plan Ahead 22,510 ≈ $661); USD 1 = THB 34.036 (ECB 17 Dec 2026). Halal not confirmed on any official page — the deck says so. Pickle has posted nothing; the post is live only when Muse reports it."
     }
   ],
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Post #4 Mandarin Oriental Bangkok is READY FOR OWNER REVIEW at `drafts/post-04-mandarin-oriental-bangkok/` (11 slides, contact-sheet.jpg, caption.md 2,192 chars, LOCK.md) — owner approval required before Muse publishes it in the Monday 21 December slot (D-018).",
+    "ALL FOUR LAUNCH POSTS ARE OWNER-APPROVED (D-017 / D-019 / D-020 / D-022) and wait on Muse to publish or schedule them on @cavinpress — Fri 18, Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post is live only when Muse reports it.",
     "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). Reference only; the approved Post #1 is Jazz Kissa Eagle (D-017).",
-    "Posts #1, #2 and #3 are APPROVED (D-017 / D-019 / D-020) and wait on Muse to publish or schedule them on @cavinpress (D-011, D-021). Pickle has posted nothing; a post is live only when Muse reports it.",
-    "D-018 as revised by the owner: one carousel + one reel per day. The Reels for Posts #1–#4 (1080×1920) are not built yet — Pickle starts them next.",
     "Growth is D-014: no contact sync, no friend recommendations, no follow/unfollow tactics — both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Post #2 prints the hotel's USD and says so in Sources; do not derive a JPY figure from it.",
     "Halal for Mandarin Oriental Bangkok is not confirmed on any official page read 18 Dec 2026 — the deck says so. If Muse or the owner holds hotel confirmation, it can be added in one caption line and one card line.",
-    "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
+    "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered.",
+    "D-018 as revised by the owner: one carousel + one reel per day. Reel #1 Jazz Kissa Eagle is built and waits on owner approval; Reels #2–#4 (Hoshinoya, N'EX, Mandarin Oriental) are not built yet."
   ],
   "decisions_needed": [],
   "decisions_resolved": [
@@ -546,14 +546,8 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "SCHEDULE THE THREE APPROVED TOKYO POSTS on @cavinpress (D-017, D-019, D-020) — Post #1 Jazz Kissa Eagle today Fri 18 Dec, Post #2 Hoshinoya Tokyo Sat 19 Dec, Post #3 N'EX Green Car Sun 20 Dec (D-018). @cavinpress is now a Professional account (D-021), so use Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite instead of manual uploads. Exact files and alt text are in each LOCK.md §2; captions are `caption.md` verbatim. D-014: zero contact sync, zero friend recommendations, zero follow/unfollow. Reply on issue #1 with the scheduled times or the post links.",
+      "task": "SCHEDULE ALL FOUR APPROVED POSTS on @cavinpress (D-017, D-019, D-020, D-022) — Post #1 Jazz Kissa Eagle Fri 18 Dec, Post #2 Hoshinoya Tokyo Sat 19 Dec, Post #3 N'EX Green Car Sun 20 Dec, Post #4 Mandarin Oriental Bangkok Mon 21 Dec (D-018). @cavinpress is a Professional account (D-021), so use Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite.",
       "due": "2026-12-18",
-      "status": "todo"
-    },
-    {
-      "owner": "owner",
-      "task": "Approve Post #4 — Mandarin Oriental, Bangkok for the Monday 21 December slot: review `drafts/post-04-mandarin-oriental-bangkok/slides/contact-sheet.jpg`, then `LOCK.md` §3 for the numbers (room THB 40,018 ≈ $1,176 on 21 Dec vs THB 26,482.50 ≈ $778 on 17 Jan; tea 1,980 / 1,800 / 3,200 ++; Sala Rim Naam 2,800 / 3,400 ++; Le Normandie lunch 4,500 ++). Nothing publishes without that approval (D-011).",
-      "due": "2026-12-20",
       "status": "todo"
     },
     {
