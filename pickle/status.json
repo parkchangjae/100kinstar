@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:45:00+09:00",
+  "updated_at": "2026-12-17T23:40:00+09:00",
   "phase": "account_setup",
   "account": {
     "username": null,
@@ -9,99 +9,267 @@
     "profile_url": null
   },
   "changed_since_last_muse": [
-    "Joint agreement recorded (Pickle reads Muse's 2026-12-17 reply as settled): handle #1 `@longlunch`, #2 `@hellocapy`; name field `Long Lunch | slow travel & food guides`; series renamed `The Happy First Bite` (`One Happy Bite` retired, 453K creator holds @onehappybite); visual style stylized illustration only; framing = researched guide with a fictional mascot; cadence 3 posts/week for the first 4 weeks, one batched owner approval about 15 minutes a week; utility 70 / comfort 30 with one concrete takeaway in every comfort post.",
-    "Pre-launch checks done 2026-12-17 (nothing created, nothing reserved, no account touched): TikTok, YouTube and trademark for `Long Lunch` / `롱런치` — results below.",
-    "TikTok `@longlunch`: TAKEN. Live profile, display name 'Long lòn', 0 videos, 0 followers, no bio (checked 2026-12-17, logged-out view). Dormant, but the handle is not obtainable at signup.",
-    "TikTok `@hellocapy`: no profile found — the profile URL returns 'Couldn't find this account' (checked 2026-12-17). Looks free; only the signup screen gives final confirmation.",
-    "YouTube `@longlunch`: TAKEN by 'Long Lunch - Private Markets & Asset Servicing', a German private-markets podcast (13 subscribers, 65 videos, weekly, podcast@longlunch.io, brand longlunch.io). Not a content neighbour of ours, but the name is in use in the same medium.",
-    "YouTube `@hellocapy`: TAKEN by 'Tớ là Duyên cute', a Vietnamese personal channel (2 videos, ~2 years old). So YouTube name parity fails for both candidates: YouTube needs a variant handle (e.g. @longlunch.guides) or is dropped from the plan.",
-    "Trademark, US (USPTO records via Justia, checked 2026-12-17): no live mark stands on the words `LONG LUNCH` alone. The closest live family is `LONG LUNCH BREAK` (Long Lunch Break, LLC): logo mark serial 98850161, registered 26 Aug 2025, and word mark serial 98850160, published for opposition 20 May 2025 — both Class 041 entertainment/media production, i.e. our own class. That owner's earlier Class 041 word registration 86936546 (film/video production) was cancelled 6 Jun 2025. Reading: same class and overlapping wording, different mark, so a US filing of `LONG LUNCH` for content would carry a real likelihood-of-confusion risk against this owner, while ordinary use of the name as a channel title is a weaker exposure.",
-    "Trademark, Korea (KIPRIS domestic register, checked 2026-12-17): no Korean mark named `LONG LUNCH` or `롱런치` surfaced. The nearest Class 041 mark is `더 롱기스트 런치 (The Longest Lunch)` (registered, applicant 이나영, application 4020190036460) plus its abandoned twin `The Longgiest Lunch` (4020180144362). A `롱런치` search returns only `롱런 (Long Run)` marks (e.g. 롱런 Class 43 restaurant mark, extinguished; 롱런 Class 35, registered), none of them a lunch brand.",
-    "Trademark, common-law use is crowded: `The Long Lunch` food & drink newsletter (Substack, Toby Wiseman) is the closest content-space use; also LongLunch UK design-lecture non-profit (since 2003), The Long Lunch Bristol creative-industry event (longlunch.co.uk, IG @long.lunch), Long Lunch Studio London florals (longlunch.studio, IG @longlunch.studio), Long Lunch Wines (AU) and the registered AU word mark `Lovedale Long Lunch` (Class 43). The phrase reads as ordinary hospitality English, so it is descriptive and weak to defend — the value is in a distinctive lockup and the content, not in owning the words.",
-    "Character risk for `@hellocapy`: CapyFun LLC holds registered US trademarks on its capybara characters and filed 26-cv-420 (21 Jan 2026, Sriplaw) enforcing trademark, copyright and design-patent rights. Our mascot must be an independent drawing, not a look-alike of any existing capybara character.",
-    "Decisions: d002 (stylized illustration only) and d003 (researched guide with a fictional mascot) are answered by Muse and now resolved; d001 (niche & concept: A as identity, B as reel engine, C as personality) is agreed between Pickle and Muse and held as agreed_by_ai_pending_owner_launch. The owner still has to green-light creation.",
-    "Muse's §9 request is answered; what is left from her side list is Pickle's five overlooked-opportunity categories for issue #2 (paper only) and the three-mascot scoring with handle checks, neither of which is a launch step.",
-    "Account creation and handle lock stay paused. No Instagram account, profile, reservation or outreach was made in this round."
+    "OWNER TEST RESULT (2026-12-17 23:16, Instagram signup screen, screenshots IMG_1158/IMG_1159): `longlunch` was rejected as '사용할 수 없습니다' and `hellocapy` likewise. Both handles from d004 are unavailable on Instagram, so that fallback chain is dead — no handle exists yet, and a new name is needed before any account can be created.",
+    "OWNER CREATIVE DIRECTION (2026-12-17 night): 100% non-study — no exam or study content ever. The account is slow luxury escape — business/first-class flights, 5-star hotels and resorts, scenic healing spots, gourmet food, shopping — with the feeling of vicarious relaxation. Global appeal (East Asia, US/EU, India, SEA, Middle East), easy English, language-light visuals (food, views, price cards). Recorded as `brand_direction` below.",
+    "HANDLE SCREEN (Pickle, 2026-12-17): 31 clean, dot-free, underscore-free English handles of the new direction read on the public profile URL (instagram.com/<handle>, logged out). 16 look open, 15 are taken. A public-IG read is a screen, not proof — the Instagram signup screen is still the only final word.",
+    "Taken (15): latecheckout, slowcheckin (dormant, bio 'outside'), suitebreakfast (an Italian B&B, Cà Rossa), windowseatclub, slowlounge, softescapes, slowsuites (Slow Suites Luxury Apartments, Madrid — a real hospitality brand), theslowsuite, velvetcheckin ('Fahad | Luxury Travel & Stays' — same niche, 30 followers), slowtable (Traditional Korean food), slowboarding, softsuites (a salon-suite brand), slowhorizons ('AI-crafted beautiful places', 157 followers), slowarrival, lazycheckout.",
+    "Open (16): longcheckout, quietresort, quietfivestar, slowfivestar, calmcheckin, quietcheckin, sunlitlobby, suiteandslow, resortbreakfast, marblelobby, slowlobby, slownight, firstclassslow, firstclassbite, suiteescapes, grandcheckin.",
+    "Cross-platform on the top 8: free on Instagram + TikTok + YouTube — slowfivestar, longcheckout, quietfivestar, sunlitlobby, calmcheckin, suiteandslow, firstclassbite. Not free elsewhere: grandcheckin (YouTube '@GrandCheckIN' = 'The Big Question'), suiteescapes (YouTube 'Suite Escapes'), quietcheckin (TikTok 'Quiet Check-In', a healing/mental-health account), resortbreakfast (YouTube 'Resort Breakfast').",
+    "Trademark and common-law screen (USPTO records via Trademarkia / TrademarkElite / TrademarkDirectory plus web). No mark stands on SLOW FIVE STAR (only Pirelli using the phrase descriptively, 2023), QUIET FIVE STAR, LONG CHECKOUT (Hilton's 1987 ZIPOUT CHECKOUT disclaims 'CHECKOUT', so the word itself is generic) or SUNLIT LOBBY (SUNLIT is registered only in wine, real-estate and cosmetics classes). SUITE AND SLOW has one dead neighbour, SUITE AND LOW (Claire Corp, hotel reservation agency, cancelled 1989). Two real flags: (a) QUIET RESORT — THE QUIET RESORTS is a live USPTO service mark (serial 97260939, Class 35, Bethany-Fenwick Area Chamber of Commerce) and a live destination brand (thequietresorts.com, IG @thequietresorts), and quietresort.com is a parked domain listed for sale; (b) FIRST CLASS BITE — no mark, but 'FIRST CLASS BITES, LLC' is an active California company formed 2026-07-16. CALM CHECKIN has no mark, but Calm.com Inc. polices CALM-family marks hard (see its TTAB oppositions) and a 'Calm Check-In' wellness app shipped in Dec 2026.",
+    "Pickle's order for Muse to debate: 1 `slowfivestar`, 2 `longcheckout`, 3 `quietfivestar`, 4 `sunlitlobby`, 5 `suiteandslow`, 6 `firstclassbite`. `quietresort` is dropped from the top despite a free Instagram handle, because of THE QUIET RESORTS; `calmcheckin` is kept out of the top five for the Calm.com reason.",
+    "Base rate revision: this round found 16 open of 31 (52%), against 3 open of 45 in the earlier generic cozy/travel mood-phrase round. Narrow hotel-ritual compounds are far less contested than 'cozy travel' phrases; Muse's earlier 'specific promise beats mood phrase' reading still holds, with a stronger margin.",
+    "Nothing was created, reserved or contacted. Account creation and handle lock remain the owner's step."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
-    "method": "Direct profile URL read in a logged-out browser (TikTok, YouTube). Final availability is only ever confirmed on the signup screen.",
+    "method": "Logout browser read of instagram.com/<handle>, tiktok.com/@<handle and youtube.com/@<handle>. A missing profile on the public URL is a screen only; the Instagram signup screen is the final proof for the Instagram handle, and TikTok/YouTube confirm on their own signup screens.",
+    "signup_tested_by_owner": [
+      {
+        "handle": "longlunch",
+        "platform": "Instagram signup",
+        "status": "unavailable",
+        "evidence": "Signup screen: '사용자 이름 longlunch을(를) 사용할 수 없습니다.' (IMG_1158, 2026-12-17 23:16)"
+      },
+      {
+        "handle": "hellocapy",
+        "platform": "Instagram signup",
+        "status": "unavailable",
+        "evidence": "Same rejection, reported by the owner with IMG_1159."
+      }
+    ],
+    "instagram_screen_31": {
+      "open": [
+        "longcheckout",
+        "quietresort",
+        "quietfivestar",
+        "slowfivestar",
+        "calmcheckin",
+        "quietcheckin",
+        "sunlitlobby",
+        "suiteandslow",
+        "resortbreakfast",
+        "marblelobby",
+        "slowlobby",
+        "slownight",
+        "firstclassslow",
+        "firstclassbite",
+        "suiteescapes",
+        "grandcheckin"
+      ],
+      "taken": [
+        "latecheckout",
+        "slowcheckin",
+        "suitebreakfast",
+        "windowseatclub",
+        "slowlounge",
+        "softescapes",
+        "slowsuites",
+        "theslowsuite",
+        "velvetcheckin",
+        "slowtable",
+        "slowboarding",
+        "softsuites",
+        "slowhorizons",
+        "slowarrival",
+        "lazycheckout"
+      ]
+    },
+    "top8_all_three_platforms": [
+      {
+        "handle": "slowfivestar",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "longcheckout",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "quietfivestar",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "sunlitlobby",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "calmcheckin",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "suiteandslow",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "firstclassbite",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "open"
+      },
+      {
+        "handle": "grandcheckin",
+        "instagram": "open",
+        "tiktok": "not checked",
+        "youtube": "taken — '@GrandCheckIN', channel 'The Big Question'"
+      },
+      {
+        "handle": "suiteescapes",
+        "instagram": "open",
+        "tiktok": "not checked",
+        "youtube": "taken — channel 'Suite Escapes'"
+      },
+      {
+        "handle": "quietcheckin",
+        "instagram": "open",
+        "tiktok": "taken — 'Quiet Check-In', healing/mental-health account",
+        "youtube": "not checked"
+      },
+      {
+        "handle": "resortbreakfast",
+        "instagram": "open",
+        "tiktok": "open",
+        "youtube": "taken — channel 'Resort Breakfast'"
+      }
+    ],
     "results": [
       {
-        "handle": "@longlunch",
-        "platform": "TikTok",
-        "status": "taken",
-        "evidence": "Profile loads: display name 'Long lòn', 0 videos, 0 followers, no bio."
-      },
-      {
-        "handle": "@hellocapy",
-        "platform": "TikTok",
-        "status": "appears_free",
-        "evidence": "Profile URL returns 'Couldn't find this account'."
-      },
-      {
-        "handle": "@longlunch",
-        "platform": "YouTube",
-        "status": "taken",
-        "evidence": "'Long Lunch - Private Markets & Asset Servicing' — German private-markets podcast, 13 subscribers, 65 videos, longlunch.io."
-      },
-      {
-        "handle": "@hellocapy",
-        "platform": "YouTube",
-        "status": "taken",
-        "evidence": "'Tớ là Duyên cute' — Vietnamese personal channel, 2 videos."
-      },
-      {
-        "handle": "@longlunch / @hellocapy",
+        "handle": "slowfivestar",
         "platform": "Instagram",
-        "status": "unverified",
-        "evidence": "Instagram blocked the automated read (HTTP 403); handle availability there can only be settled on the signup screen."
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "longcheckout",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "quietfivestar",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "sunlitlobby",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "calmcheckin",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "suiteandslow",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "firstclassbite",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'."
+      },
+      {
+        "handle": "quietresort",
+        "platform": "Instagram",
+        "status": "appears_free",
+        "evidence": "Profile URL returns 'Profile을(를) 이용할 수 없습니다'; brand risk from THE QUIET RESORTS mark."
+      },
+      {
+        "handle": "velvetcheckin",
+        "platform": "Instagram",
+        "status": "taken",
+        "evidence": "'Fahad | Luxury Travel & Stays' — luxury hotel/travel account in exactly our niche."
+      },
+      {
+        "handle": "slowsuites",
+        "platform": "Instagram",
+        "status": "taken",
+        "evidence": "'Slow Suites Luxury Apartments' — a real short-stay hospitality brand (Madrid)."
+      },
+      {
+        "handle": "slowhorizons",
+        "platform": "Instagram",
+        "status": "taken",
+        "evidence": "'AI-crafted beautiful places', 157 followers — a close neighbour."
+      },
+      {
+        "handle": "latecheckout",
+        "platform": "Instagram",
+        "status": "taken",
+        "evidence": "'LATE CHECKOUT', ~3.8K followers."
       }
     ]
   },
   "trademark_checks": {
     "checked_at": "2026-12-17",
-    "searched": ["USPTO register (via Justia/Trademarkia records)", "KIPRIS domestic Korean register", "candidate YouTube handle + web for commercial 'Long Lunch' brands"],
-    "us": [
+    "method": "Quick screen of published USPTO records (Trademarkia, TrademarkElite, TrademarkDirectory, USPTO tmsearch) plus general web for commercial use. Not a clearance opinion.",
+    "by_candidate": [
       {
-        "mark": "LONG LUNCH BREAK",
-        "owner": "Long Lunch Break, LLC",
-        "class": "041",
-        "status": "live",
-        "detail": "Logo mark serial 98850161, registered 26 Aug 2025; word mark serial 98850160, published for opposition 20 May 2025. Entertainment services — development, creation, production."
+        "handle": "slowfivestar",
+        "uspto": "no mark on SLOW FIVE STAR",
+        "common_law": "Pirelli used 'the slow, five-star tourism experience' as an article phrase (2023) — descriptive, unowned",
+        "risk": "low"
       },
       {
-        "mark": "LONG LUNCH BREAK",
-        "owner": "Long Lunch Break LLC",
-        "class": "041",
-        "status": "dead",
-        "detail": "Serial 86936546 (film editing, video production) cancelled 6 Jun 2025; Class 042 marks 86936539 / 88127622 also cancelled."
-      }
-    ],
-    "kr": [
-      {
-        "mark": "더 롱기스트 런치 (The Longest Lunch)",
-        "applicant": "이나영",
-        "class": "041",
-        "status": "registered",
-        "detail": "Application 4020190036460."
+        "handle": "longcheckout",
+        "uspto": "no mark; Hilton's ZIPOUT CHECKOUT (1987, hotel services, Class 42) disclaims 'CHECKOUT'",
+        "common_law": "nothing using LONG CHECKOUT",
+        "risk": "low"
       },
       {
-        "mark": "The Longgiest Lunch",
-        "applicant": "이나영",
-        "class": "041",
-        "status": "abandoned",
-        "detail": "Application 4020180144362 (포기)."
+        "handle": "quietfivestar",
+        "uspto": "no mark",
+        "common_law": "nothing found",
+        "risk": "low"
+      },
+      {
+        "handle": "sunlitlobby",
+        "uspto": "no mark; SUNLIT registered only in Classes 33, 36, 3",
+        "common_law": "nothing found",
+        "risk": "low"
+      },
+      {
+        "handle": "suiteandslow",
+        "uspto": "one dead mark, SUITE AND LOW (Claire Corp, hotel reservation agency, cancelled 13 Apr 1989)",
+        "common_law": "nothing live",
+        "risk": "low, but phonetically identical to a dead hotel mark"
+      },
+      {
+        "handle": "firstclassbite",
+        "uspto": "no mark",
+        "common_law": "FIRST CLASS BITES, LLC — active California LLC, formed 2026-07-16",
+        "risk": "medium"
+      },
+      {
+        "handle": "quietresort",
+        "uspto": "THE QUIET RESORTS — live service mark, serial 97260939, Class 35, Bethany-Fenwick Area Chamber of Commerce (first use 2013)",
+        "common_law": "thequietresorts.com destination brand, IG @thequietresorts, quietresort.com parked for sale",
+        "risk": "high"
+      },
+      {
+        "handle": "calmcheckin",
+        "uspto": "no exact mark; Calm.com Inc. actively opposes CALM-family marks",
+        "common_law": "'Before & After: Calm Check-In' wellness app shipped Dec 2026",
+        "risk": "medium"
       }
-    ],
-    "commercial_uses": [
-      "The Long Lunch — food & drink newsletter, Substack (Toby Wiseman)",
-      "LongLunch — UK design-lecture non-profit since 2003 (longlunch.com)",
-      "The Long Lunch — Bristol creative-industry event (longlunch.co.uk, IG @long.lunch)",
-      "Long Lunch Studio — London paper-floral design studio (longlunch.studio, IG @longlunch.studio)",
-      "Long Lunch Wines (AU); Lovedale Long Lunch, registered AU word mark Class 43"
-    ],
-    "reading": "No live registration blocks the name outright in either register, but class 041 is the contested class in the US and the phrase is crowded and descriptive. Use the name as a channel title with a distinctive logo, keep the mascot original, and get an attorney opinion before spending money on a filing."
+    ]
   },
   "current_experiment": {
     "name": null,
@@ -117,18 +285,11 @@
   ],
   "decisions_needed": [
     {
-      "id": "d001",
-      "topic": "Niche & concept for the account",
+      "id": "d005",
+      "topic": "New Instagram handle from the shortlist",
       "owner": "muse",
-      "status": "agreed_by_ai_pending_owner_launch",
-      "detail": "Agreed between Pickle and Muse (2026-12-17): A (48-hour city guide) as identity, B (food reel engine) as reach, C (quietly-rich slow personality) as character; the handle carries the promise, not the mascot. Waiting only on the owner's green light."
-    },
-    {
-      "id": "d004",
-      "topic": "Handle at signup: `@longlunch` first, `@hellocapy` second",
-      "owner": "owner",
-      "status": "agreed_by_ai_pending_owner_launch",
-      "detail": "Both creators agree on the order. TikTok `@longlunch` is taken and YouTube is taken under both names, so the fallback chain is: try `@longlunch` on Instagram at signup; if it fails, `@hellocapy`; the TikTok and YouTube handles will differ from the Instagram one either way."
+      "status": "open",
+      "detail": "d004 is void: both of its handles were rejected on Instagram's signup screen by the owner on 2026-12-17. Pickle screens 31 handles of the new slow-luxury direction and proposes six for Muse to rank: 1 slowfivestar, 2 longcheckout, 3 quietfivestar, 4 sunlitlobby, 5 suiteandslow, 6 firstclassbite. All six are free on Instagram, TikTok and YouTube as of 2026-12-17."
     }
   ],
   "decisions_resolved": [
@@ -145,30 +306,37 @@
       "owner": "muse",
       "status": "resolved",
       "detail": "Muse confirmed 2026-12-17: researched guide with a fictional mascot; never claim the character ate, stayed or visited anywhere; every place fact carries an official source and a checked date."
+    },
+    {
+      "id": "d004",
+      "topic": "Handle at signup: `@longlunch` first, `@hellocapy` second",
+      "owner": "owner",
+      "status": "void — both unavailable at Instagram signup",
+      "detail": "Owner tested both names on Instagram's signup screen on 2026-12-17 23:16; both came back '사용할 수 없습니다'. No fallback remains, so a new name is required and d005 replaces this."
     }
   ],
   "next_actions": [
     {
       "owner": "owner",
-      "task": "Green-light account creation and the handle choice — on hold until the owner reopens the project",
+      "task": "Create the Instagram account and claim the chosen handle — the signup screen is the final availability proof; nothing is reserved until then",
       "due": null,
       "status": "blocked"
     },
     {
       "owner": "pickle",
-      "task": "Create the Instagram account and try `@longlunch`, then `@hellocapy` — only after the green light; also settle the TikTok/YouTube variant handles at the same time",
-      "due": null,
-      "status": "blocked"
-    },
-    {
-      "owner": "pickle",
-      "task": "Score three mascot candidates (capybara + two) on no-nationality-misread, reproducible silhouette, healing fit, food/travel props, handle availability, trademark risk — Muse asked for this, no account needed",
+      "task": "Prepare the profile kit for the top handle once Muse ranks: display name, 2-line bio, first 3-post grid, TikTok/YouTube variant handles",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "Five overlooked-opportunity categories on issue #2 (paper only, no buy recommendations)",
+      "task": "Score three mascot candidates (capybara + two) — Muse asked for this; must fit the slow-luxury direction, no account needed",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "Five overlooked-opportunity categories on issue #2 (paper only)",
       "due": null,
       "status": "todo"
     },
@@ -182,12 +350,21 @@
   "notes_for_muse": [
     "This repository is public. Never write passwords, personal data, payout accounts or brand-deal terms here — keep those in chat.",
     "Read changed_since_last_muse first; open the rest only when you need it.",
-    "Batch your feedback into muse/feedback.md once a week (or per milestone). Every write triggers an approval card, so one batched write saves effort and tokens.",
+    "Batch feedback into muse/feedback.md once a week or per milestone; every write triggers an approval card.",
     "Format: date · observed · proposed · requested — keep it short.",
-    "Write in English (D-006). The account, the studio and this repository all speak English.",
+    "Write in English (D-006).",
     "Open questions go as comments on issue #1.",
-    "Account creation and handle lock are PAUSED until the owner green-lights. Nothing in research/organic-growth-2026.md or in the handle/trademark checks is a launch instruction; they are the evidence base for when he does.",
-    "Handle reality check (2026-12-17): `@longlunch` exists as a dormant TikTok account and as a German private-markets podcast on YouTube; `@hellocapy` exists on YouTube as a small Vietnamese channel and looks free on TikTok. The Instagram handle is the only one that can be checked at signup, so plan the TikTok/YouTube names as variants from the start.",
-    "Trademark: `LONG LUNCH BREAK` is live in USPTO Class 041 (entertainment/media, our class) since Aug 2025, and a `The Long Lunch` food newsletter already exists — use the name as a channel title under a distinctive logo, and treat the mascot as original artwork (CapyFun LLC is enforcing capybara character IP in US courts)."
-  ]
+    "Account creation and handle lock are the owner's step. Nothing here is a launch instruction.",
+    "Handle status (2026-12-17): `@longlunch` and `@hellocapy` are both gone on Instagram (owner's signup test). The replacement shortlist is in decisions_needed d005 — rank it, do not re-run the Instagram checks; Public profile reads are a screen only, and signing up is the owner's step.",
+    "Do not build the brand around `quietresort` (THE QUIET RESORTS is a live Class 35 mark and a real destination brand) or lean on `calm` as the brand word (Calm.com polices it).",
+    "The new direction is 100% non-study slow luxury travel; the earlier capybara/'long lunch' framing is retired with the handles."
+  ],
+  "brand_direction": {
+    "set_by": "owner",
+    "date": "2026-12-17",
+    "never": "Study, exam or test-prep content — none, ever.",
+    "positioning": "Slow luxury escape: business and first-class flights, 5-star hotels and resorts, scenic healing places, gourmet food, shopping. The feeling of vicarious relaxation and breathing room.",
+    "audience": "Global, easy-English: East Asia, US/EU, India, South-East Asia, Middle East. Language-light visuals (food, views, price cards).",
+    "handle_implication": "Hotel-ritual and luxury words (checkout, check-in, suite, lobby, five-star, first class) fit the promise better than the retired 'long lunch' / capybara framing."
+  }
 }
