@@ -9,7 +9,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1350
-TOTAL = 12  # v3: 10 + halal/veg + verdict; slides 11 (currency) and 13 (map) still pending
+TOTAL = 13  # v4: 10 + currency + halal/veg + verdict; the map card (drive times) still pending
 HERE = os.path.dirname(os.path.abspath(__file__))
 ART = os.path.join(HERE, "..", "art")
 OUT = os.path.join(HERE, "..")
@@ -459,7 +459,49 @@ def s10():
     return save(c, 10, "close")
 
 
-# ───────────────────────────────────────────── 11 · eat halal / eat veg
+# ─────────────────────────────────── 11 · same basket, your currency
+def s_fx():
+    c = new_slide()
+    d = ImageDraw.Draw(c)
+    header(d, page=f"11 / {TOTAL}")
+    label(d, 150, "Same basket · your currency")
+    draw_text(d, (84, 188), "Two numbers,", serif(68, 500), INK)
+    draw_text(d, (84, 262), "four currencies.", serif(68, 500), INK)
+    para(d, (84, 352), "The two totals and the January Tokyo day, converted for the readers who will ask: "
+                       "India and Indonesia. Nothing in the basket changes — only the way it is written.",
+         serif(25), W - 168, SOFT, 1.32)
+    rule(d, 84, W - 84, 470)
+    draw_text(d, (84, 492), "BASKET", serif(20, 600), MUTED, tracking=3)
+    draw_text(d, (660, 492), "USD", serif(20, 600), MUTED, tracking=3, anchor="ra")
+    draw_text(d, (816, 492), "INR", serif(20, 600), MUTED, tracking=3, anchor="ra")
+    draw_text(d, (W - 84, 492), "IDR", serif(20, 600), MUTED, tracking=3, anchor="ra")
+    rows = [
+        ("Bangkok · a full 24 hours, bed included", "$1,021", "\u20b994,240", "Rp18,835,000", ACCENT),
+        ("Dubai · the same extras, no bed", "$597", "\u20b955,104", "Rp11,013,000", INK),
+        ("Tokyo · the same day, 17 Jan 2027", "$483", "\u20b944,582", "Rp8,910,000", INK),
+    ]
+    y = 550
+    for name, usd, inr, idr, col in rows:
+        draw_text(d, (84, y + 8), name, serif(26), SOFT)
+        draw_text(d, (660, y), usd, serif(36, 600), col, anchor="ra")
+        draw_text(d, (816, y + 10), inr, serif(24, 600), INK, anchor="ra")
+        draw_text(d, (W - 84, y + 10), idr, serif(24, 600), INK, anchor="ra")
+        y += 74
+        rule(d, 84, W - 84, y - 18, (215, 206, 190))
+    rule(d, 84, W - 84, 830)
+    para(d, (84, 852), "Rates fixed by the European Central Bank on 17 Dec 2026: USD 1 = \u20b992.30 = "
+                       "Rp18,447.55 (in won, the same three are \u20a91,372,800 · \u20a9802,700 · \u20a9649,400). "
+                       "Conversion only — the prices themselves are quoted in baht, dirham and yen, and no "
+                       "operator prices in rupees or rupiah.",
+         serif(25), W - 168, INK, 1.32)
+    para(d, (84, 990), "The rupee and rupiah columns are for the reader deciding tonight, not for the "
+                       "booking: the answer does not change with the currency — one city includes the bed.",
+         serif(23), W - 168, SOFT, 1.3)
+    draw_text(d, (84, 1180), "ecb.europa.eu reference rates, 17 Dec 2026 · checked 18 Dec 2026", serif(20), MUTED)
+    return save(c, 11, "currency")
+
+
+# ───────────────────────────────────────────── 12 · eat halal / eat veg
 def s11():
     c = new_slide()
     d = ImageDraw.Draw(c)
@@ -494,7 +536,7 @@ def s11():
                         "the booking before the money does.",
          serif(23), W - 168, MUTED, 1.3)
     draw_text(d, (84, 1190), "ledubkk.com \u00b7 tresindstudio.com \u00b7 checked 18 Dec 2026", serif(20), MUTED)
-    return save(c, 11, "halal-veg")
+    return save(c, 12, "halal-veg")
 
 
 # ───────────────────────────────────────────── 12 · pick your city (verdict)
@@ -521,10 +563,10 @@ def s12():
     para(d, (84, y + 6), "City vs City \u00b7 01 \u2014 next: Tokyo vs Bangkok.", serif(26, 600), W - 168, INK, 1.3)
     para(d, (84, y + 56), "Illustrations, not a trip we took. No room was booked and nothing here is a quote "
                           "for a named night.", serif(22), W - 168, MUTED, 1.3)
-    return save(c, 12, "verdict")
+    return save(c, 13, "verdict")
 
 
 if __name__ == "__main__":
-    paths = [f() for f in (s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12)]
+    paths = [f() for f in (s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s_fx, s11, s12)]
     for p in paths:
         print(os.path.getsize(p) // 1024, "KB", os.path.basename(p))
