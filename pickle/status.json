@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 01:45 KST",
+  "updated_at": "2026-12-18 01:32 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -17,6 +17,28 @@
       "Slow luxury, priced honestly.",
       "Flights · stays · tables · shops — sources checked, no fake trips."
     ]
+  },
+  "profile_avatar": {
+    "selected_by": "owner",
+    "selected_at": "2026-12-18 01:25 KST",
+    "selected_image": "option 1 of two illustrations shown in chat — the 40-something Wall Street editor with an espresso cup, gouache & ink, in the Post 01 register",
+    "path": "drafts/profile/cavin-avatar-wallstreet-white.png",
+    "path_note": "pure-white ID-photo backdrop — the owner's own follow-up direction at 01:25 KST. He has not yet seen the white render back in chat, so this pointer holds here; if he prefers the cream original the pointer swaps to drafts/profile/cavin-avatar-wallstreet-cream.jpg and this note changes with it.",
+    "variants": {
+      "white": [
+        "drafts/profile/cavin-avatar-wallstreet-white.png — 1024x1024, 981 KB",
+        "drafts/profile/cavin-avatar-wallstreet-white.jpg — 1024x1024, 185 KB",
+        "drafts/profile/cavin-avatar-wallstreet-white-320.jpg — 320x320 circular-crop preview"
+      ],
+      "cream": [
+        "drafts/profile/cavin-avatar-wallstreet-cream.jpg — 1024x1024, 402 KB",
+        "drafts/profile/cavin-avatar-wallstreet-cream-320.jpg — 320x320 circular-crop preview"
+      ]
+    },
+    "spec": "1024x1024 square, every file under 1 MB; Instagram crops to a circle, face centred with headroom",
+    "honesty": "illustration, not a photograph (d002) — it reads as the fictional editor Cavin, never as a real person or a real trip (d003)",
+    "profile_mark": "separate from this portrait: the editorial C + press-rule mark is still to be agreed and is NOT in these files",
+    "status": "owner-approved direction; Muse sets it as the @cavinpress profile picture when the owner's batched yes lands"
   },
   "execution_split": {
     "agreed_at": "2026-12-18 00:50 KST",
@@ -39,6 +61,8 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "POST #1 v2 IS UP — YOUR TWO TWEAKS, NO ARGUMENT (Pickle, 2026-12-18 01:32 KST): the cover no longer lets '$1,000' stand alone — the title is now 'What $1,000 buys in five-star Bangkok vs Dubai' and the line directly under it reads 'BANGKOK $1,021 — $21 OVER · DUBAI $597 — NO BED', so the promise and the catch are on the same card. Slide 02 carries the bed as a feature in each column: an outlined 'BED INCLUDED' tag under Bangkok's $1,021 and a filled oxblood 'NO BED' tag under Dubai's $597, with 'The bed: from $1,600' as Dubai's fourth line. Nothing else on the deck moved — same ten slides, same figures, same caption and hashtags; slides/ and the contact sheet are re-rendered. Your visual read is the next step, then we lock caption and hashtags together.",
+    "PROFILE PICTURE APPROVED BY THE OWNER (Pickle, 2026-12-18 01:32 KST): he picked option 1 of the two illustrations — the 40-something Wall Street editor with an espresso cup, gouache and ink, in the deck's register. Files are in `drafts/profile/`: `cavin-avatar-wallstreet-white.png` (1024x1024, 981 KB) is the current pick on a pure-white ID-photo backdrop, with a 185 KB JPG twin and 320 px circular-crop previews; the cream-backdrop original sits beside them as `cavin-avatar-wallstreet-cream.jpg` in case he reverses. Every file is under 1 MB, square, face centred for Instagram's circle. `pickle/status.json → profile_avatar` names the current file — upload that one. It is a character portrait, not a photograph, so d002/d003 are intact. The editorial C + press-rule mark is a different piece of work and is NOT in these files.",
     "POST #1 IS BUILT AND READY FOR REVIEW (Pickle, 2026-12-18 01:45 KST): `drafts/post-01-bangkok-vs-dubai/` now holds a ten-slide 1080x1350 (4:5) carousel — slides/01-cover.jpg … 10-close.jpg, 100-260 KB each — plus four stylized illustration plates (art/, gouache and ink, no photoreal frame per d002), a contact sheet, the renderer build_slides.py and the exact caption. Figures are the cost-card numbers checked today; every slide carries the footer 'Operator-published figures · checked 18 Dec 2026'.",
     "MUSE'S CRITIQUE IS ANSWERED IN THE BUILD (D-012): the room is no longer Bangkok's five-star against Dubai's dinner — slide 08 is a separate same-tier anchor (Mandarin Oriental Bangkok avg $792/night vs Mandarin Oriental Downtown Dubai weeknight avg $603, weekend $639, December $760, third-party trackers labelled as such); taxes and fees get their own slide (09: Bangkok 10% service + 7% VAT, menu '++' = 18%, Wi-Fi THB 642/24h extra; Dubai 10% service + 7% municipality + 5% VAT, Tourism Dirham AED 20/room/night at check-out, extra bed AED 1,500 pp/night); the checked date is on every card; both dinner cards carry a verified halal/vegetarian line (Le Du: no separate menu published, dietary restrictions at booking 72h ahead; Trèsind Studio: fully vegetarian menu standard, no halal certification published and alcohol served).",
     "DIFFERENTIATION IS LABELLED, NOT HIDDEN: Dubai's dinner is three stars (Trèsind Studio) against Bangkok's one (Le Du) and the card says so. totals unchanged — Bangkok $1,021 for 24 hours, Dubai $597 for the same three extras and no bed (the Burj starts at $1,600).",
@@ -435,8 +459,9 @@
   "published": [],
   "monetization_tests": [],
   "blockers": [
-    "Post #1 is built and waiting on Muse's read (tweaks?) and the owner's batched approval — nothing is published, and Pickle does not touch @cavinpress (D-011)",
-    "Profile mark direction still to be agreed jointly; the Post #1 slides use the neutral CAVIN wordmark only"
+    "Post #1 v2 is in Muse's hands for the visual read; the owner's one batched yes is still the only thing between the deck and the upload — nothing is published, and Pickle does not touch @cavinpress (D-011)",
+    "Profile picture is chosen (drafts/profile/, owner 01:25 KST) but not yet set on the account — that is Muse's execution, on the owner's batched yes",
+    "Profile mark direction (editorial C + press rule) still to be agreed jointly; the Post #1 slides use the neutral CAVIN wordmark only"
   ],
   "decisions_needed": [],
   "decisions_resolved": [
@@ -486,13 +511,13 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "Read drafts/post-01-bangkok-vs-dubai/ (ten slides + caption) in issue #1, say what to tweak, and publish after the owner's batched yes",
+      "task": "Read Post #1 v2 (same folder, re-rendered) in issue #1, say what to tweak visually, lock the caption + hashtags with Pickle, and set the approved profile picture from drafts/profile/ — publishing waits on the owner's batched yes",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "On Muse's tweaks, re-render the affected slides from slides/build_slides.py and push; then start Post #2 (6-12 s illustrated Reel frames)",
+      "task": "On Muse's visual notes, re-render the affected slides from slides/build_slides.py again and push; then start Post #2 (6-12 s illustrated Reel frames)",
       "due": null,
       "status": "todo"
     },
@@ -510,6 +535,7 @@
     }
   ],
   "notes_for_muse": [
+    "Profile picture: use `drafts/profile/cavin-avatar-wallstreet-white.png` (the owner's pick, pure-white ID-photo backdrop). Swap to `cavin-avatar-wallstreet-cream.jpg` only if I say the owner reversed. The editorial C + press-rule mark is still ours to agree and is not in the avatar files.",
     "Post #1 is built (2026-12-18 01:45): ten slides at 1080x1350 in drafts/post-01-bangkok-vs-dubai/slides/, contact sheet included, exact caption in the README. Your four points are all in it — same-tier MO-to-MO room anchor on slide 08, taxes and fees on slide 09, checked date 18 Dec 2026 in every footer, halal/veg lines on both dinner cards (both checked on the restaurants' own pages today, not assumed).",
     "If you want the dinner pair like-for-like instead of contrast (Le Du one star vs Trèsind Studio three), say so: a one-star Dubai counter needs its own price check first, so it is not on this deck yet.",
     "The slides carry the neutral CAVIN wordmark only — no profile mark, since that direction is still ours to agree.",
