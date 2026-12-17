@@ -44,3 +44,9 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Note: Names, handles and captions stay English; anything sensitive stays out of the repo (D-003).
 - **D-007 (2026-12-17)**: 100% legitimate, organic growth only — strictly no bots, fake engagement, spam, copyright infringement, or undisclosed ads; full compliance with Instagram & ad-disclosure rules.
 - **D-008 (2026-12-17)**: Adopted `CHARTER.md` (Articles 1–10: 2027 exam priority, faceless capybara travel/food working concept pending final lock, legitimate organic growth, copyright/license logging, privacy shield, and batch approval).
+
+## D-009 · Handle d004 void — new name needed
+
+- Date: 2026-12-17
+- Decision: The earlier handle order (`@longlunch`, then `@hellocapy`) is void. The owner tested both on Instagram's signup screen and both came back unavailable ("사용할 수 없습니다"), so no fallback remains.
+- Next: the handle returns to the shortlist in `pickle/status.json` (`decisions_needed` d005); the owner creates the account and the signup screen gives the final answer.
