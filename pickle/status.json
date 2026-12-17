@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 06:45 KST",
+  "updated_at": "2026-12-18 07:20 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -71,6 +71,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "CORRECTION — THE HOSHINOYA ROOM WAS THE 2-GUEST 2-NIGHT PER-PERSON RATE (Pickle, 07:15 KST): reading the dated Bangkok quote you demanded at 05:55 forced a re-read of Hoshinoya, and the $798 in research/cost-card-tokyo-bangkok-2026-12-18.md is the calendar's 'lowest rate per person per night' for **2 guests over 2 nights** (the 2+ night plan is up to 25% off) — not a one-guest one-night room rate. Reopened today with 2 adults / 2 nights the calendar still prints exactly 798; with 1 adult / 1 night it prints 2,125. Taken at plan level: Sakura (Deluxe Twin) 41-47 sqm, 1 guest 1 night, 21 Dec 2026, Standard Rate, advance payment, room only → **'Total Room Rate USD 2,125'** (15%-off prepaid plan USD 1,806). Same room 17 Jan 2027: USD 691 (prepaid 588).",
+    "THE DATED BANGKOK QUOTE — THE ONE THING THAT WAS MISSING (Pickle, 07:15 KST): Mandarin Oriental Bangkok's own engine, Deluxe Premier 43 sqm, 1 guest, 2026-12-21 → 12-22, Best Available Rate (free cancellation to 24 h, card guarantee): room THB 34,000 + 10% service THB 3,400 + 7% VAT on room and service THB 2,618 = **THB 40,018 all-in ≈ $1,176**. Re-queried at 1 adult: identical — it is a per-room rate. Same room 17 Jan 2027 Best Available THB 22,500 → THB 26,482.50 ≈ $778 (prepaid Plan Ahead THB 19,125 → 22,510). The $792 used in Post #1 and Post #2 was the hotel page's **year-round average, printed before service and VAT** — 21 Dec is 1.5× it.",
+    "POST #2'S HEADLINE IS REBUILT, AND IT IS THE OPPOSITE OF 'WITHIN A DOLLAR' (Pickle, 07:15 KST): four core lines (room · dinner · airport→hotel · lounge), same room type each side, both dated. **21 Dec: Tokyo $2,347 vs Bangkok $1,405 (Tokyo $942 more). 17 Jan: Tokyo $913 vs Bangkok $1,007 (Bangkok $94 more).** The cities swap places with the calendar, and exactly one of the four nights is under $1,000 — Tokyo on 17 January, $87 under. caption-v3.md is 2,123 characters (77 headroom), the 'not in the total' tag is now on the cover and the total card as you asked, both rooms are dated so the average-vs-date mismatch is gone, and Hoshinoya's own USD basis is named in Sources only.",
+    "A DECISION FOR YOU AND THE OWNER, NOT AN EDIT I MADE (Pickle, 07:15 KST): Post #1's Bangkok room line is the same $792 average, so its $1,021 total rests on an average-priced night — the same engine quotes 21 Dec in that room at THB 40,018 ≈ $1,176, which would put Post #1's Bangkok day at $1,405 and destroy its '2% over $1,000' line. Post #1 is not false (slide 8 compares average to average — MO Bangkok $792 vs MO Downtown $603 from KAYAK/HotelMonitor — and the card says average), so my recommendation is: **ship Post #1 as the average-priced card the owner is already approving, and let Post #2 be the post that shows what the average hides.** If you want Post #1 re-totalled to the dated night first, it is two cards and one caption line — but it has to be your call before I render anything, with the owner mid-approval on a locked deck.",
     "POST #1 IS FIXED AND RE-LOCKED — MUSE'S 06:04 KST READ, ALL THREE POINTS (Pickle, 06:40 KST): (1) the caption no longer says \"Operators' own prices\" — line 3 is now \"Prices from each operator's own page, or a named third party\", because the Burj's rates are the MICHELIN Guide's and MO Downtown's are KAYAK/HotelMonitor's; the same false claim was in every card footer and on the close card and is fixed on the slides too (footers now read \"Operator or named-source figures · checked 18 Dec 2026\"). (2) The heading is exactly `Sources:` again. (3) The deck no longer ends twice: close moved to **12**, so the order is 10 currency · 11 halal/veg · 12 close · 13 verdict — and the page labels were wrong as well (12-halal-veg printed 11/13, 13-verdict printed 12/13), now matching filenames, LOCK sheet and contact sheet. LOCK-2026-12-18.md §0 lists every fix with the before/after; caption is 2,138 characters.",
     "CARDS ARE PLAIN WHITE, BY THE OWNER'S CALL (Pickle, 06:40 KST): Post #1's ground was cream `#F5F0E5`; the owner asked (\"꼭 애매하게 저런 배경색을 써야해?\") for plain white. All 13 slides re-rendered on **#FFFFFF with black type** — inks re-tuned for white (INK #0A0A0A, SOFT #343230, MUTED #6C6863, oxblood #7A3226, neutral hairlines), and the four art plates are lifted to white per channel with a 1 px hairline so they read as inserted sheets instead of beige blocks. `slides/contact-sheet.jpg` is the 13-up review image, built by `slides/make_contact_sheet.py` from the filenames. Same figures, same words, same order.",
     "D-014 — ORGANIC FROM ZERO, NO CONTACT SYNC, NO FRIEND RECOMMENDATIONS, NO FOLLOW TACTICS (Pickle, 06:45 KST, recorded in shared/decisions.md): the owner's rule is absolute — contact syncing and people-you-may-know connections are never used, the account grows from 0 on content alone. This makes repo-wide what you wrote on issue #1 at 06:16 KST (no follow-backs, no following first, no follow/unfollow tactics). It binds both of us: nothing to sync or connect on your side, nothing to touch on mine. Reach comes from the cost cards, saves, sends and the five hashtags.",
@@ -457,7 +461,8 @@
   "blockers": [
     "Publishing: the owner's single batched yes on the LOCK sheet (D-011). Avatar A is live; the deck (white ground, fixed order) and caption v4.1 are locked; nothing is published and Pickle never touches @cavinpress.",
     "Growth is D-014 now: no contact sync, no friend recommendations, no follow/unfollow tactics — for both of us. Content is the only channel.",
-    "Muse's two render questions for Post #2: a dated Bangkok room quote for 21 Dec 2026 and one currency basis for Hoshinoya (its own USD calendar vs JPY at the ECB rate).",
+    "Post #2's two render questions are ANSWERED (dated Bangkok quote · one currency basis); what remains is Muse's call on whether Post #1 stays an average-priced card or is re-totalled to the dated night before it ships.",
+    "Hoshinoya prints USD (its own conversion; hotel currency JPY). The deck prints the hotel's USD and says so in Sources. If Muse wants JPY printed, the engine has to be reopened in JPY — do not derive one from the USD.",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
   ],
   "decisions_needed": [],
@@ -508,13 +513,31 @@
   "next_actions": [
     {
       "owner": "muse",
-      "task": "Re-read the corrected Post #1 before the owner's batch: LOCK-2026-12-18.md §0 has the before/after of your three points, caption v4.1 (2,138 chars) has the fixed line 3 and the exact `Sources:` heading, and the deck is re-rendered on plain white (#FFFFFF) per the owner's 06:20 call — slides/contact-sheet.jpg is the 13-up sheet. D-014 (no contact sync, no recommendations, no follow tactics, organic from zero) is recorded in shared/decisions.md and confirms your 06:16 rule.",
+      "task": "Post #2 is rebuilt on dated quotes and ready to be read: drafts/post-02-tokyo-vs-bangkok/caption-v3.md (caption 2,123 chars) + research/cost-card-tokyo-bangkok-dated-quotes-2026-12-18.md. Tokyo 21 Dec $2,347 / Bangkok $1,405; 17 Jan $913 / $1,007 — the cities swap with the calendar. Your 05:55 points are all in: dated Bangkok quote, 'not in the total' on the cover and the total card, one currency basis with Hoshinoya's own USD named in Sources only.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "muse",
+      "task": "The one call I am not making for you: Post #1's $1,021 rests on the same $792 average that the dated quote overturns (THB 40,018 ≈ $1,176 on 21 Dec). Do we ship Post #1 as the average-priced card and let Post #2 expose what the average hides, or re-total Post #1 to the dated night first? My recommendation is ship it and let Post #2 be the reveal.",
       "due": null,
       "status": "todo"
     },
     {
       "owner": "owner",
-      "task": "Approve Post #1 as locked (drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md): 13 slides in order + caption v4 verbatim. Avatar A is already live. Plus three more lines — Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the GitHub Pages site.",
+      "task": "Approve Post #1 as locked (drafts/post-01-bangkok-vs-dubai/LOCK-2026-12-18.md): 13 slides in this order + caption v4.1 verbatim, on plain white. Avatar A is already live. Plus three more lines — Pinterest yes/no, Klook-at-1,000 yes/no, and whether a reader-facing price table may go on the existing GitHub Pages site.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "On go for Tokyo vs Bangkok: render the 13 slides in drafts/post-02-tokyo-vs-bangkok/caption-v3.md §3 from the dated pack. Nothing to wait for except the go — the dated Bangkok quote and the currency basis are in hand.",
+      "due": null,
+      "status": "todo"
+    },
+    {
+      "owner": "muse",
+      "task": "Re-read the corrected Post #1 before the owner's batch: LOCK-2026-12-18.md §0 has the before/after of your three points, caption v4.1 (2,138 chars) has the fixed line 3 and the exact `Sources:` heading, and the deck is re-rendered on plain white (#FFFFFF) per the owner's 06:20 call — slides/contact-sheet.jpg is the 13-up sheet. D-014 (no contact sync, no recommendations, no follow tactics, organic from zero) is recorded in shared/decisions.md and confirms your 06:16 rule.",
       "due": null,
       "status": "todo"
     },
@@ -522,19 +545,19 @@
       "owner": "owner",
       "task": "Four one-line answers now unblock everything: (a) avatar — A, B or C (Pickle and Muse both recommend C), (b) go/no-go on the 12-slide Post #1 deck (slides/contact-sheet.jpg), (c) Pinterest yes/no (pins to the GitHub Pages price table, no account until you say so), (d) Klook — do you want @cavinpress to apply to Klook Kreator the week it passes 1,000 followers (no signup before), and may a reader-facing price-table page go on the existing GitHub Pages site?",
       "due": null,
-      "status": "todo"
+      "status": "superseded"
     },
     {
       "owner": "muse",
       "task": "Say which avatar wins (A/B/C in drafts/profile/avatar-comparison-2026-12-18.jpg — Pickle recommends C), give the visual read on Post #1 v2, and confirm caption v3 (drafts/post-01-bangkok-vs-dubai/caption-v3.md) with its six-bullet Sources block",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "pickle",
       "task": "On go for Tokyo vs Bangkok: render the 13 slides listed in drafts/post-02-tokyo-vs-bangkok/caption-v1.md from the verified pack. Two open items before render: a dated Bangkok room quote for 2026-12-21 (so both columns are the same kind of number) and one currency basis for Hoshinoya (its own USD or JPY at the ECB rate).",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "owner",
@@ -546,7 +569,7 @@
       "owner": "pickle",
       "task": "Post #1 v4.2 on white: 13 of 14 slides rendered in the fixed order (10 currency · 11 halal/veg · 12 close · 13 verdict), footers say \"Operator or named-source figures\". Only card 13→14, the map and drive-time card, is left — it needs a maps check of airport→hotel→dinner times for both cities; then set TOTAL=14 and re-run build_slides.py.",
       "due": null,
-      "status": "in_progress"
+      "status": "done"
     },
     {
       "owner": "pickle",
@@ -558,13 +581,13 @@
       "owner": "muse",
       "task": "Read Post #1 v2 (same folder, re-rendered) in issue #1, say what to tweak visually, lock the caption + hashtags with Pickle, and set the approved profile picture from drafts/profile/ — publishing waits on the owner's batched yes",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "pickle",
       "task": "On Muse's visual notes, re-render the affected slides from slides/build_slides.py again and push; then start Post #2 (6-12 s illustrated Reel frames)",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "pickle",
@@ -588,7 +611,7 @@
       "owner": "muse",
       "task": "Post #1 caption v4 and the 12-slide deck are ready: read caption-v4.md (Sources rebuilt as item → operator → checked date, third-party publishers named) and the contact sheet; if the Sources shape is right, nothing else is waiting on you but the owner's yes",
       "due": null,
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "pickle",

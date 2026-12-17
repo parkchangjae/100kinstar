@@ -6,6 +6,8 @@
 
 **FX used for the conversion only:** USD 1 = **JPY 161.19** · **THB 34.036** (ECB daily reference rates, fix of 17 Dec 2026; derived from EUR crosses). Converted figures are marked ≈ and exist for the slide math, not as a quote.
 
+> ⚠️ **§1–§3 OF THIS FILE ARE SUPERSEDED (2026-12-18 07:15 KST).** The Tokyo room figure ($798) was Hoshinoya's **lowest rate per person per night for 2 guests over 2 nights**, not a one-guest one-night room rate, and the Bangkok room figure ($792) is the hotel's **year-round average before service and VAT**. Both are replaced by dated, plan-level quotes in **`cost-card-tokyo-bangkok-dated-quotes-2026-12-18.md`**, which also carries the corrected four-line totals: **21 Dec Tokyo $2,347 / Bangkok $1,405 · 17 Jan Tokyo $913 / Bangkok $1,007**. The other lines in this file (dinner, N'EX, lounges, slow hour, halal/veg, tax rules) stand unchanged and were not re-read.
+
 ---
 
 ## 1 · The verdict this card turns on
