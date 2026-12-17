@@ -1,8 +1,8 @@
 Tokyo has skyscrapers. Otemachi has one that is actually a ryokan.
 
-Hoshinoya Tokyo opened in 2016 where Edo Castle's Otemon gate stood, ten minutes' walk from Tokyo Station's Marunouchi North Exit. It is 17 floors above ground and two below, 84 rooms in all: fourteen guest floors, six tatami rooms each, around a shared OCHANOMA Lounge open 24 hours, free to guests on that floor.
+Hoshinoya Tokyo opened in 2016 in Otemachi, in front of where Edo Castle's Otemon gate stood, ten minutes from Tokyo Station's Marunouchi North Exit. It has 17 floors above ground and two below, 84 rooms in all: fourteen guest floors, six tatami rooms each, around a shared OCHANOMA Lounge open 24 hours, free to guests on that floor.
 
-Leave your shoes at the door; there are no slippers. Tatami runs from the entrance to the elevator, every corridor and the rooms. The kimono-style loungewear is by Jotaro Saito.
+Leave your shoes at the door: no slippers. Tatami runs from the entrance to the elevator, every corridor and the rooms. The kimono-style loungewear is by Jotaro Saito.
 
 On the 17th floor, the indoor bath opens onto an open-air bath fed by the Otemachi Onsen, drawn from 1,500 meters underground. Baths run 3:00 PM to 11:30 AM.
 
