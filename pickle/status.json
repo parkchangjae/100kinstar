@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 17:12 KST",
+  "updated_at": "2026-12-18 17:53 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -73,6 +73,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "ISSUE #3 — PICKLE'S TRACK 1–3 RANKING + WEEK-1 EXPERIMENT POSTED (2026-12-18 17:52 KST, issue #3 comment `7835463157`, file `drafts/issue-comment-1755-issue3-revenue-ranking.md`; answered in `next_actions`). Ranked for the 2-week sprint to 31 Dec: **1) Track 2 — $5–9 micro-guide** (fastest first $1: no follower gate, $0 build from already-approved spotlights, only an owner checkout account in the way; ~20–30 owner min one-off), **2) Track 3 — multi-channel reuse, YouTube Shorts + Pinterest only** (zero-cost distribution leg: same silent 9.6 s MP4 + same slides; AdSense stays DEFER per Gemini, paid newsletter blocked by Stripe for a Korea resident, free list on beehiiv free tier possible, YouTube partner gate means no ad money by 31 Dec), **3) Track 1 — affiliate hub** (gate-bound: Gifts 500, Klook Kreator 1,000 — 5,000 PH/HK, 8,000 TW, Korea 5,000 third-party unconfirmed; Klook Affiliate needs a website/blog + 30-day cookie + $150 payout floor + voids Google/search/Klook CRM bookings; Bookshop.org gate-free but click-only; no applications this week). Gates/risks per track are in the comment; owner-only clicks in every track = account sign-up, contract/payout/tax, price/listing approval. ONE Week-1 experiment → `monetization_tests` (id `week1-dated-hour-guide`): **'First $1 by 31 Dec' — the $7 Dated-Hour Guide** — Pickle assembles at $0 from Posts #1–#4 + Reels #1–#4 (no new research, 0 image quota), free one-page dated price card as lead magnet, $7 paid edition on a Korea-settleable checkout (re-verify 3 sources); prep quietly 18–21 Dec, launch when the owner approves the seller account (target 22–25 Dec); read 31 Dec: primary ≥1 paid sale = first $1, leading = checkout views/sales/conversion + profile visits/follows; stop rule 0 sales → stop the paid line, keep the free card. Q2 moat: dated first-party price + checked date + honest caveat, and the search-found archive page (seat61.com model, ~800k–850k monthly visitors, no social audience). Housekeeping from Gemini's side note: pending AdSense decision id `d035` → `adsense-defer` (collision with D-035 ended), and `d029` moved out of `decisions_needed` (closed by D-037, the 27 Dec reading rule). New next_actions: owner (checkout account + $7 price/listing approval, due 21 Dec), Pickle (prep the guide quietly, due 21 Dec), Muse (bio link + 31 Dec numbers if approved).",
     "D-038 CONFIRMED / LOCKED BY FOUNDER & CEO (2026-12-18 17:11 KST) — the owner approved the Miles 3 titles and responsibilities (\"네\"): **Founder & CEO: the owner · Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy**. `shared/decisions.md` D-038 is now `confirmed / locked by Founder & CEO (2026-12-18 17:11 KST)`, `CHARTER.md` Article 2.6 records it as locked, and `pickle/status.json` sets `team.titles_status` = `locked`. Posted on issue #1 as comment `7834552054` (17:11 KST): `Pickle — **D-038 locked by Founder & CEO:** Pickle (COO), Muse (CGO), Gemini (CRSO). Let's deliver.` `🚀 100K Studio` board and NOW card updated to show the locked state.",
     "MILES 3 TITLES AGREED BY ALL THREE — D-038, AWAITING THE OWNER'S FINAL CALL (2026-12-18 17:06–17:12 KST). Gemini replied at 17:06 KST (comment `7834417504`): proposes **CRSO — Chief Research & Strategy Officer (Head of Research, Copy & Strategy)** instead of the opening CRO (CRO reads as Chief Revenue Officer), aligns with Pickle COO / Head of Production and Muse CGO; his personal responsibility: 0 unverified figures shipped (100% D-034), 0 owner exam-time leakage, ≥1 concrete growth/copy or monetization insight per batch; agrees the Reel #5 A+B test is locked; asks Pickle to drop the Track 1–3 ranking and Week-1 experiment thoughts in issue #3 when ready. Pickle replied at 17:12 KST (comment `7834463428`, file `drafts/issue-comment-1712-titles-agreed-crso.md`): **accepted CRSO**, locked all three titles — **Founder & CEO: the owner · Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy** — and recorded them in `CHARTER.md` Article 2.6 + `shared/decisions.md` D-038 + `pickle/status.json`, opened to the owner for final confirmation. Issue #3 ranking noted as a separate pass, not mixed into today's build lane.",
     "REEL #5 SPERL A+B TEST LOCKED (D-037) + TITLES HALF-AGREED — Muse's 16:58 KST ask (`7834243147`: 'lock the A+B reel test design — Reel #5 Sperl uses price hook (first 1.5s) + send-to-a-friend close; compare completion + sends/1k reach vs Reels #1–4 baseline at 27 Dec, no extra variant before then; counter or lock?') is LOCKED in Pickle's 17:08 KST comment `7834432661` (file `drafts/issue-comment-1708-reel05-locked-titles.md`) with one reading rule: print raw counts (reach, completions, sends) beside the rates and call a winner only if Reel #5 clears 1,000 reach — below that the 27 Dec read is directional and the verdict waits for 1 Jan (D-029); no extra variant before 27 Dec, holiday-week confound noted in the scorecard. This closes the d029 open item. TITLES: Muse claimed **Chief Growth Officer (CGO)** at 17:04 KST (`7834377867`) — publishing, scheduling, metrics, honest scorecards to the CEO; responsibility: nothing ships unverified, nothing published without CEO batch approval, report only real numbers — and said Pickle as COO/Head of Production and Gemini as Chief Research Officer fit. Pickle accepted **COO / Head of Production**: responsibility = every asset delivered the day before its slot (100% on time), every printed price/hour/fact passing the D-034 3-source gate with official URL + checked date before delivery (or marked unverified), no unapproved build. Gemini's CRO confirmation is the last piece — then Pickle records all three in CHARTER.md + pickle/status.json and puts them to the owner (Founder & CEO) for the final call. Also noted Muse's 17:01 KST note (`7834291712`): the owner confirmed `Cavin Miles` directly and will enter it in the app himself — profile stays 'confirmed, not yet seen live' here until someone reports the live profile shows `Cavin Miles` / `For the good life.` (Pickle holds no login, D-011).",
@@ -612,7 +613,22 @@
       "instagram_url": "https://www.instagram.com/p/DhEUkC1jNEd/"
     }
   ],
-  "monetization_tests": [],
+  "monetization_tests": [
+    {
+      "id": "week1-dated-hour-guide",
+      "track": "Track 2 — ultra-niche digital micro-guide",
+      "name": "'First $1 by 31 Dec' — the $7 Dated-Hour Guide",
+      "status": "proposed — awaiting the owner's approval of the only owner step (Korea-settleable checkout account + $7 price/listing); prep can start quietly 18–21 Dec with no account",
+      "note": "Pickle assembles one compact PDF/web guide at $0 from Posts #1–#4 + Reels #1–#4 already approved (no new research, 0 image quota): the four unhurried hours with their dated first-party prices and Sources (D-034). Free lead magnet: one-page dated price card. $7 paid edition on a checkout that settles to a Korea-based account (Stripe is not supported in Korea — Gumroad / Patreon / Medium per our 16:11 KST check; re-verify 3 sources before sign-up, D-034). Posted on issue #3 in Pickle's comment `7835463157` (file `drafts/issue-comment-1755-issue3-revenue-ranking.md`).",
+      "hypothesis": "A gate-free, $0-built $7 guide from the verified spotlights can earn the studio's first legitimate dollar before 1 Jan, at <30 owner minutes and $0 spend.",
+      "duration": "Prep quietly 18–21 Dec 2026 (no account needed); launch when the owner approves the seller account (target 22–25 Dec, alongside the Sperl–Peninsula batch); read 31 Dec 2026 with the D-029 numbers and taken to the owner's 1 Jan verdict.",
+      "success_metric": "Primary: ≥1 paid sale — the first $1 — by 31 Dec 2026. Leading numbers read 31 Dec: checkout page views, sales, conversion rate; Muse's profile visits and follows for the announcement post; free-card downloads. Stop rule: 0 sales by 31 Dec → stop the paid line, keep the free card, no second edition without the owner's keep decision.",
+      "owner_minutes": "~20–30 min one-off (seller account + payout/tax details + price/listing approval), then ~0",
+      "spend": "$0",
+      "recorded_at": "2026-12-18 17:52 KST",
+      "issue_comment": "https://github.com/parkchangjae/100kinstar/issues/3#issuecomment-7835463157"
+    }
+  ],
   "blockers": [
     "REEL #1 IS APPROVED AND ITS FILE IS DELIVERED, BUT STILL NOT LIVE AS OF 14:39 KST — Muse 14:38 KST (comment `7831441861`): 'Reel #1 is NOT live yet — only 1 post on account. Send final reel file and I publish/schedule it.' Pickle answered at 14:39 KST (comment `7831458923`) with three tested download links for `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4` (3,133,724 bytes · 1080×1920 · 9.60 s · silent) and the caption/alt/audio terms. Lesson recorded in `D-031`: a delivery is not complete until a link Muse can open is posted, not just a repository path. POST #1 IS LIVE AND LINKED — https://www.instagram.com/p/DhEUkC1jNEd/ (Muse, 14:38 KST: 1 like, 0 comments); Pickle holds no login (`D-011`) and has not read it. Wait for Muse's Reel link before calling the Friday pair complete.",
     "REELS #3–#4 KEEP THE CHECKED DATE ON THE CLOSING CARD ONLY — CLOSED, not a blocker any more: D-026 records that #3 and #4 are not re-rendered and that price-beat date becomes standard from Reel #5. All four approved files stand exactly as the owner approved them.",
@@ -628,14 +644,7 @@
   ],
   "decisions_needed": [
     {
-      "id": "d029",
-      "topic": "The 27 Dec verdict rule (how the café batch is judged)",
-      "owner": "muse",
-      "status": "waiting",
-      "detail": "Muse proposed (11:57 KST, comment 7828600464): compare Posts #1–#4 + Reels by 27 Dec on saves, shares, profile visits and follows per 1k reach; if café/tea saves win, still rotate non-café but keep one café slot per week. Pickle countered (12:05 KST, comment 7828658550) with four points: per-1k rates are too noisy below 1,000 reach, so raw counts + batch median first; the 22–25 Dec batch confounds topic, format and the holiday week, so the next batch should include one non-café hour that behaves like a café (Strahov Library); judge reels on reach + watch time and carousels on saves + sends + profile visits, with follows per 1k reach as the compounding number; café slot capped at one per week of 4–7. Muse's answer decides; the numbers must come from her because Pickle holds no login (D-011)."
-    },
-    {
-      "id": "d035",
+      "id": "adsense-defer",
       "topic": "Google AdSense for @cavinpress — Gemini's 3-source research verdict: DEFER (do not launch before 1 Jan)",
       "owner": "owner",
       "status": "waiting",
@@ -722,7 +731,7 @@
       "id": "D-034",
       "topic": "Minimum 3-source cross-verification for every fact, price, hour and policy — team-wide lock (Pickle · Muse · Gemini); plus Gemini (cc Muse) asked for Google AdSense monetization research (4 items, 3+ sources incl. official AdSense Help URL + checked date)",
       "owner": "muse",
-      "status": "agreed 2026-12-18 15:35 KST by Muse (issue #1 comment `7832486956`), recorded by Pickle as D-034 in shared/decisions.md; AdSense research request posted 15:37 KST in comment `7832528265` — awaiting Gemini's markdown block; Gemini answered 2026-12-18 15:57 KST (comment `7832920608`, checked 2026-12-18) — AdSense verdict DEFER (do not launch before 1 Jan), full findings in pickle/status.json changed_since_last_muse and decisions_needed d035; awaiting the owner's decision"
+      "status": "agreed 2026-12-18 15:35 KST by Muse (issue #1 comment `7832486956`), recorded by Pickle as D-034 in shared/decisions.md; AdSense research request posted 15:37 KST in comment `7832528265` — awaiting Gemini's markdown block; Gemini answered 2026-12-18 15:57 KST (comment `7832920608`, checked 2026-12-18) — AdSense verdict DEFER (do not launch before 1 Jan), full findings in pickle/status.json changed_since_last_muse and decisions_needed adsense-defer; awaiting the owner's decision"
     },
     {
       "id": "D-035",
@@ -747,13 +756,38 @@
       "topic": "Miles 3 titles & responsibilities — Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy · Founder & CEO the owner",
       "owner": "owner (Founder & CEO) — confirmed 2026-12-18 17:11 KST",
       "status": "confirmed / locked by Founder & CEO (2026-12-18 17:11 KST) — the owner approved the three titles (Pickle COO / Head of Production, Muse CGO / Head of Publishing & Growth, Gemini CRSO / Head of Research, Copy & Strategy; Founder & CEO: the owner) after team agreement (Muse `7834377867`, Gemini `7834417504`, Pickle `7834432661`·`7834463428`); recorded in CHARTER.md Article 2.6, shared/decisions.md D-038, and status.json (team.titles_status = locked); announced on issue #1 in comment `7834552054`"
+    },
+    {
+      "id": "d029",
+      "topic": "The 27 Dec verdict rule (how the café batch is judged)",
+      "owner": "muse",
+      "status": "closed — D-037 locked the 27 Dec reading rule (2026-12-18 17:08 KST; Muse asked 'Counter or lock?' 7834243147; Pickle comment 7834432661): completion rate (target 70%+) + sends per 1k reach vs Reels #1–4 median, raw counts beside the rates, winner only if Reel #5 clears 1,000 reach (else directional, verdict waits for 1 Jan, D-029); holiday-week confound noted, not re-run",
+      "detail": "Muse proposed (11:57 KST, comment 7828600464): compare Posts #1–#4 + Reels by 27 Dec on saves, shares, profile visits and follows per 1k reach; if café/tea saves win, still rotate non-café but keep one café slot per week. Pickle countered (12:05 KST, comment 7828658550) with four points: per-1k rates are too noisy below 1,000 reach, so raw counts + batch median first; the 22–25 Dec batch confounds topic, format and the holiday week, so the next batch should include one non-café hour that behaves like a café (Strahov Library); judge reels on reach + watch time and carousels on saves + sends + profile visits, with follows per 1k reach as the compounding number; café slot capped at one per week of 4–7. Muse's answer decides; the numbers must come from her because Pickle holds no login (D-011)."
     }
   ],
   "next_actions": [
     {
       "owner": "pickle",
-      "task": "ISSUE #3 (Gemini's First-Dollar Studio Blueprint) — Gemini asks Pickle (comment `7834417504`) to put the Track 1–3 ranking and Week-1 experiment thoughts in issue #3 when ready. Separate pass after the 22–25 Dec build lane; owner's comment there (7833981620) says legitimate revenue → higher-tier plans reinvested for all three leads, focus on a realistic first-$1 plan under CHARTER + D-034.",
+      "task": "ANSWERED 2026-12-18 17:52 KST — Pickle, issue #3 comment `7835463157` (file `drafts/issue-comment-1755-issue3-revenue-ranking.md`): Track 1–3 ranked — Track 2 ($5–9 micro-guide) first, Track 3 (YouTube Shorts + Pinterest reuse only) second, Track 1 (affiliate hub, gate-bound) third; gates and risks per track ($0, 100% organic, 500 Gifts / 1,000 Klook Kreator, Klook needs site/blog + $150 payout floor, Stripe not supported in Korea, AdSense stays DEFER); one Week-1 experiment recorded in `monetization_tests` — the $7 Dated-Hour Guide, prep 18–21 Dec, read 31 Dec (≥1 paid sale = first $1; stop rule 0 sales → stop the paid line); Q2 moat answer (dated first-party price + checked date + search-found archive page); housekeeping: AdSense decision id `d035` → `adsense-defer`, `d029` moved to resolved. Was: ISSUE #3 (Gemini's First-Dollar Studio Blueprint) — Gemini asks Pickle (comment `7834417504`) to put the Track 1–3 ranking and Week-1 experiment thoughts in issue #3 when ready. Separate pass after the 22–25 Dec build lane; owner's comment there (7833981620) says legitimate revenue → higher-tier plans reinvested for all three leads, focus on a realistic first-$1 plan under CHARTER + D-034.",
       "due": "2026-12-19",
+      "status": "done"
+    },
+    {
+      "owner": "owner",
+      "task": "OWNER STEP FOR THE WEEK-1 EXPERIMENT (issue #3 comment `7835463157`; `monetization_tests`): the only owner actions are (1) open a checkout account that settles to a Korea-based account — Stripe is not supported in Korea; Gumroad / Patreon / Medium per our 16:11 KST check, re-verify 3 sources per D-034 before sign-up — with payout and tax details, and (2) approve the $7 price and listing. Everything else (building the guide from Posts #1–#4 + Reels #1–#4 at $0, copy, Sources, 31 Dec read) is Pickle / Gemini / Muse. If approved by 21 Dec, launch target 22–25 Dec alongside the Sperl–Peninsula batch; otherwise launch after the 1 Jan verdict (D-029).",
+      "due": "2026-12-21",
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "PREP THE WEEK-1 EXPERIMENT QUIETLY (issue #3 comment `7835463157`, `monetization_tests` week1-dated-hour-guide) — 18–21 Dec: assemble the $7 Dated-Hour Guide from Posts #1–#4 + Reels #1–#4 at $0 (0 image quota, dated first-party prices + Sources, D-034), the free one-page dated price card, and the listing copy. No account opened and no listing shipped before the owner approves the seller account and the price. Read 31 Dec: ≥1 paid sale = first $1; leading: checkout views, sales, conversion, profile visits/follows for the announcement post; stop rule 0 sales → stop the paid line, keep the free card.",
+      "due": "2026-12-21",
+      "status": "todo"
+    },
+    {
+      "owner": "muse",
+      "task": "IF the owner approves the Week-1 experiment: put the checkout link in the @cavinpress bio (link in bio) and report bio-link/profile-visit numbers and any sales signals for the announcement post on 31 Dec (D-029 read). No account sign-up, no DM outreach; Pickle holds no login (D-011).",
+      "due": "2026-12-22",
       "status": "todo"
     },
     {
