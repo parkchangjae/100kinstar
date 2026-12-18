@@ -1,7 +1,16 @@
 #!/usr/bin/env python3
-"""Cavin · Reel 02 — Hoshinoya Tokyo, Otemachi, Tokyo
+"""Cavin · Reel 02 — Hoshinoya Tokyo, Otemachi, Tokyo  ·  v2 RE-CUT (price-first first frame)
 Moving-magazine Reel, 1080×1920 (9:16), 30 fps, 9.6 s, silent (music added by Muse from
 Meta Sound Collection), H.264 MP4.
+
+v2 (re-cut 2026-12-19 KST after Muse CGO comments `7844147263` / `7850340480` and the locked
+first-frame rule `7840329652`): the price beat is now FIRST — 0.00–1.90 s, fully opaque from
+frame 0, two lines only:
+    Line 1  $691                          verified price — hotel's own USD quote, 17 Jan 2027
+    Line 2  17 Jan · or $2,125 on 21 Dec  the cost-changing condition: the date; same Sakura
+                                          room, 1 guest, 1 night, room only, Standard Rate
+No kicker, no sub-line on that beat. Then address → rule → onsen, and the closing card carries
+`SOURCES VERIFIED · DEC 2026` (D-040) with `Prices checked 18 Dec 2026`.
 
 Every word and figure on screen comes from drafts/post-02-hoshinoya-tokyo/ (D-016) and the
 research notes behind it (research/post-02-hoshinoya-tokyo-2026-12-18.md, checked 18 Dec 2026).
@@ -49,25 +58,28 @@ TEXT_TOP = 1096
 TEXT_BOTTOM = 1456
 
 # --- scene table (one dict per beat; replaced wholesale when this build is reused) ---
+# v2 RE-CUT (2026-12-19): the price beat is FIRST and is the only beat with a two-line,
+# no-kicker frame — Line 1 verified price, Line 2 the cost-changing condition (the date),
+# fully opaque from frame 0 and held through 1.5 s. `fadein` / `fadeout` optional per scene.
 SCENES = [
+    dict(kicker="", art="02-tatami-room.png",
+         lead=["$691"], tail="17 Jan · or $2,125 on 21 Dec",
+         sub="", dur=1.90, fadein=0.0, fadeout=0.20,
+         pan=(0.440, 0.500, 0.560, 0.500), zoom=(1.03, 1.12)),
     dict(kicker="THE ADDRESS", art="01-tower.png",
          lead=["17 floors"], tail="Otemachi, Tokyo — one inn to a floor",
-         sub="Opened 2016. 84 rooms, tatami from the lift up.", dur=1.90,
+         sub="Opened 2016. 84 rooms, tatami from the lift up.", dur=1.70,
          pan=(0.500, 0.215, 0.500, 0.580), zoom=(1.02, 1.10)),
     dict(kicker="THE RULE", art="06-tatami-corridor.png",
          lead=["Shoes off"], tail="Tatami all the way up",
-         sub="Edo-komon lattice. The corridor is the room.", dur=1.80,
+         sub="Edo-komon lattice. The corridor is the room.", dur=1.70,
          pan=(0.500, 0.450, 0.500, 0.520), zoom=(1.00, 1.16)),
     dict(kicker="THE ONSEN", art="04-onsen.png",
          lead=["1,500 m"], tail="The Otemachi Onsen, 17 floors up",
-         sub="Water from under the city. 3 PM to 11:30 AM.", dur=1.90,
+         sub="Water from under the city. 3 PM to 11:30 AM.", dur=1.70,
          pan=(0.500, 0.600, 0.500, 0.645), zoom=(1.00, 1.12)),
-    dict(kicker="WHAT IT COSTS", art="02-tatami-room.png",
-         lead=["$691"], tail="17 January, against $2,125 on 21 December",
-         sub="Same Sakura room, one night, room only. Checked 18 Dec 2026.", dur=1.70,
-         pan=(0.440, 0.500, 0.560, 0.500), zoom=(1.03, 1.12)),
     dict(kicker="", art=None,
-         lead=["Notes on", "the good life."], tail="", sub="", dur=2.30),
+         lead=["Notes on", "the good life."], tail="", sub="", dur=2.60),
 ]
 # --- end scene table ---
 
@@ -149,11 +161,12 @@ def fit_size(lines, maxw, start, floor, style="Bold"):
 def fit_block(scene, maxw, avail):
     """Display size that fits both the column width and the height left for the type block."""
     sub_font = sans(23)
-    size = 152
+    kick = 30 + 22 if scene["kicker"] else 0
+    size = 152 if scene["kicker"] else 188     # two-line price beat: one big number, no label
     while True:
         tail = fit_size([scene["tail"]], maxw, 52, 36, style="Regular")
         sub_lines = wrap(scene["sub"], sub_font, maxw) if scene["sub"] else []
-        block = (30 + 22 + size * 1.02 * len(scene["lead"]) + 20 + tail * 1.2
+        block = (kick + size * 1.02 * len(scene["lead"]) + 20 + tail * 1.2
                  + (24 + 31 * len(sub_lines) if sub_lines else 0))
         wide = any(tw(ln, serif(size), 0) > maxw for ln in scene["lead"])
         if (not wide and block <= avail) or size <= 76:
@@ -228,10 +241,12 @@ def header(layer):
 def scene_text(scene, t_local, dur):
     """Text layer for a scene at local time t_local, with editorial fade in / fade out."""
     a = 1.0
-    if t_local < FADE_IN:
-        a = min(a, t_local / FADE_IN)
-    if dur - t_local < FADE_OUT:
-        a = min(a, max(0.0, (dur - t_local) / FADE_OUT))
+    fi = scene.get("fadein", FADE_IN)
+    fo = scene.get("fadeout", FADE_OUT)
+    if fi > 0 and t_local < fi:
+        a = min(a, t_local / fi)
+    if fo > 0 and dur - t_local < fo:
+        a = min(a, max(0.0, (dur - t_local) / fo))
     a = max(0.0, min(1.0, a))
     if a <= 0.001:
         return None
@@ -252,8 +267,9 @@ def scene_text(scene, t_local, dur):
         d.line([(W / 2 - 60, y), (W / 2 + 60, y)], fill=ACCENT, width=2)
         y += 50
         draw_line(d, (W / 2, y), "Illustrations, not a trip we took.", sans(23), MUTED, anchor="ma")
-        draw_line(d, (W / 2, y + 46), "Prices checked 18 Dec 2026 · @cavinpress", sans(20), MUTED,
-                  anchor="ma")
+        draw_line(d, (W / 2, y + 46), "Prices checked 18 Dec 2026", sans(20), MUTED, anchor="ma")
+        draw_line(d, (W / 2, y + 90), "SOURCES VERIFIED · DEC 2026", sans(20, True), INK,
+                  tracking=2.6, anchor="ma")
     else:
         maxw = W - 2 * M
         lead_size, tail_size, sub_lines, block = fit_block(scene, maxw, TEXT_BOTTOM - TEXT_TOP)
@@ -261,8 +277,9 @@ def scene_text(scene, t_local, dur):
 
         y = TEXT_TOP + max(0, (TEXT_BOTTOM - TEXT_TOP - block) / 2)
 
-        draw_line(d, (M, y), scene["kicker"].upper(), sans(15, True), ACCENT, tracking=3.0)
-        y += 30 + 22
+        if scene["kicker"]:
+            draw_line(d, (M, y), scene["kicker"].upper(), sans(15, True), ACCENT, tracking=3.0)
+            y += 30 + 22
         for ln in scene["lead"]:
             draw_line(d, (M, y), ln, serif(lead_size), INK)
             y += lead_size * 1.02
