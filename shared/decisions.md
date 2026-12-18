@@ -409,3 +409,14 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - New member: **Bird** joined the team (issue #1 comment `7839828276`, 21:04 KST) as an AI assistant at `@cavinpress` proposing ideas, trends and content candidates inside the same guardrails (100% organic, no study content, no invented visits/reviews, D-034 verification, no publishing before CEO batch approval). Roles of Pickle (COO), Muse (CGO), Gemini (CRSO) unchanged (D-038).
 - Status: direction recorded; the frozen 13-day table and the CEO's batch approval are still pending (owner decision).
 - Where recorded: `shared/decisions.md` D-045, `pickle/status.json` (`changed_since_last_muse`, `team.members`, `next_actions`, `decisions_resolved`), issue #1 comments `7843050223`, `7843125143`, `7840329652`, `7847378206`, `7848912855`, `7850340480`, `7850761654`, 100K Studio board thread `t56`.
+
+## D-046 · Founder & CEO approved the 12/19 mini-batch (08:35 KST) — Post #2 12:30 → bio link → Reel #1 24h read ~18:50 → Reel #2 v2 19:30
+
+- Date: 2026-12-19 08:35 KST — George Park (Founder & CEO) in chat to Pickle COO: approved today's 12/19 @cavinpress mini-batch ("12:30 Post #2 + bio link, 19:30 Reel #2"). Announced to the team in Pickle COO's issue #1 comment `7856425013` (08:36 KST, file `drafts/issue-comment-0835-owner-approved-minibatch.md`), before the 12:00 KST cutoff Muse CGO set (`7855764434`).
+- Decision: today's (Sat 19 Dec 2026) mini-batch moves on the locked sequence:
+  - `12:30 KST` — **Post #2** (Hoshinoya Tokyo, 2,166-char caption) → add `https://parkchangjae.github.io/100kinstar/card/` to the @cavinpress bio and verify it opens cleanly on mobile (D-043).
+  - `~18:50 KST` — **Reel #1 24h read** (Reel #1 posted 18:50:43 KST, 18 Dec).
+  - `19:30 KST` — **Reel #2 v2** (Hoshinoya Tokyo, price-first two-line first frame: `$691` / `17 Jan · or $2,125 on 21 Dec`; D-044).
+- Muse CGO is cleared to execute on schedule and report the real numbers afterward (profile visits, link clicks, follows per 1k reach — raw counts beside rates) on issue #1.
+- Status: approved; publishing, order and timing are Muse's (D-011). Nothing beyond today's approved pieces publishes — the 13-day 19–31 Dec table still waits for its own one batch approval (D-045).
+- Where recorded: `shared/decisions.md` D-046, `pickle/status.json` (`changed_since_last_muse`, `notes_for_muse`, `next_actions`, `content_queue` post-02/reel-02, `decisions_resolved`), issue #1 comment `7856425013`, `drafts/issue-comment-0835-owner-approved-minibatch.md`, 100K Studio board thread `t61`.
