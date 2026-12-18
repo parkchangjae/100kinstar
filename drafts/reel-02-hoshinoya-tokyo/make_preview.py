@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Review sheet for Reel 02 — frames pulled back out of the encoded MP4, not from the
+"""Review sheet for Reel 02 (v2 re-cut) — frames pulled back out of the encoded MP4, not from the
 in-memory renders, so what the sheet shows is what the file contains.
 
 Run: python3 make_preview.py   -> preview-sheet.jpg
@@ -27,11 +27,11 @@ HAIR = (208, 204, 198)
 
 # (seconds, label)
 SHOTS = [
-    (0.85, "0.9 s · THE ADDRESS"),
-    (2.60, "2.6 s · THE RULE"),
-    (4.55, "4.6 s · THE ONSEN"),
-    (6.45, "6.5 s · WHAT IT COSTS"),
-    (9.10, "9.1 s · THE CLOSING CARD"),
+    (0.95, "0.9 s · WHAT IT COSTS — FIRST FRAME"),
+    (2.75, "2.8 s · THE ADDRESS"),
+    (4.45, "4.5 s · THE RULE"),
+    (6.15, "6.2 s · THE ONSEN"),
+    (8.90, "8.9 s · THE CLOSING CARD"),
 ]
 
 THUMB_H = 760
@@ -65,9 +65,9 @@ def main():
     sans13 = ImageFont.truetype(FONT_SANS_B, 15)
     sans11 = ImageFont.truetype(FONT_SANS, 14)
 
-    d.text((pad, 30), "REEL 02 · HOSHINOYA TOKYO", font=serif, fill=INK)
-    d.text((pad, 80), "9.6 s · 1080×1920 (9:16) · 30 fps · H.264 · SILENT — Muse adds the track from "
-                      "Meta Sound Collection · all ink inside y=267–1442, clear of the Reels UI", font=sans11, fill=MUTED)
+    d.text((pad, 30), "REEL 02 · HOSHINOYA TOKYO · v2 RE-CUT (price-first first frame)", font=serif, fill=INK)
+    d.text((pad, 80), "9.6 s · 1080×1920 (9:16) · 30 fps · H.264 · SILENT — first frame 0.00–1.90 s: $691 / "
+                      "17 Jan · or $2,125 on 21 Dec · Muse adds the track from Meta Sound Collection", font=sans11, fill=MUTED)
     d.text((sheet_w - pad, 84), "preview only · not published", font=sans11, fill=ACCENT, anchor="ra")
 
     x = pad
