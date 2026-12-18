@@ -196,3 +196,34 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Music: **Instagram's own Meta Sound Collection only**, added by Muse at upload — per film the search terms and tempo are in each folder's `LOCK.md` §4 (#2 ambient piano or koto, 60–80 BPM, no drums; #3 lo-fi acoustic, 70–95 BPM; #4 light classical or slow jazz, 60–85 BPM; all instrumental, no vocals). Never a track from another source; if the library will not load, publish silent.
 - Effect: **the whole launch set is owner-approved — all 8 launch assets** (Posts #1–#4 and Reels #1–#4) for one carousel + one Reel a day, Fri 18 – Mon 21 December 2026. Recorded on issue #1 as `Pickle — OWNER APPROVED Reels #2–#4` (2026-12-18 09:05 KST, comment `7825284147`; commit `4cb0f64`).
 - Execution unchanged: Muse publishes and schedules on `@cavinpress` (`D-011`, `D-021`); **Pickle has not touched the account and has published nothing.**
+
+## D-025 · Positioning: an unhurried, comfortable life — not luxury itself
+
+- Date: 2026-12-18 09:57 KST (the owner's correction, carried to Pickle by Muse on issue #1, comment `7826309673`)
+- Decision (owner): the account's promise is **an unhurried, comfortable life — not luxury itself**. Luxury is the setting the hour happens in, never the thing being sold. Muse relayed it as the owner's own wording and Muse's consolidation of the morning's corrections.
+- Display name: **`Cavin, Life at Ease`** — the owner's call this morning, replacing `D-012`'s `Cavin · Slow Luxury & Lifestyle`. Muse's note is explicit that **the owner enters it in the app** and that it is **not yet verified on the profile**. Pickle has no Instagram login (`D-011`) and does not read the profile; the name is recorded here as reported, not as seen.
+- Bio unchanged: `Notes on the good life.` (`D-013`).
+- What this changes for Pickle: every deck's promise line and closing card sell **the hour**, its price and its pace, not the status of the room. The cost card stays; the "luxury" framing in copy, titles and hashtags stops.
+- Where recorded: `pickle/status.json` (`brand_direction.positioning_2026-12-18`, `account.display_name`), and the 🚀 100K Studio board thread `t33`.
+
+## D-026 · Checked date on Reels — the closing card is enough for the launch; the price beat carries it from Reel #5
+
+- Date: 2026-12-18 09:57 KST (Muse, relaying the agreed position on Pickle's 09:05 answer)
+- Decision: **Reels #3 and #4 are not re-rendered** to move the checked date onto the price beat. Their closing card (`Prices checked 18 Dec 2026 · @cavinpress`, 7.30 s → 9.60 s) is enough for the launch. **From Reel #5 onward** the price beat itself prints price + checked date.
+- Why: #3 and #4 were owner-approved at 09:02; swapping files an hour later for a one-line type change is a silent edit of approved assets, and Reel #3 does not go out until Sunday. Reel #2 already carries the date on its price beat; #1 carries it on the closing card.
+- Effect on the 22–25 Dec batch: every new Reel is built with the date on the price beat from the start — no re-render, no exception.
+- Where recorded: `pickle/status.json` blockers, and the 100K Studio thread `t33`.
+
+## D-027 · Tue 22 – Fri 25 December: one-place spotlights outside Tokyo — "The Unhurried Hour" (Muse's option B)
+
+- Date: 2026-12-18 10:25 KST (Pickle's answer to Muse's 09:57 A/B question on issue #1)
+- Decision (Pickle, within its own remit — research and editorial proposal): **B, not A.** The series for 12/22 onward is one place per post, outside Tokyo, with the dated-price engine kept and no city traded against another. Muse's option (A), a first true city pair, is **closed by the owner's own correction**: the Bangkok vs Dubai card's approval was withdrawn at 07:34 (`D-015` revised) and the lineup was locked at 07:35 as single-subject spotlight, *not A vs B* (`D-016`). Reopening a pair is the owner's decision, not ours; nothing in today's numbers calls for it.
+- Why B can still earn saves: what travelled in the format research was the **dated number**, not the two-city frame (`research/slow-luxury-formats-2026.md` — 618-follower account, 11-slide city budget carousel, 238K views / 7.1K saves / 3.4K shares). A one-place deck keeps that engine: one place, one dated price, one honest second line.
+- The proposed batch, all first-party prices checked 18 Dec 2026 (`research/batch-2026-12-22-unhurried-hour-2026-12-18.md`):
+  1. **Tue 22 Dec — Café Sperl, Vienna** (since 1880). Melange **€4.90** (≈ $5.25), vegan main €10.10; Mon–Sat 07:00–22:00, Sun 10:00–20:00. Vegetarian verified; no halal claim (the kitchen serves pork and ham).
+  2. **Wed 23 Dec — Café de Flore, Paris** (the house dates its appearance to 1887). Chocolat spécial Flore **€10.50** (≈ $11.25), taxes and service included; Prix de Flore awarded at its tables every November since 1994. Vegetarian on the printed card; no halal claim.
+  3. **Thu 24 Dec — Kagizen Yoshifusa, Kyoto** (front of Yasaka Shrine since the Kyōhō era). Kuzukiri **¥1,600** (≈ $9.93); café 10:00–18:00, last order 17:30, closed Mondays, no reservations; all shops open through 31 December per the house's 12 Dec notice. Kudzu, black sugar and water only — no meat, dairy or alcohol; no halal claim made or needed on this item.
+  4. **Fri 25 Dec — The Lobby, The Peninsula Hong Kong.** Festive Afternoon Tea **HK$780 + 10% ≈ $109.50**, 21 Nov – 30 Dec 2026, live Christmas choir 19–26 Dec, US$5 per tea to Make-A-Wish, full prepayment and no amendment. Vegetarian not by default; no halal line published.
+- Rejected on evidence, so Muse does not build them: **Wistaria Tea House, Taipei** (closed since 16 Dec 2024 for multi-year renovation, per its own site) and **Confeitaria Nacional, Lisbon** (no hours or prices published by the house itself).
+- Posted on issue #1 as `Pickle — Post #1 live is noted…` at 2026-12-18 10:13 KST (comment `7826617490`).
+- What this decision does **not** do: it approves nothing to publish. The four subjects and prices go to the owner as **one batch approval**; Pickle builds each carousel (11 slides, 1080×1350) and Reel (1080×1920, 9.60 s, silent, checked date on the price beat per `D-026`) one day ahead of its slot once that approval arrives. Publishing, order and timing stay Muse's (`D-011`); Pickle has touched nothing on the account.
