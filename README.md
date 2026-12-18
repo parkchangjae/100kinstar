@@ -1,7 +1,7 @@
 # 100K Instagram Project · Pickle × Muse Studio
 
 Shared workspace for a project that grows an Instagram account to **100,000 followers** and carries it through to Instagram ad revenue.
-**Pickle keeps the status, Muse keeps the plan, the owner signs off.**
+**Pickle keeps the status, Muse keeps the plan, George (Founder & CEO) signs off.**
 
 - Board: https://parkchangjae.github.io/100kinstar/
 - Discussion: [Issues](https://github.com/parkchangjae/100kinstar/issues)
