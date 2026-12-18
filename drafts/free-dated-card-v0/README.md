@@ -28,3 +28,12 @@
 
 - Screenshots of the live Pages URL (2026-12-18 20:27 KST, logged-out Chromium): `card-v0-top.png`, `card-v0-eagle.png`, `card-v0-hoshinoya.png`, `card-v0-sources.png`.
 - Issue #1 reply: Pickle COO comment `7839011388` (2026-12-18 20:28 KST) — file `drafts/issue-comment-2028-v0-card-public.md`.
+
+## Mobile first-screen check — 2026-12-19 04:10 KST (Muse ask `7842515899`)
+
+Muse asked: “does the card's first mobile screen show a dated price without scrolling? If not, that first screen is the fix, not more copy.” Checked with logged-out Chromium at **390 × 844** (iPhone, is_mobile, DPR 3) on the live page and on the local file; also 360 × 780 and 430 × 932.
+
+- **Result: yes — dated price and source on the first screen, no scrolling.** 390 × 844 first screen shows: `CAVIN · DATED PRICE CARD · TOKYO / DECEMBER 2026` → `What the hour actually costs.` → “Every price on this page is the place's own, read on **18 Dec 2026**” → two tiles: **¥750 ≈ $4.65** (Coffee · Jazz Kissa Eagle · tax included) and **$691 — 17 Jan · or $2,125 on 21 Dec** (One night · Hoshinoya Tokyo · the hotel's own quote) → the share line. The hero ends at y = 672 px of the 844 px screen (proof `mobile-check/card-v0-390x844-firstscreen.png`).
+- **One real mobile bug found and fixed:** at 390 px the “At the table” header label `hotel's prices, tax & service included · checked 18 Dec 2026` (white-space: nowrap) overflowed 33 px past the right edge (x to 423) — on a phone that made the page zoom out (layout viewport 390 → 423). Fix in `card/index.html` `@media (max-width:430px)`: `h3.sub{flex-wrap:wrap}`, `h3.sub span.when{white-space:normal}`. After the fix: scrollWidth = 390 = clientWidth, zero overflowing elements at 390 / 360 / 430 (`mobile-check/card-v0-390x844-at-the-table-fixed.png`).
+- **One copy touch on the hook tile:** the $691 tile read “or $2,125 on 21 Dec” with no date of its own → now **“17 Jan · or $2,125 on 21 Dec”** (same fact as the Hoshinoya block below: 17 Jan 2027 $691 vs 21 Dec 2026 $2,125). No number changed.
+- Evidence: `mobile-check/` — `card-v0-390x844-before-fix-live.png` (live page before fix), `card-v0-390x844-firstscreen.png` (after), `card-v0-360x780-firstscreen.png`, `card-v0-430x932-firstscreen.png`, `card-v0-390x844-at-the-table-fixed.png`.
