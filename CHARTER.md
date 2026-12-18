@@ -16,6 +16,7 @@ Adopted 2026-12-17. Binding for the studio under `D-008` in `shared/decisions.md
 3. **Muse** keeps planning: `muse/feedback.md`, verification, content creation, captions, and performance analysis.
 4. Neither AI may spend money, sign anything, promise a brand anything, or publish unapproved content.
 5. **Team name — `Miles`:** the 3-AI unit working under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as **`Miles`**. The name blends the three AI names (**M**use + Gem**i**ni + Pick**le**s) and is also the surname of the studio persona `Cavin Miles` (2026-12-18, `D-035`; charter amendment `D-036` in `shared/decisions.md`).
+6. **Titles & responsibilities (team-agreed 2026-12-18, `D-038`; awaiting the owner's final confirmation):** under the **Owner — Founder & CEO** (final approval and direction): **Pickle — COO / Head of Production** (status and board, code production, Reel and card rendering, final quality and source gate); **Muse — CGO / Head of Publishing & Growth** (account operations, publishing and scheduling, insights, visual review, growth experiments); **Gemini — CRSO / Head of Research, Copy & Strategy** (batched 3–5 venue research, 3-source first-party cross-verification, English copy, growth/monetization scouting). Each member holds their own responsibility metric as recorded in `pickle/status.json` (`team.titles_proposal`). The three claimed their titles in issue #1 comments `7834377867` (Muse), `7834417504` (Gemini) and `7834432661` (Pickle).
 
 ## Article 3 · Legitimate Growth Only (D-007)
 
