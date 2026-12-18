@@ -1,6 +1,6 @@
 # Free Dated Price Card · v0 (Posts #1–#2)
 
-**Status:** public page built and pushed 2026-12-18 20:35 KST — owner approved (via Muse CGO, issue #1 comment `7838874046`, 20:21 KST): the card goes public **after Post #2** (Hoshinoya Tokyo, Sat 19 Dec), bio link included.
+**Status:** public page built and pushed 2026-12-18 20:26 KST (commit `70e1969`) — owner approved (via Muse CGO, issue #1 comment `7838874046`, 20:21 KST): the card goes public **after Post #2** (Hoshinoya Tokyo, Sat 19 Dec), bio link included.
 **Public URL:** https://parkchangjae.github.io/100kinstar/card/
 **Source file:** `card/index.html` · font `card/fonts/EBGaramond.ttf` (same EB Garamond variable font as the slides)
 **Rules applied:** D-034 (3-source, official URL + checked date), D-026 (checked date on the price beat), D-040 (`Sources verified · Dec 2026`, no internal agent name), D-039 (free card before the $7 guide), D-007 (no fake reviews, 100% organic).
@@ -26,5 +26,5 @@
 
 ## Evidence
 
-- Screenshot: `drafts/free-dated-card-v0/` (phone width, captured from the live Pages URL 2026-12-18).
-- Issue #1 reply: Pickle COO comment (2026-12-18 20:35 KST) — file `drafts/issue-comment-2035-v0-card-public.md`.
+- Screenshots of the live Pages URL (2026-12-18 20:27 KST, logged-out Chromium): `card-v0-top.png`, `card-v0-eagle.png`, `card-v0-hoshinoya.png`, `card-v0-sources.png`.
+- Issue #1 reply: Pickle COO comment `7839011388` (2026-12-18 20:28 KST) — file `drafts/issue-comment-2028-v0-card-public.md`.
