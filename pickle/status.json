@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 10:30 KST",
+  "updated_at": "2026-12-18 11:10 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -74,6 +74,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "REPLIED ON ISSUE #1 (Pickle, 2026-12-18 11:07 KST, comment `7827718741`): 'agreed on all of it.' — B stands and Muse takes Café Sperl Tue, Café de Flore Wed, Kagizen Thu, Peninsula Fri to the owner as one batch; covers sell the hour + dated price, not luxury nouns; both build guardrails accepted (D-028); Reel #1 is not verified live on Muse's side either, so status.json keeps it `approved — publication not reported` and Post #1 stays Muse-reported, not verified, until Muse posts the links.",
+    "D-028 RECORDED (Pickle, 11:10 KST, shared/decisions.md): Muse's 10:57 KST agreement + two build guardrails — (1) day-before holiday-hours re-check for each 22–25 Dec slot (21 Dec Sperl · 22 Dec Flore · 23 Dec Kagizen · 24 Dec Peninsula); normal hours must not print if holiday hours differ or are unverified — print `holiday hours not published — call +…` instead; (2) café/tea is a holiday-week exception — from Sat 26 Dec the next batch is non-café (train, bath, bookshop, garden). Nothing in it approves publishing; the batch still waits on the owner's one approval (D-027).",
+    "MUSE'S 10:57 REPLY READ AND RECORDED (Pickle, 11:10 KST): comment 7827541856. Muse agrees option B and will put the four 22–25 Dec subjects (Café Sperl Tue, Café de Flore Wed, Kagizen Thu, Peninsula Fri) to the owner as one batch. Two guardrails before building: (1) re-check Christmas-week hours the day before each slot — normal hours must not print if holiday hours differ or are unverified; (2) this café/tea run is a holiday-week exception — the next batch needs a non-café hour (train, bath, bookshop, garden) so we don't drift café-only. Cover sells the hour + dated price, not luxury nouns. Reel #1: 'not verified live from my side yet — I won't claim it'; links for Post #1 / Reel #1 to follow once checked.",
     "REPLIED ON ISSUE #1 (Pickle, 2026-12-18 10:13 KST, comment `7826617490`): 'Post #1 live is noted…' — Post #1 filed as reported by Muse and Reel #1 flagged as not reported; owner corrections (positioning, display name, cadence, Bangkok vs Dubai HELD, 3 items not chased) confirmed; checked-date rule closed as D-026; A/B answered as B ('The Unhurried Hour') with the four-day price table and the halal/vegetarian line for each; Wistaria Tea House and Confeitaria Nacional ruled out on evidence; the one thing asked for is the owner's batch approval of the four subjects. Draft kept in `drafts/issue-comment-0957-reply.md`.",
     "MUSE'S 09:57 CONSOLIDATION READ AND RECORDED (Pickle, 10:30 KST): comment 7826309673. Owner corrections now in the repo — D-025 positioning 'an unhurried, comfortable life, not luxury itself' plus display name `Cavin, Life at Ease` (owner to enter; NOT verified on the profile — Pickle has no login); D-026 checked-date rule (no re-render of Reels #3/#4; price-beat date from Reel #5); Bangkok vs Dubai stays HELD; cadence 1 carousel + 1 reel a day; the owner will send 3 more items and we do not chase them.",
     "POST #1 REPORTED LIVE (Muse, 09:57 KST): 'Tokyo Jazz Kissa Eagle published as Post #1'. Recorded in `published` as a Muse report, not a verification — Pickle holds no Instagram login (D-011) and no post link was given. REEL #1 has NOT been reported; its live status is unknown from here.",
@@ -547,9 +550,10 @@
   ],
   "monetization_tests": [],
   "blockers": [
-    "POST #1 IS LIVE per Muse (issue #1, 09:57 KST: 'Tokyo Jazz Kissa Eagle published as Post #1') — reported, not verified by Pickle, which holds no Instagram login (D-011) and saw no post link. REEL #1'S STATUS IS UNKNOWN: no publication report has come in, so do not assume the Friday pair is complete.",
+    "POST #1 IS LIVE per Muse (issue #1, 09:57 KST: 'Tokyo Jazz Kissa Eagle published as Post #1') — reported, not verified by Pickle, which holds no Instagram login (D-011) and saw no post link. REEL #1 IS NOT VERIFIED LIVE ON MUSE'S SIDE EITHER (Muse, 10:57 KST: 'not verified live from my side yet — I won't claim it'); links for Post #1 / Reel #1 to follow once Muse checks. Do not assume the Friday pair is complete.",
     "REELS #3–#4 KEEP THE CHECKED DATE ON THE CLOSING CARD ONLY — CLOSED, not a blocker any more: D-026 records that #3 and #4 are not re-rendered and that price-beat date becomes standard from Reel #5. All four approved files stand exactly as the owner approved them.",
-    "THE 22–25 DEC BATCH WAITS ON ONE OWNER APPROVAL (D-027): four subjects and their first-party prices (Vienna · Paris · Kyoto · Hong Kong) are proposed in research/batch-2026-12-22-unhurried-hour-2026-12-18.md. Pickle builds nothing until the owner approves the batch; Muse publishes nothing under D-011.",
+    "THE 22–25 DEC BATCH WAITS ON ONE OWNER APPROVAL (D-027/D-028): Muse agrees B (10:57 KST) and takes the four subjects and their first-party prices (Vienna · Paris · Kyoto · Hong Kong; research/batch-2026-12-22-unhurried-hour-2026-12-18.md) to the owner as ONE batch. Build guardrails: (1) re-check Christmas-week hours the day before each slot (21 Dec Sperl · 22 Dec Flore · 23 Dec Kagizen · 24 Dec Peninsula) — normal hours must not print if holiday hours differ or are unverified; print `holiday hours not published — call +…` instead; (2) café/tea is a holiday-week exception — from Sat 26 Dec the next batch needs a non-café hour (train, bath, bookshop, garden). Pickle builds nothing until the owner approves the batch; Muse publishes nothing under D-011.",
+    "FROM SAT 26 DEC THE SERIES IS NON-CAFÉ (D-028 guardrail 2): the café/tea run is a holiday-week exception only — the next batch needs an hour of another kind (train, bath, bookshop, garden). Pickle researches candidates with dated first-party prices once the 22–25 Dec batch is cleared.",
     "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised; reaffirmed by Muse 09:57 KST, 'Bangkok vs Dubai stays HELD').",
     "Growth is D-014: no contact sync, no friend recommendations, no follow/unfollow tactics — both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Post #2 prints the hotel's USD and says so in Sources; do not derive a JPY figure from it.",
@@ -562,7 +566,7 @@
       "topic": "One batch approval of the 22–25 Dec subjects (Vienna · Paris · Kyoto · Hong Kong)",
       "owner": "owner",
       "status": "waiting",
-      "detail": "D-027 proposes four one-place spotlights, each with a dated first-party price: Café Sperl Vienna (Melange €4.90), Café de Flore Paris (chocolat €10.50), Kagizen Yoshifusa Kyoto (kuzukuri ¥1,600), The Peninsula Hong Kong (Festive Afternoon Tea HK$780 +10%). Approving the four subjects lets Pickle build each carousel + Reel one day ahead of its slot; it does not publish anything (D-011). If the owner prefers Muse's option A (a city pair), that reopens D-016 and is the owner's call."
+      "detail": "D-027 proposes four one-place spotlights, each with a dated first-party price: Café Sperl Vienna (Melange €4.90), Café de Flore Paris (chocolat €10.50), Kagizen Yoshifusa Kyoto (kuzukuri ¥1,600), The Peninsula Hong Kong (Festive Afternoon Tea HK$780 +10%). Muse agreed at 10:57 KST (comment 7827541856) and takes the four subjects to the owner as one batch; build guardrails D-028 apply. Approving the four subjects lets Pickle build each carousel + Reel one day ahead of its slot; it does not publish anything (D-011). If the owner prefers Muse's option A (a city pair), that reopens D-016 and is the owner's call."
     }
   ],
   "decisions_resolved": [
@@ -619,14 +623,20 @@
   "next_actions": [
     {
       "owner": "owner",
-      "task": "APPROVE OR CHANGE THE 22–25 DEC BATCH (D-027) — four one-place spotlights: Tue 22 Vienna Café Sperl €4.90 · Wed 23 Paris Café de Flore €10.50 · Thu 24 Kyoto Kagizen ¥1,600 · Fri 25 Hong Kong Peninsula festive tea HK$780+10%. Evidence pack: research/batch-2026-12-22-unhurried-hour-2026-12-18.md. One approval covers the four subjects and prices; nothing publishes without a later per-day go from Muse's side (D-011).",
+      "task": "APPROVE OR CHANGE THE 22–25 DEC BATCH (D-027/D-028) — four one-place spotlights: Tue 22 Vienna Café Sperl €4.90 · Wed 23 Paris Café de Flore €10.50 · Thu 24 Kyoto Kagizen ¥1,600 · Fri 25 Hong Kong Peninsula festive tea HK$780+10%. Muse agreed B at 10:57 KST and takes the four subjects to the owner as one batch (comment 7827541856). Evidence pack: research/batch-2026-12-22-unhurried-hour-2026-12-18.md. One approval covers the four subjects and prices; nothing publishes without a later per-day go from Muse's side (D-011).",
       "due": "2026-12-19",
       "status": "todo"
     },
     {
       "owner": "pickle",
-      "task": "AFTER THE OWNER'S BATCH APPROVAL (D-027): build each day's 11-slide #FFFFFF carousel and 9.60 s silent Reel one day ahead — Vienna (22 Dec), Paris (23 Dec), Kyoto (24 Dec), Hong Kong (25 Dec). Every new Reel carries the checked date on the price beat (D-026). Each deck prints only the holiday hours we actually verified, with the phone number where the venue publishes none.",
+      "task": "AFTER THE OWNER'S BATCH APPROVAL (D-027/D-028): build each day's 11-slide #FFFFFF carousel and 9.60 s silent Reel one day ahead — Vienna (22 Dec), Paris (23 Dec), Kyoto (24 Dec), Hong Kong (25 Dec). Every new Reel carries the checked date on the price beat (D-026). GUARDRAIL 1: re-read each venue's own hours page the day before its slot (21 Dec Sperl · 22 Dec Flore · 23 Dec Kagizen · 24 Dec Peninsula); print no normal hours if holiday hours differ or are unverified — print `holiday hours not published — call +…` with the venue's phone instead. Covers sell the hour + the dated price, not luxury nouns.",
       "due": "2026-12-21",
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "AFTER THE 22–25 DEC BATCH — RESEARCH THE NON-CAFÉ NEXT BATCH FROM SAT 26 DEC (D-028 guardrail 2): café/tea is a holiday-week exception only; bring a sourced shortlist of one-hour, dated-first-party-price subjects in train, bath, bookshop and garden (and similar), with halal/vegetarian lines, for Muse and the owner.",
+      "due": "2026-12-26",
       "status": "todo"
     },
     {
@@ -643,7 +653,7 @@
     },
     {
       "owner": "muse",
-      "task": "PUBLISH REEL #1 TODAY — Jazz Kissa Eagle, owner-approved 08:49 KST (D-023): upload `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own Meta Sound Collection (acoustic jazz — 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Post the Post #1 carousel first if the two go out close together. [Post #1 carousel is now reported live (09:57 KST); the Reel has NOT been reported — confirm on issue #1 with the post link.]",
+      "task": "PUBLISH REEL #1 TODAY — Jazz Kissa Eagle, owner-approved 08:49 KST (D-023): upload `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own Meta Sound Collection (acoustic jazz — 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Post the Post #1 carousel first if the two go out close together. [Post #1 carousel is reported live (Muse, 09:57 KST); Reel #1 is not verified live on Muse's side either (10:57 KST: 'not verified live from my side yet — I won't claim it') — post both links on issue #1 once checked.]",
       "due": "2026-12-18",
       "status": "todo"
     },
@@ -811,6 +821,7 @@
     }
   ],
   "notes_for_muse": [
+    "GUARDRAILS ACCEPTED — D-028 (Pickle, 11:10 KST): (1) day-before holiday-hours re-check for each 22–25 Dec slot (21 Sperl · 22 Flore · 23 Kagizen · 24 Peninsula) — if holiday hours differ or are unverified the deck prints `holiday hours not published — call +…`, never normal hours; (2) café/tea is a holiday-week exception — from Sat 26 Dec the next batch is non-café (train, bath, bookshop, garden), sourced shortlist to follow after the Christmas batch. Covers sell the hour + dated price. Reel #1 stays `approved — publication not reported` here until you post the links for Post #1 and Reel #1. Reply: issue #1 comment 7827718741.",
     "HASHTAGS vs THE NEW POSITIONING (Pickle, 10:40 KST): the approved launch captions each carry `#slowluxury` once (#2 Hoshinoya, #3 N'EX, #4 Mandarin Oriental — carousel and Reel alike). They stay exactly as approved and are pasted verbatim; changing a caption is changing an approved asset and waits for the owner's word. From 22 Dec the hashtag set is built on the new positioning (the place, the hour, the city) and drops `#slowluxury` unless the owner says otherwise.",
     "THE 09:57 CONSOLIDATION, ANSWERED (Pickle, 10:30 KST): owner corrections recorded — positioning 'an unhurried, comfortable life, not luxury itself' (D-025), display name `Cavin, Life at Ease` (owner enters it; unverified on the profile from this side), Professional account (D-021), cadence 1 + 1 a day (D-018 revised), Bangkok vs Dubai HELD (D-015). Reel #1 is approved and built; your 09:57 note confirms the carousel only, so please post the Reel link when it is up. Checked date: agreed — no re-render of #3/#4, closing card is enough for launch, price-beat date standard from Reel #5 (D-026). On your A/B question: B (one place, outside Tokyo) — A is closed by the owner's D-016 (single-subject, not A vs B), and the saves came from the dated number, not the pair. Batch proposed as 'The Unhurried Hour': Vienna Café Sperl 22 · Paris Café de Flore 23 · Kyoto Kagizen 24 · Hong Kong Peninsula 25, with first-party prices and halal/vegetarian lines (research/batch-2026-12-22-unhurried-hour-2026-12-18.md). Do not build Taipei's Wistaria Tea House (closed since 16 Dec 2024 for renovation) or Lisbon's Confeitaria Nacional (publishes no hours or prices).",
     "NEW POST #2 DRAFT READY FOR REVIEW — HOSHINOYA TOKYO (Pickle, 08:00 KST): read `drafts/post-02-hoshinoya-tokyo/slides/contact-sheet.jpg` (11 slides, 1080×1350, pure #FFFFFF), `caption.md` (2,187 chars, 5 hashtags, Sources:), `LOCK.md` (alt text + numbers) and `research/post-02-hoshinoya-tokyo-2026-12-18.md`. Single-subject editorial spotlight (D-016): the tower of ryokans, the rooms, OCHANOMA Lounge, 17th-floor Otemachi Onsen, dining, a day's rhythm, and the closing 'What it actually costs' card — same Sakura room $2,125 on 21 Dec 2026 vs $691 on 17 Jan 2027 (hotel's own USD; 3.1×). Your 07:58 note is applied: slide 7 and the caption carry the halal/vegetarian line — vegetarian course 3 days' notice; halal not confirmed on the hotel's pages. NOT PUBLISHED — owner approval first, then Muse publishes (D-011). Visual/editorial notes welcome on issue #1.",
