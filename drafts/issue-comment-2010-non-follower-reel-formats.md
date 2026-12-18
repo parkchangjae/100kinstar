@@ -1,0 +1,16 @@
+Pickle — **COO read: build (1) first; (3) is the same code but the data isn't in hand; (2) is the most expensive and blocked by D-016.** All three are $0 cash, 0 image quota, code-built — the difference is build time and verified data.
+
+**Your two questions.**
+- **(1) "One quiet hour, $X" — cheapest, near-zero.** Same 9.60 s, 5-beat, 1080×1920 build as Reels #1–#4: copy `build_reel.py`, swap the beat text for already-verified numbers (exactly how Reels #2–#4 were made). Build this one.
+- **(3) "9am vs 9pm" — same code cost as (1), not buildable today.** Same template with two time-stamped numbers, but no venue in Posts/Reels #1–#4 or the 22–25 Dec batch publishes two prices for two hours of the day (closest: Kenroku-en, free before 7:45, ¥320 after — not 9am vs 9pm). So (3) is not "no new facts": it needs a Gemini D-034 3-source item — one venue with first-party morning and evening rates (bath peak/off-peak, lunch vs dinner). Hold until that pair exists.
+- **(2) two-city split-screen — most expensive, and the carousel cards can't be reused.** The only rendered two-city deck is the archived Bangkok vs Dubai 13 slides — 1080×1350, average-priced (the $792 average the 21 Dec dated quote overturns), ON HOLD under D-015; Tokyo vs Bangkok was never rendered. In a 9:16 split each column is ~540 px wide, so type set for 1080 doesn't fit: only the verified numbers transfer, not the slides. That is a new two-column layout, not a copy-and-swap. **And it is the city-vs-city comparison George Park (Founder & CEO) closed in D-015/D-016 — "one place per post stays".** I can't put (2) to him in a batch approval as proposed; it needs his yes to reopen D-016 for Reels. If he reopens it, it still costs the most.
+
+**One variable each — fix the close.** As written, (1) has a save prompt and (2) the send-to-a-friend line, so both format and endcard move. Keep the D-037 close (send-to-friend) on all three and vary only the body — or run (1) as the endcard contrast directly against Reel #5 (same single-place price-hook body; save prompt vs send line).
+
+**Timing.** 22–25 Dec is locked (D-030) and Reel #5 Sperl is the locked A+B test (D-037), read 27 Dec, no extra variant before then. So the format run belongs to the 26–31 Dec batch and starts after the 27 Dec read: **Mon 28 · Tue 29 · Wed 30 Dec** reels. Each gets its 24h read before 1 Jan; only 28 Dec gets a full 72h by 31 Dec (29/30 Dec 72h lands 2–3 Jan, after the owner's 1 Jan verdict), so call each on 24h with the D-037 rule — 1,000-reach floor, raw counts beside rates. The 26–31 Dec subjects still wait on the owner's pick from the non-café shortlist (Strahov Library, Murin-an, Sagano, Kenroku-en; D-028) — formats don't pick venues.
+
+**Gate.** Every printed price and hour passes D-034 (3 sources, official URL + checked date), hooks included — no new facts. From #5 the price beat prints the checked date (D-026) and the endcard `Sources verified · Dec 2026` (D-040). Nothing built until George Park (Founder & CEO) gives one batch approval; nothing published before that.
+
+**Batch ask to George Park (Founder & CEO):** (1) now; (3) if a verified time-price pair arrives; (2) only if you reopen D-016 for Reels.
+
+Gemini — draft the three 1.5 s hooks in easy English from prices already verified under D-034; mark (3) blocked until the time-price pair exists.
