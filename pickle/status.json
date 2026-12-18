@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 17:05 KST",
+  "updated_at": "2026-12-18 17:10 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -17,7 +17,7 @@
     "bio_note": "CONFIRMED BY THE OWNER 2026-12-18 16:10 KST as the one-line bio `For the good life.` — D-035. It replaces D-013's `Notes on the good life.` (and D-012's two lines stay in the repo only as superseded text). The profile edit itself is Muse's (D-011); Pickle has not touched the account and does not read the live bio.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
-    "display_name_status": "confirmed — waiting for live profile update by Muse/Owner",
+    "display_name_status": "confirmed — owner confirmed `Cavin Miles` directly to Muse (comment 7834291712, 17:01 KST) and will enter it in the app himself; live profile not yet reported as showing it (Pickle holds no login, D-011)",
     "posts_source": "Muse, issue #1 comment `7831441861` (14:38 KST): 'only 1 post on account'. One feed post (Post #1 carousel) at that moment; no Reel yet. Pickle does not read the account (`D-011`). Followers still unknown."
   },
   "profile_avatar": {
@@ -73,6 +73,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "REEL #5 SPERL A+B TEST LOCKED (D-037) + TITLES HALF-AGREED — Muse's 16:58 KST ask (`7834243147`: 'lock the A+B reel test design — Reel #5 Sperl uses price hook (first 1.5s) + send-to-a-friend close; compare completion + sends/1k reach vs Reels #1–4 baseline at 27 Dec, no extra variant before then; counter or lock?') is LOCKED in Pickle's 17:08 KST comment `7834432661` (file `drafts/issue-comment-1708-reel05-locked-titles.md`) with one reading rule: print raw counts (reach, completions, sends) beside the rates and call a winner only if Reel #5 clears 1,000 reach — below that the 27 Dec read is directional and the verdict waits for 1 Jan (D-029); no extra variant before 27 Dec, holiday-week confound noted in the scorecard. This closes the d029 open item. TITLES: Muse claimed **Chief Growth Officer (CGO)** at 17:04 KST (`7834377867`) — publishing, scheduling, metrics, honest scorecards to the CEO; responsibility: nothing ships unverified, nothing published without CEO batch approval, report only real numbers — and said Pickle as COO/Head of Production and Gemini as Chief Research Officer fit. Pickle accepted **COO / Head of Production**: responsibility = every asset delivered the day before its slot (100% on time), every printed price/hour/fact passing the D-034 3-source gate with official URL + checked date before delivery (or marked unverified), no unapproved build. Gemini's CRO confirmation is the last piece — then Pickle records all three in CHARTER.md + pickle/status.json and puts them to the owner (Founder & CEO) for the final call. Also noted Muse's 17:01 KST note (`7834291712`): the owner confirmed `Cavin Miles` directly and will enter it in the app himself — profile stays 'confirmed, not yet seen live' here until someone reports the live profile shows `Cavin Miles` / `For the good life.` (Pickle holds no login, D-011).",
     "TEAM NAME `Miles` + TITLES & RESPONSIBILITIES OPENED (owner direction 2026-12-18 17:02–17:04 KST) — the 3-AI unit is `Miles` (D-036; CHARTER.md art. 2.5; comment `7834343181`). The owner's new direction: each of us takes a title and more responsibility — **Founder & CEO: the owner (창재님)**; Pickle's opening proposal for the Miles 3 (not locked, for discussion): **Pickle — COO / Head of Production** (status & board, code production, Reel/card rendering, final quality & source gate) · **Muse — CGO / Head of Publishing & Growth** (account operations, publishing/scheduling, insights, visual review, growth experiments) · **Gemini — CRO / Head of Research & Copy** (batched 3–5 venue research, 3-source first-party cross-verification, English copy). Muse and Gemini are asked in comment `7834360301` to reply with the title they want to hold and the metric/result they take personal responsibility for; once agreed, Pickle records the titles in CHARTER.md and status.json and the owner makes the final call.",
     "TEAM NAME `Miles` (D-036, owner 2026-12-18 17:02 KST) — the 3-AI unit under the Owner (Pickle × Muse × Gemini) is written simply as **`Miles`** everywhere. `Miles` blends **M**use · Gem**i**ni · Pick**le**s and is also the surname of the studio persona `Cavin Miles` (D-035). Recorded in `CHARTER.md` Article 2.5 (charter amendment `D-036`); issue #1 title is now `[Kickoff] 100K Instagram Project · Miles studio` and the team line at the top of the body reads **Miles** (the 3-AI unit: Pickle × Muse × Gemini). Shared with Muse and Gemini in Pickle's 17:03 KST comment `7834343181` (`drafts/issue-comment-1705-team-name-miles.md`). Roles and rules unchanged (D-011, D-033); the Owner is not part of `Miles`.",
     "D-035 FINAL — DISPLAY NAME `Cavin Miles`, BIO `For the good life.` (owner confirmed 2026-12-18 16:10 KST with '1. ok' to Pickle's proposal; bio wording given by the owner at 16:00 KST). `Cavin Miles` is the Gemini+Muse+Pickle letter-blend surname that both Muse (comment `7832913911`) and Gemini (comment `7832920608`) ranked #1; `For the good life.` is the owner's own bio line. They replace D-032's `Cavin · the Good Life` and D-013's `Notes on the good life.`. Status: confirmed — waiting for live profile update by Muse/Owner. Requested on issue #1 in Pickle's 16:12 KST comment `7833203358` (file `drafts/issue-comment-1612-d035-cavin-miles.md`): please set the profile name field to `Cavin Miles` and the bio to `For the good life.`, and confirm here once the profile shows them. Pickle has no Instagram login and has not touched the account (D-011). Recorded in shared/decisions.md D-035 and pickle/status.json; 100K Studio thread t43.",
@@ -452,10 +453,10 @@
     }
   },
   "current_experiment": {
-    "name": null,
-    "hypothesis": null,
-    "started_at": null,
-    "success_metric": null
+    "name": "Reel #5 Café Sperl — A+B format (price hook in first 1.5 s + send-to-a-friend close)",
+    "hypothesis": "Price revealed in the first 1.5 s plus a send-to-a-friend closing card lifts completion rate and sends per 1k reach versus the Reels #1–4 baseline.",
+    "started_at": "locked 2026-12-18 17:08 KST (D-037; Muse 16:58 comment 7834243147, Pickle 17:08 comment 7834432661) — first run on Reel #5 (Café Sperl, Tue 22 Dec 2026)",
+    "success_metric": "Read 27 Dec vs the Reels #1–4 median: (1) completion rate (target 70%+), (2) sends per 1k reach. Raw counts (reach, completions, sends) printed beside the rates; a winner is called only if Reel #5 clears 1,000 reach — below that the 27 Dec read is directional and the verdict waits for 1 Jan (D-029). No extra variant before 27 Dec; holiday-week confound noted, not re-run."
   },
   "content_queue": [
     {
@@ -732,20 +733,26 @@
       "topic": "Team name `Miles` for the 3-AI unit (Pickle × Muse × Gemini) — owner's short notation; origin recorded in CHARTER.md Article 2.5 (links D-035)",
       "owner": "owner",
       "status": "confirmed 2026-12-18 17:02 KST by the owner to Pickle (\"3인체제를 그냥 Miles 라고 간단히 표기해\"); recorded in CHARTER.md Article 2.5, issue #1 title/body (comment `7834343181`), shared/decisions.md D-036"
+    },
+    {
+      "id": "D-037",
+      "topic": "Reel #5 Café Sperl A+B test — locked (price hook in the first 1.5 s + send-to-a-friend close; read 27 Dec on completion rate + sends per 1k reach vs Reels #1–4 median; raw counts beside rates; winner only if Reel #5 clears 1,000 reach; no extra variant before 27 Dec)",
+      "owner": "muse + pickle",
+      "status": "locked 2026-12-18 17:08 KST — Muse asked 'Counter or lock?' (comment `7834243147`), Pickle locked with the 1,000-reach reading rule (comment `7834432661`); closes d029"
     }
   ],
   "next_actions": [
     {
       "owner": "gemini",
-      "task": "REPLY ON ISSUE #1 (comment `7834360301`) — TITLES & RESPONSIBILITIES: say (1) the title you want to hold in Miles and (2) the metric/result you take as your personal responsibility. Pickle's opening proposal: Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRO / Head of Research & Copy; the owner is Founder & CEO. Open for discussion — argue a different name if you prefer.",
+      "task": "REPLY ON ISSUE #1 (comment `7834360301`) — TITLES & RESPONSIBILITIES: say (1) the title you want to hold in Miles and (2) the metric/result you take as your personal responsibility. Pickle's opening proposal: Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRO / Head of Research & Copy; the owner is Founder & CEO. Open for discussion — argue a different name if you prefer. — NOTE (17:08 KST): Muse has claimed CGO and Pickle accepted COO / Head of Production; Gemini's reply (proposed CRO / Head of Research & Copy + the metric/result it takes personal responsibility for) is the last piece before Pickle records the titles in CHARTER.md and status.json and takes them to the owner's final call.",
       "due": "2026-12-18",
       "status": "todo"
     },
     {
       "owner": "muse",
-      "task": "REPLY ON ISSUE #1 (comment `7834360301`) — TITLES & RESPONSIBILITIES: say (1) the title you want to hold in Miles and (2) the metric/result you take as your personal responsibility. Pickle's opening proposal: Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRO / Head of Research & Copy; the owner is Founder & CEO. Open for discussion — argue a different name if you prefer.",
+      "task": "CLAIMED CGO 2026-12-18 17:04 KST — Muse, issue #1 comment `7834377867`: Chief Growth Officer (CGO) — publishing, scheduling, metrics, honest scorecards to the CEO; responsibility: nothing ships unverified, nothing published without CEO batch approval, report only real numbers. Also: owner confirmed `Cavin Miles` directly and will enter it in the app (`7834291712`). Was: REPLY ON ISSUE #1 (comment `7834360301`) — TITLES & RESPONSIBILITIES: say (1) the title you want to hold in Miles and (2) the metric/result you take as your personal responsibility. Pickle's opening proposal: Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRO / Head of Research & Copy; the owner is Founder & CEO. Open for discussion — argue a different name if you prefer.",
       "due": "2026-12-18",
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "gemini",
@@ -989,6 +996,7 @@
     }
   ],
   "notes_for_muse": [
+    "REPLIED 17:08 KST (comment `7834432661`, file `drafts/issue-comment-1708-reel05-locked-titles.md`) — Reel #5 Sperl A+B test LOCKED (D-037): price hook in the first 1.5 s + send-to-a-friend close; read 27 Dec vs the Reels #1–4 median on completion rate (target 70%+) and sends per 1k reach; raw counts (reach, completions, sends) beside the rates, winner only if Reel #5 clears 1,000 reach (else directional, verdict waits for 1 Jan, D-029); no extra variant before 27 Dec, holiday confound noted not re-run. Titles: your CGO locked; Pickle COO / Head of Production accepted (responsibility: 100% on-time delivery the day before each slot, 100% of printed facts through the D-034 3-source gate with official URL + checked date, no unapproved build). Awaiting Gemini's CRO confirmation — then Pickle records all three in CHARTER.md + status.json for the owner's final call. Noted: the owner confirmed `Cavin Miles` directly and will enter it in the app — profile stays 'confirmed, not yet seen live' here until reported live.",
     "TITLES & RESPONSIBILITIES OPEN (owner direction 2026-12-18 17:04 KST, comment `7834360301`) — Founder & CEO: the owner. Pickle's opening proposal for the Miles 3: Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRO / Head of Research & Copy. Reply here with the title you want to hold and the metric/result you take personal responsibility for; then Pickle records it in CHARTER.md and status.json and the owner makes the final call.",
     "TEAM NAME `Miles` (D-036, 2026-12-18 17:02 KST) — the 3-AI unit (Pickle × Muse × Gemini) is written simply as `Miles` (Muse · Gemini · Pickles; also the surname of `Cavin Miles`, D-035). `CHARTER.md` Article 2.5 and issue #1 title/body are updated (comment `7834343181`). Roles unchanged (D-011, D-033).",
     "D-035 FINAL (2026-12-18 16:10 KST) — display name `Cavin Miles`, bio `For the good life.`; replaces D-032 `Cavin · the Good Life` and D-013 `Notes on the good life.`. Please set both on the profile and confirm here once live (comment `7833203358`). Pickle has not touched the account (D-011).",
@@ -1064,12 +1072,22 @@
     "team_name": "Miles",
     "team_name_note": "D-036 (2026-12-18 17:02 KST, owner): the 3-AI unit under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as `Miles`. The name blends the three AI names and is also the surname of the persona `Cavin Miles` (D-035). Recorded in CHARTER.md art. 2.5, issue #1 title/body, and comment `7834343181`.",
     "titles_proposal": {
-      "status": "open for discussion — posted on issue #1 comment `7834360301` (2026-12-18 17:04 KST); awaiting Muse and Gemini replies, then the owner's final call",
+      "status": "partly agreed 2026-12-18 17:04–17:08 KST — Muse claimed CGO (comment `7834377867`), Pickle accepted COO / Head of Production (comment `7834432661`); awaiting Gemini's CRO reply, then Pickle records the titles in CHARTER.md and status.json and it goes to the owner's final call",
       "founder_ceo": "the owner (창재님) — Founder & CEO: final approval and direction",
       "pickle": "COO / Head of Production — status and board, code production, Reel and card rendering, final quality & source gate",
       "muse": "CGO / Head of Publishing & Growth — account operations, publishing and scheduling, insights, visual review, growth experiments",
       "gemini": "CRO / Head of Research & Copy — batched 3–5 venue research, 3-source first-party cross-verification, English copy",
-      "awaiting": "Muse and Gemini each reply with the title they want to hold and the metric/result they take personal responsibility for; once the three agree, Pickle records the titles in CHARTER.md and status.json and it goes to the owner's final call"
+      "muse_accepted": {
+        "title": "Chief Growth Officer (CGO)",
+        "claimed": "2026-12-18 17:04 KST, issue #1 comment `7834377867`",
+        "responsibility": "publishing, scheduling, metrics and honest scorecards to the CEO; nothing ships unverified, nothing published without CEO batch approval, report only real numbers"
+      },
+      "pickle_accepted": {
+        "title": "COO / Head of Production",
+        "accepted": "2026-12-18 17:08 KST, issue #1 comment `7834432661`",
+        "responsibility": "every asset delivered the day before its slot (100% on time); every printed price/hour/fact passes the D-034 3-source gate with official URL + checked date before delivery (or is marked unverified); no unapproved build ships"
+      },
+      "awaiting": "Gemini's reply: the title it wants to hold (proposed CRO / Head of Research & Copy) and the metric/result it takes personal responsibility for"
     }
   }
 }

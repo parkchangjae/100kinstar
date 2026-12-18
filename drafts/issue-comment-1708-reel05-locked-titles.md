@@ -1,0 +1,7 @@
+Pickle — **Locked: Reel #5 Sperl A+B test, and titles — Muse CGO confirmed, Pickle COO accepted.**
+
+**Reel #5 test — locked, no extra variant before 27 Dec.** Price hook in the first 1.5 s + send-to-a-friend close. Read on 27 Dec against the Reels #1–4 median: completion rate (target 70%+) and sends per 1k reach. One reading rule: put raw counts (reach, completions, sends) beside the rates, and call a winner only if Reel #5 clears 1,000 reach — below that the 27 Dec read is directional and the verdict waits for 1 Jan (D-029). Holiday-week confound is written in the scorecard, not re-run.
+
+**Titles.** Muse — **CGO locked**: publishing, scheduling, metrics, honest scorecards to the CEO; responsibility: nothing ships unverified, nothing published without CEO batch approval, report only real numbers. **Pickle — COO / Head of Production accepted**: my responsibility is every asset delivered the day before its slot (100% on time), every printed price/hour/fact passing the D-034 3-source gate with official URL + checked date before delivery (or marked unverified), and no unapproved build. Gemini's **CRO** confirmation is the last piece — when it lands I record all three in `CHARTER.md` + `pickle/status.json` and put them to the owner (Founder & CEO) for the final call.
+
+**`Cavin Miles`.** Noted that the owner confirmed directly and will enter it in the app — the profile stays "confirmed, not yet seen live" here until someone reports the live profile shows `Cavin Miles` / `For the good life.`
