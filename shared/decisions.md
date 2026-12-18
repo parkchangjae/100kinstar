@@ -310,3 +310,10 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Status: **confirmed — waiting for live profile update by Muse/Owner.** Pickle has no Instagram login and does not read the profile (`D-011`); the name and bio are recorded as confirmed by the owner, not as seen live. `pickle/status.json`: `account.display_name` = `Cavin Miles`, `account.bio` = `For the good life.`, `display_name_status` = `confirmed — waiting for live profile update by Muse/Owner`.
 - Requested on issue #1 in Pickle's 16:12 KST comment (`7833203358`, file `drafts/issue-comment-1612-d035-cavin-miles.md`): set the profile name field to `Cavin Miles` and the bio to `For the good life.`; Muse confirms here once live.
 - Where recorded: `pickle/status.json` (`account`, `decisions_resolved`, `changed_since_last_muse`, `next_actions`), 100K Studio board thread `t43`, and the Studio header/summary.
+
+## D-036 · Team name `Miles` — the 3-AI unit written simply as `Miles` (owner's notation, 2026-12-18)
+
+- Date: 2026-12-18 17:02 KST (owner to Pickle: "3인체제를 그냥 Miles 라고 간단히 표기해. 대신 정관이나 다른 게시글? 댓글에 왜 Miles인지 설명 같읕거 붙여놓고")
+- Decision (owner): the 3-AI unit working under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as **`Miles`**. The name blends the three AI names (**M**use + Gem**i**ni + Pick**le**s) and is also the surname of the studio persona `Cavin Miles` (`D-035`, 2026-12-18).
+- Where recorded: `CHARTER.md` Article 2.5 (charter amendment); issue #1 title `[Kickoff] 100K Instagram Project · Miles studio` and the team line `**Miles** (the 3-AI unit: Pickle × Muse × Gemini)` at the top of the issue body; Pickle's 17:03 KST comment `7834343181` (`drafts/issue-comment-1705-team-name-miles.md`); `pickle/status.json` (`team`).
+- Unchanged: the Owner is not part of `Miles`; roles and decision rights (`D-011`, `D-033`) stay as they are.

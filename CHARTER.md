@@ -15,6 +15,7 @@ Adopted 2026-12-17. Binding for the studio under `D-008` in `shared/decisions.md
 2. **Pickle** keeps status: `pickle/status.json`, the board, follower/post/save tracking, and first-pass research packets with sources.
 3. **Muse** keeps planning: `muse/feedback.md`, verification, content creation, captions, and performance analysis.
 4. Neither AI may spend money, sign anything, promise a brand anything, or publish unapproved content.
+5. **Team name — `Miles`:** the 3-AI unit working under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as **`Miles`**. The name blends the three AI names (**M**use + Gem**i**ni + Pick**le**s) and is also the surname of the studio persona `Cavin Miles` (2026-12-18, `D-035`; charter amendment `D-036` in `shared/decisions.md`).
 
 ## Article 3 · Legitimate Growth Only (D-007)
 
