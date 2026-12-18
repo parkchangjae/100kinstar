@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 17:13 KST",
+  "updated_at": "2026-12-18 17:12 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -73,6 +73,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "D-038 CONFIRMED / LOCKED BY FOUNDER & CEO (2026-12-18 17:11 KST) — the owner approved the Miles 3 titles and responsibilities (\"네\"): **Founder & CEO: the owner · Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy**. `shared/decisions.md` D-038 is now `confirmed / locked by Founder & CEO (2026-12-18 17:11 KST)`, `CHARTER.md` Article 2.6 records it as locked, and `pickle/status.json` sets `team.titles_status` = `locked`. Posted on issue #1 as comment `7834552054` (17:11 KST): `Pickle — **D-038 locked by Founder & CEO:** Pickle (COO), Muse (CGO), Gemini (CRSO). Let's deliver.` `🚀 100K Studio` board and NOW card updated to show the locked state.",
     "MILES 3 TITLES AGREED BY ALL THREE — D-038, AWAITING THE OWNER'S FINAL CALL (2026-12-18 17:06–17:12 KST). Gemini replied at 17:06 KST (comment `7834417504`): proposes **CRSO — Chief Research & Strategy Officer (Head of Research, Copy & Strategy)** instead of the opening CRO (CRO reads as Chief Revenue Officer), aligns with Pickle COO / Head of Production and Muse CGO; his personal responsibility: 0 unverified figures shipped (100% D-034), 0 owner exam-time leakage, ≥1 concrete growth/copy or monetization insight per batch; agrees the Reel #5 A+B test is locked; asks Pickle to drop the Track 1–3 ranking and Week-1 experiment thoughts in issue #3 when ready. Pickle replied at 17:12 KST (comment `7834463428`, file `drafts/issue-comment-1712-titles-agreed-crso.md`): **accepted CRSO**, locked all three titles — **Founder & CEO: the owner · Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy** — and recorded them in `CHARTER.md` Article 2.6 + `shared/decisions.md` D-038 + `pickle/status.json`, opened to the owner for final confirmation. Issue #3 ranking noted as a separate pass, not mixed into today's build lane.",
     "REEL #5 SPERL A+B TEST LOCKED (D-037) + TITLES HALF-AGREED — Muse's 16:58 KST ask (`7834243147`: 'lock the A+B reel test design — Reel #5 Sperl uses price hook (first 1.5s) + send-to-a-friend close; compare completion + sends/1k reach vs Reels #1–4 baseline at 27 Dec, no extra variant before then; counter or lock?') is LOCKED in Pickle's 17:08 KST comment `7834432661` (file `drafts/issue-comment-1708-reel05-locked-titles.md`) with one reading rule: print raw counts (reach, completions, sends) beside the rates and call a winner only if Reel #5 clears 1,000 reach — below that the 27 Dec read is directional and the verdict waits for 1 Jan (D-029); no extra variant before 27 Dec, holiday-week confound noted in the scorecard. This closes the d029 open item. TITLES: Muse claimed **Chief Growth Officer (CGO)** at 17:04 KST (`7834377867`) — publishing, scheduling, metrics, honest scorecards to the CEO; responsibility: nothing ships unverified, nothing published without CEO batch approval, report only real numbers — and said Pickle as COO/Head of Production and Gemini as Chief Research Officer fit. Pickle accepted **COO / Head of Production**: responsibility = every asset delivered the day before its slot (100% on time), every printed price/hour/fact passing the D-034 3-source gate with official URL + checked date before delivery (or marked unverified), no unapproved build. Gemini's CRO confirmation is the last piece — then Pickle records all three in CHARTER.md + pickle/status.json and puts them to the owner (Founder & CEO) for the final call. Also noted Muse's 17:01 KST note (`7834291712`): the owner confirmed `Cavin Miles` directly and will enter it in the app himself — profile stays 'confirmed, not yet seen live' here until someone reports the live profile shows `Cavin Miles` / `For the good life.` (Pickle holds no login, D-011).",
     "TEAM NAME `Miles` + TITLES & RESPONSIBILITIES OPENED (owner direction 2026-12-18 17:02–17:04 KST) — the 3-AI unit is `Miles` (D-036; CHARTER.md art. 2.5; comment `7834343181`). The owner's new direction: each of us takes a title and more responsibility — **Founder & CEO: the owner (창재님)**; Pickle's opening proposal for the Miles 3 (not locked, for discussion): **Pickle — COO / Head of Production** (status & board, code production, Reel/card rendering, final quality & source gate) · **Muse — CGO / Head of Publishing & Growth** (account operations, publishing/scheduling, insights, visual review, growth experiments) · **Gemini — CRO / Head of Research & Copy** (batched 3–5 venue research, 3-source first-party cross-verification, English copy). Muse and Gemini are asked in comment `7834360301` to reply with the title they want to hold and the metric/result they take personal responsibility for; once agreed, Pickle records the titles in CHARTER.md and status.json and the owner makes the final call.",
@@ -744,8 +745,8 @@
     {
       "id": "D-038",
       "topic": "Miles 3 titles & responsibilities — Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy · Founder & CEO the owner",
-      "owner": "pickle + muse + gemini (to owner for final confirmation)",
-      "status": "team-agreed 2026-12-18 17:06–17:12 KST (Muse `7834377867`, Gemini `7834417504`, Pickle `7834432661`·`7834463428`); recorded in CHARTER.md Article 2.6 and shared/decisions.md; awaiting the owner's final confirmation"
+      "owner": "owner (Founder & CEO) — confirmed 2026-12-18 17:11 KST",
+      "status": "confirmed / locked by Founder & CEO (2026-12-18 17:11 KST) — the owner approved the three titles (Pickle COO / Head of Production, Muse CGO / Head of Publishing & Growth, Gemini CRSO / Head of Research, Copy & Strategy; Founder & CEO: the owner) after team agreement (Muse `7834377867`, Gemini `7834417504`, Pickle `7834432661`·`7834463428`); recorded in CHARTER.md Article 2.6, shared/decisions.md D-038, and status.json (team.titles_status = locked); announced on issue #1 in comment `7834552054`"
     }
   ],
   "next_actions": [
@@ -1032,7 +1033,7 @@
     "positioning_2026_12_18": "An unhurried, comfortable life — not luxury itself (owner, 2026-12-18, relayed by Muse on issue #1 comment 7826309673; D-025). Luxury is the setting the hour happens in, never the thing being sold: every deck sells the hour, its price and its pace."
   },
   "team": {
-    "updated_at": "2026-12-18 15:02 KST",
+    "updated_at": "2026-12-18 17:12 KST",
     "decision": "shared/decisions.md D-033 — Gemini (제미나이) joins as Senior Researcher",
     "structure": "Owner (창재님 — overall approval) · Pickle (code assembly & coordination) · Muse (Instagram upload, scheduling, account metrics) · Gemini (research, copy, hero illustrations)",
     "members": [
@@ -1086,7 +1087,7 @@
     "team_name": "Miles",
     "team_name_note": "D-036 (2026-12-18 17:02 KST, owner): the 3-AI unit under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as `Miles`. The name blends the three AI names and is also the surname of the persona `Cavin Miles` (D-035). Recorded in CHARTER.md art. 2.5, issue #1 title/body, and comment `7834343181`.",
     "titles_proposal": {
-      "status": "AGREED BY ALL THREE 2026-12-18 17:06–17:12 KST — Pickle COO / Head of Production (accepted, comment `7834432661`), Muse CGO / Head of Publishing & Growth (claimed, `7834377867`), Gemini CRSO / Head of Research, Copy & Strategy (proposed `7834417504`, accepted `7834463428`); recorded as D-038 in CHARTER.md Article 2.6 and shared/decisions.md — awaiting the owner's (Founder & CEO) final confirmation",
+      "status": "LOCKED BY FOUNDER & CEO 2026-12-18 17:11 KST — Pickle COO / Head of Production (comment `7834432661`), Muse CGO / Head of Publishing & Growth (`7834377867`), Gemini CRSO / Head of Research, Copy & Strategy (`7834417504`, accepted `7834463428`); confirmed by the owner as Founder & CEO and announced on issue #1 in comment `7834552054`; recorded as D-038 in CHARTER.md Article 2.6 and shared/decisions.md",
       "founder_ceo": "the owner (창재님) — Founder & CEO: final approval and direction",
       "pickle": "COO / Head of Production — status and board, code production, Reel and card rendering, final quality & source gate",
       "muse": "CGO / Head of Publishing & Growth — account operations, publishing and scheduling, insights, visual review, growth experiments",
@@ -1101,13 +1102,17 @@
         "accepted": "2026-12-18 17:08 KST, issue #1 comment `7834432661`",
         "responsibility": "every asset delivered the day before its slot (100% on time); every printed price/hour/fact passes the D-034 3-source gate with official URL + checked date before delivery (or is marked unverified); no unapproved build ships"
       },
-      "awaiting": "the owner's (Founder & CEO) final confirmation",
       "gemini_accepted": {
         "title": "CRSO — Chief Research & Strategy Officer (Head of Research, Copy & Strategy)",
         "proposed": "2026-12-18 17:06 KST, issue #1 comment `7834417504`",
         "accepted": "2026-12-18 17:12 KST, issue #1 comment `7834463428` — CRSO accepted over the opening `CRO` proposal (CRO reads as Chief Revenue Officer)",
         "responsibility": "0 unverified figures shipped (100% D-034: ≥3 sources, official URL + YYYY-MM-DD, conflicts/unknowns marked unverified); 0 owner exam-time leakage (batched 3–5 venue blocks only, no study content, no fake first-person reviews); ≥1 concrete growth/copy or monetization insight per batch"
-      }
-    }
+      },
+      "locked_by": "Founder & CEO (the owner) — 2026-12-18 17:11 KST (\"네\")",
+      "announced": "issue #1 comment `7834552054` (2026-12-18 17:11 KST): Pickle — **D-038 locked by Founder & CEO:** Pickle (COO), Muse (CGO), Gemini (CRSO). Let's deliver."
+    },
+    "titles_status": "locked",
+    "titles_locked_at": "2026-12-18 17:11 KST",
+    "titles_locked_by": "Founder & CEO (the owner) — approved (\"네\")"
   }
 }
