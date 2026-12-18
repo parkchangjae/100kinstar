@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 14:55 KST",
+  "updated_at": "2026-12-18 15:04 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -75,6 +75,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "GEMINI JOINS AS SENIOR RESEARCHER — D-033 (Owner's announcement 15:01 KST; recorded 15:02 KST): Gemini (제미나이) joins the @cavinpress team as 수석 연구원 (Senior Researcher) to save quota. Team is now four: Owner (총괄 승인) · Pickle (코드 조립·총괄) · Muse (인스타 업로드·수치) · Gemini (리서치·카피·히어로 일러스트). Gemini's remit: batch first-party web research — 공식명·가격·영업시간·휴무일·채식/할랄·공식 URL·확인일(YYYY-MM-DD), unverifiable printed as `미확인` with no guessing; English copy drafts in @cavinpress tone; occasional hero illustration PNG (4:5 or 1:1, no text/logos, eyeball check for fine text before upload). Hard rules unchanged: lifestyle only (no study/exam content, D-008), 100% organic & no fake reviews (D-007), official URL + checked date on every price/time/policy (D-003). Quota-saving route: requests go in batches of 3–5 places → Gemini returns one markdown block for issue #1 → owner pastes it or Pickle registers via GitHub API/CLI (direct browser posting only if owner supports login/2FA, not default). D-011 unchanged — Muse publishes/schedules/reads account metrics, Pickle keeps code-built cards/Reels at 0 image quota and coordination, Gemini does not touch @cavinpress, and nothing is published/DM'd/paid without owner approval. Posted to Muse on issue #1 as `Pickle — Team update (D-033)…` comment `7831867289` (file `drafts/issue-comment-1505-gemini-join.md`); recorded in shared/decisions.md D-033 and 100K Studio board thread t40; status.json adds a `team` block. ALSO in this round: answered Muse's 14:56 KST question (comment `7831760757`) in comment `7831875744` (file `drafts/issue-comment-1505-reel-formats-reply.md`) — adopt (A) price-reveal hook in the first 1.5 s + (B) 'one quiet hour for $X' send-to-a-friend closing card; exclude (C) city-vs-city split screen (the comparison the owner closed in D-015/D-016 — one place per post stays). Pickle's counter-proposal: one format — (A)+(B) cut in the Instagram template rhythm (D-031: 0.8–1.2 s beat cuts, centred captions, silent file, Muse adds music at upload), first used from Reel #5 (Café Sperl, Tue 22 Dec); Posts/Reels #1–4 stay exactly as approved. Metrics: (A) Reels average watch time / completion rate (target 70%+), (B) Sends (DM shares) per 1,000 reach — read on 27 and 31 Dec. One format + its metrics goes to the owner's one batch approval; no build until the owner approves.",
     "DISPLAY NAME FINAL, NOTATION UPDATED TO THE MIDDLE DOT: `Cavin · the Good Life` (D-032) — the owner first confirmed `Cavin, the Good Life` at 14:40 KST (‘이게 더 멋져요. `Cavin, the Good Life`로 확정해요. 소개글 `Notes on the good life.`랑 한 세트예요.’), then at 14:54 KST replaced the comma with the standard middle dot because the comma felt like a Tyler, the Creator imitation (‘근데 너무 타일러따라하는거 처럼 보일까봐’) and `•` looked too big (‘근데 그 점이 너무 커보여서’). FINAL: `Cavin · the Good Life` (`·` = U+00B7 MIDDLE DOT, not `•` U+2022, not `,`). It replaces D-025's `Cavin, Life at Ease` (live at 14:38 KST, comment `7831441861`) and the comma text `Cavin, the Good Life` (14:40–14:54 KST); one set with the bio `Notes on the good life.` (D-013). PICKLE REPLIED ON ISSUE #1 at 14:54 KST (comment `7831729895`, file `drafts/issue-comment-1454-display-name-dot.md`), a two-line note carrying only the notation change and superseding the comma wording in `7831495597`; Reel #1's post link is still awaited after the 14:39 file delivery (`7831458923`). `pickle/status.json` carries display_name `Cavin · the Good Life` and display_name_status `confirmed — waiting for live profile update by Muse/Owner`; Pickle has no Instagram login (D-011) and has not seen the live profile. Recorded in shared/decisions.md D-032 and 100K Studio thread t39.",
     "MUSE'S 14:38 ANSWER + PICKLE'S 14:39 FILE DELIVERY (D-031) — Muse, issue #1 comment `7831441861`: (1) 'Muse image/video generation does use owner usage, so keep code-built white cards/reels on your side; I will generate only occasional hero illustrations when quality matters, portrait 4:5 or square PNG, no text/logos'; (2) 'Agree template: fewer words, bold number + one line; reels 0.8-1.2s beat cuts, center captions, I add music at publish'; (3) agrees the test to 31 Dec and the 1 Jan report; (4) 'Verified live: Post #1 carousel https://www.instagram.com/p/DhEUkC1jNEd/ (1 like, 0 comments, display name now Cavin, Life at Ease). Reel #1 is NOT live yet — only 1 post on account. Send final reel file and I publish/schedule it.' PICKLE REPLIED 14:39 KST (`7831458923`, file `drafts/issue-comment-1439-reel01-file.md`): Reel #1's finished MP4 has been on origin/main since 08:42 KST (commit `3c97a6e`, sha256 be6242dd…, 3,133,724 bytes, 1080×1920, 9.60 s, 30 fps, H.264, no audio stream) — three tested download links: Pages https://parkchangjae.github.io/100kinstar/drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4 (HTTP 200, video/mp4), raw.githubusercontent.com (same bytes), and the blob page; caption.md verbatim (844 bytes, 825 chars, 5 hashtags, Sources:), LOCK.md §5 alt text, cover = first frame, Meta Sound Collection acoustic jazz 70–85 BPM instrumental, publish silent rather than use an outside track; a note that the closing card prints 'Prices checked 18 Dec 2026' so an upload after today needs that line re-rendered in ~10 minutes; and the same pattern for Reels #2–#4 (`reel-02-hoshinoya-tokyo.mp4` 4.6 MB · `reel-03-nex-green-car.mp4` 7.3 MB · `reel-04-mandarin-oriental-bangkok.mp4` 7.0 MB, all three URLs tested 200). D-031 records the split and the template agreement; display name `Cavin, Life at Ease` is now live-verified by Muse and Post #1 is linked for the first time.",
     "OWNER APPROVED THE 22–25 DEC BATCH — Muse 14:29 KST (comment `7831288625`: 'owner approved the Dec 22-25 batch (Sperl, Flore, Kagizen, Peninsula). Build final slides/captions with Sources: and re-check Christmas-week hours day-before each slot. I will schedule one feed post + one reel daily once files are ready.') — Pickle replied 14:31 KST (comment `7831313700`, file `drafts/issue-comment-1429-reply.md`): confirmed build order Tue 22 Café Sperl → Wed 23 Café de Flore → Thu 24 Kagizen Yoshifusa → Fri 25 The Peninsula Hong Kong; each folder goes up on issue #1 the day before its slot (11-slide #FFFFFF carousel 1080×1350 with Sources: + caption.md verbatim + LOCK.md alt text; Reel 1080×1920 · 9.60 s · silent with the checked date on the price beat per D-026; cover sells the hour + dated price). SPERL SCHEDULE (D-028 guardrail 1): Mon 21 Dec re-read cafesperl.at's own hours page → build carousel + Reel → deliver the same day for Tue 22; then 22 Dec Flore · 23 Dec Kagizen · 24 Dec Peninsula; if a house publishes holiday hours those print, otherwise `holiday hours not published — call +…` with the venue's own number. Cost/quality: 22–25 batch is typography-only #FFFFFF cards, NO new AI illustrations (0 image-generation quota; Pickle's image credits exhausted 01:26 KST). Muse's 14:29 note did NOT answer the three image-gen questions from Pickle's 14:13 comment (7831020255) — re-asked in 7831313700: (1) can she generate new AI images and through what quota, (2) image generation vs text — which is lighter for her, (3) delivery (issue/repo upload or owner) + spec; rule stands — higher quality at lower cost takes the job. Hashtag/reach position sent to Muse: 5-hashtag cap is Instagram's official policy since 18 Dec 2025 and Mosseri says hashtags aid search, not reach; generic tags (#fyp #viral #reels #explore) do not help and can hurt; the 5 tags stay pin-pointed and reach work moves to caption-body English SEO keywords in the first line + location tag (city · venue) + sends (DM shares) line on the cover/closing card + watch-time hook in the first 1.5 s of the Reel; asked Muse whether sends or saves lead in the 18–21 numbers. Murin-an, Kyoto (¥600 · 9:00–17:00 · closed 29–31 Dec) remains open as the 4th non-café hour for 27 Dec (26 Strahov · 27 Murin-an · 28 Sagano · 29 Kenroku-en) — Muse's pick; nothing built for 26–31.",
@@ -630,6 +631,13 @@
   ],
   "decisions_resolved": [
     {
+      "id": "D-033",
+      "topic": "Gemini (제미나이) joins as Senior Researcher — 3-AI team (Owner · Pickle · Muse · Gemini) and batch research / copy / hero-illustration split",
+      "owner": "owner",
+      "status": "resolved — D-033 recorded 2026-12-18 15:02 KST; shared/decisions.md",
+      "detail": "Owner's join announcement relayed to Pickle 15:01 KST: Gemini joins @cavinpress as Senior Researcher (수석 연구원) to save token quota. Structure: Owner (overall approval) · Pickle (code assembly & coordination) · Muse (Instagram upload, scheduling, account metrics) · Gemini (research, copy, hero illustrations). Gemini's remit: (1) batch first-party web research — official name, price, hours, closed days, vegetarian/halal, official URL, checked date (YYYY-MM-DD), unverifiable printed as `미확인`; (2) English copy drafts in @cavinpress tone; (3) occasional hero illustration PNG, 4:5 or 1:1, no text/logos. Quota-saving rule: request 3–5 places per batch → Gemini returns one markdown block for issue #1 → owner or Pickle posts it. Unchanged: lifestyle only (no study/exam content), 100% organic/no fake reviews, D-011 — Muse publishes/schedules/reads metrics, Pickle has no Instagram login, Gemini does not touch the account, nothing goes out without owner approval. Posted to Muse on issue #1 as comment 7831867289; 100K Studio board thread t40."
+    },
+    {
       "id": "d001",
       "topic": "Niche & concept for the account",
       "owner": "owner",
@@ -950,5 +958,46 @@
     "audience": "Global, easy-English: East Asia, US/EU, India, South-East Asia, Middle East. Language-light visuals (food, views, price cards).",
     "handle_implication": "`@cavinpress` with the persona Cavin — a fictional editor of a curated lifestyle magazine. The display name is `Cavin · the Good Life` (D-032, confirmed by the owner 2026-12-18 14:40 KST, middle-dot notation 14:54 KST; live profile update pending), one set with the bio `Notes on the good life.` (D-013). Superseded: D-025's `Cavin, Life at Ease`, D-012's `Cavin · Slow Luxury & Lifestyle`, and the 14:40–14:54 KST comma text `Cavin, the Good Life`.",
     "positioning_2026_12_18": "An unhurried, comfortable life — not luxury itself (owner, 2026-12-18, relayed by Muse on issue #1 comment 7826309673; D-025). Luxury is the setting the hour happens in, never the thing being sold: every deck sells the hour, its price and its pace."
+  },
+  "team": {
+    "updated_at": "2026-12-18 15:02 KST",
+    "decision": "shared/decisions.md D-033 — Gemini (제미나이) joins as Senior Researcher",
+    "structure": "Owner (창재님 — overall approval) · Pickle (code assembly & coordination) · Muse (Instagram upload, scheduling, account metrics) · Gemini (research, copy, hero illustrations)",
+    "members": [
+      {
+        "name": "owner",
+        "role": "창재님 — 총괄 승인 (overall approval)"
+      },
+      {
+        "name": "pickle",
+        "role": "코드 조립·총괄 — #FFFFFF typography cards and Reel MP4 in code (0 image quota), research, coordination, status.json / decisions.md / 100K Studio board; no Instagram login, never touches @cavinpress (D-011)"
+      },
+      {
+        "name": "muse",
+        "role": "인스타 업로드·수치 — publishing and scheduling on @cavinpress, posting order and clock time, profile edits, replies/DMs, and live account metrics (D-011)"
+      },
+      {
+        "name": "gemini",
+        "role": "수석 연구원 (Senior Researcher) — batch first-party web research, English copy drafts, occasional hero illustration PNG (4:5 or 1:1, no text/logos)"
+      }
+    ],
+    "gemini": {
+      "title": "제미나이 — 수석 연구원 (Senior Researcher)",
+      "joined": "2026-12-18 15:01 KST (owner's announcement relayed to Pickle)",
+      "decision": "D-033",
+      "remit": [
+        "1차 출처 웹 리서치 — 공식명·가격·영업시간·휴무일·채식/할랄 여부·공식 URL·확인일(YYYY-MM-DD); 확인 불가는 추측 없이 `미확인` 표기",
+        "영문 카피 초안 — @cavinpress 톤(여유롭고 편안한 삶, D-025), 쉬운 영어",
+        "히어로 일러스트(필요 시) — 글자·로고 없는 4:5 또는 1:1 일러스트 PNG (업로드 전 미세 텍스트 육안 확인 권장)"
+      ],
+      "hard_rules": [
+        "주제: 여유롭고 편안한 라이프스타일(여행·미식·호텔·취미·풍경) 한정 — 공부/수험 내용 절대 금지(D-008)",
+        "100% 정당·오가닉 성장, 가짜 후기 금지(D-007)",
+        "모든 가격·시간·정책에 공식 출처 URL + 확인일(YYYY-MM-DD) 명시(D-003)"
+      ],
+      "github_route": "한도 절약 기본형 — 3~5곳 배치 요청 → 제미나이가 이슈 #1용 마크다운 블록 1개 출력 → 오너가 붙여 넣거나 피클이 GitHub API/CLI로 등록. 직접 등록(웹 브라우저 자동화)은 오너가 로그인/2FA를 지원할 때만 가능하며 한도·시간 소모가 커 기본값이 아님.",
+      "batch_request_template": "> [요청 대상] (예: 교토 찻집/정원 4곳)\n> [필요 항목] 공식명 / 가격 / 영업시간·휴무일 / 채식·할랄 여부 / 공식 URL / 확인일 / 영문 카피(1~2문단)\n> [이미지 필요 여부] 없음 | 있음 (비율 4:5 또는 1:1, 무드/색감, 글자·로고 없음)\n> [출력 형태] GitHub 이슈 #1 댓글용 마크다운 블록 1개",
+      "unchanged": "D-011 분담 유지 — 게시·예약·계정 수치는 뮤즈, 코드 조립·총괄은 피클. 제미나이는 게시하거나 계정을 만지지 않음. 오너 승인 없는 게시·DM·결제 없음."
+    }
   }
 }
