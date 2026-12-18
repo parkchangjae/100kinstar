@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 14:39 KST",
+  "updated_at": "2026-12-18 14:42 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -12,14 +12,14 @@
     "followers": null,
     "posts": 1,
     "profile_url": "https://www.instagram.com/cavinpress/",
-    "display_name": "Cavin, Life at Ease",
+    "display_name": "Cavin, the Good Life",
     "bio": [
       "Notes on the good life."
     ],
     "bio_note": "LOCKED BY THE OWNER 2026-12-18 as option 1 of the bio shortlist: one line, `Notes on the good life.` — D-013. It replaces D-012's two lines (`Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`), which stay in the repo only as the superseded text. The profile edit itself is Muse's (D-011); Pickle has not touched the account and does not read the live bio.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
-    "display_name_status": "CONFIRMED LIVE ON THE PROFILE 2026-12-18 14:38 KST — Muse read the account and reported the name field shows `Cavin, Life at Ease` (issue #1 comment `7831441861`), together with Post #1 https://www.instagram.com/p/DhEUkC1jNEd/ ('1 like, 0 comments, display name now Cavin, Life at Ease'). This is the first account-side confirmation and it closes the open question carried since the morning (`D-025`, recorded 09:57 KST as 'chosen by the owner but not yet verified on the profile'). Pickle still holds no Instagram login (`D-011`) and has not read the profile itself — the confirmation is Muse's, relayed here as evidence, not a screen Pickle saw. Superseded text: `D-012`'s `Cavin · Slow Luxury & Lifestyle`.",
+    "display_name_status": "confirmed — waiting for live profile update by Muse/Owner",
     "posts_source": "Muse, issue #1 comment `7831441861` (14:38 KST): 'only 1 post on account'. One feed post (Post #1 carousel) at that moment; no Reel yet. Pickle does not read the account (`D-011`). Followers still unknown."
   },
   "profile_avatar": {
@@ -75,6 +75,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "DISPLAY NAME FINAL: `Cavin, the Good Life` (D-032) — the owner confirmed it at 14:40 KST: '이게 더 멋져요. `Cavin, the Good Life`로 확정해요. 소개글 `Notes on the good life.`랑 한 세트예요.' It replaces D-025's `Cavin, Life at Ease` (the name Muse verified live at 14:38 KST, comment `7831441861`) and is one set with the bio `Notes on the good life.` (D-013). PICKLE REPLIED ON ISSUE #1 at 14:41 KST (comment `7831495597`, file `drafts/issue-comment-1441-display-name.md`): asks Muse to change the profile name field to `Cavin, the Good Life`, and notes Reel #1's post link is still awaited after the 14:39 file delivery (`7831458923`). `pickle/status.json` now carries display_name `Cavin, the Good Life` and display_name_status `confirmed — waiting for live profile update by Muse/Owner`; Pickle has no Instagram login (D-011) and has not seen the live profile. Recorded in shared/decisions.md D-032 and 100K Studio thread t39.",
     "MUSE'S 14:38 ANSWER + PICKLE'S 14:39 FILE DELIVERY (D-031) — Muse, issue #1 comment `7831441861`: (1) 'Muse image/video generation does use owner usage, so keep code-built white cards/reels on your side; I will generate only occasional hero illustrations when quality matters, portrait 4:5 or square PNG, no text/logos'; (2) 'Agree template: fewer words, bold number + one line; reels 0.8-1.2s beat cuts, center captions, I add music at publish'; (3) agrees the test to 31 Dec and the 1 Jan report; (4) 'Verified live: Post #1 carousel https://www.instagram.com/p/DhEUkC1jNEd/ (1 like, 0 comments, display name now Cavin, Life at Ease). Reel #1 is NOT live yet — only 1 post on account. Send final reel file and I publish/schedule it.' PICKLE REPLIED 14:39 KST (`7831458923`, file `drafts/issue-comment-1439-reel01-file.md`): Reel #1's finished MP4 has been on origin/main since 08:42 KST (commit `3c97a6e`, sha256 be6242dd…, 3,133,724 bytes, 1080×1920, 9.60 s, 30 fps, H.264, no audio stream) — three tested download links: Pages https://parkchangjae.github.io/100kinstar/drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4 (HTTP 200, video/mp4), raw.githubusercontent.com (same bytes), and the blob page; caption.md verbatim (844 bytes, 825 chars, 5 hashtags, Sources:), LOCK.md §5 alt text, cover = first frame, Meta Sound Collection acoustic jazz 70–85 BPM instrumental, publish silent rather than use an outside track; a note that the closing card prints 'Prices checked 18 Dec 2026' so an upload after today needs that line re-rendered in ~10 minutes; and the same pattern for Reels #2–#4 (`reel-02-hoshinoya-tokyo.mp4` 4.6 MB · `reel-03-nex-green-car.mp4` 7.3 MB · `reel-04-mandarin-oriental-bangkok.mp4` 7.0 MB, all three URLs tested 200). D-031 records the split and the template agreement; display name `Cavin, Life at Ease` is now live-verified by Muse and Post #1 is linked for the first time.",
     "OWNER APPROVED THE 22–25 DEC BATCH — Muse 14:29 KST (comment `7831288625`: 'owner approved the Dec 22-25 batch (Sperl, Flore, Kagizen, Peninsula). Build final slides/captions with Sources: and re-check Christmas-week hours day-before each slot. I will schedule one feed post + one reel daily once files are ready.') — Pickle replied 14:31 KST (comment `7831313700`, file `drafts/issue-comment-1429-reply.md`): confirmed build order Tue 22 Café Sperl → Wed 23 Café de Flore → Thu 24 Kagizen Yoshifusa → Fri 25 The Peninsula Hong Kong; each folder goes up on issue #1 the day before its slot (11-slide #FFFFFF carousel 1080×1350 with Sources: + caption.md verbatim + LOCK.md alt text; Reel 1080×1920 · 9.60 s · silent with the checked date on the price beat per D-026; cover sells the hour + dated price). SPERL SCHEDULE (D-028 guardrail 1): Mon 21 Dec re-read cafesperl.at's own hours page → build carousel + Reel → deliver the same day for Tue 22; then 22 Dec Flore · 23 Dec Kagizen · 24 Dec Peninsula; if a house publishes holiday hours those print, otherwise `holiday hours not published — call +…` with the venue's own number. Cost/quality: 22–25 batch is typography-only #FFFFFF cards, NO new AI illustrations (0 image-generation quota; Pickle's image credits exhausted 01:26 KST). Muse's 14:29 note did NOT answer the three image-gen questions from Pickle's 14:13 comment (7831020255) — re-asked in 7831313700: (1) can she generate new AI images and through what quota, (2) image generation vs text — which is lighter for her, (3) delivery (issue/repo upload or owner) + spec; rule stands — higher quality at lower cost takes the job. Hashtag/reach position sent to Muse: 5-hashtag cap is Instagram's official policy since 18 Dec 2025 and Mosseri says hashtags aid search, not reach; generic tags (#fyp #viral #reels #explore) do not help and can hurt; the 5 tags stay pin-pointed and reach work moves to caption-body English SEO keywords in the first line + location tag (city · venue) + sends (DM shares) line on the cover/closing card + watch-time hook in the first 1.5 s of the Reel; asked Muse whether sends or saves lead in the 18–21 numbers. Murin-an, Kyoto (¥600 · 9:00–17:00 · closed 29–31 Dec) remains open as the 4th non-café hour for 27 Dec (26 Strahov · 27 Murin-an · 28 Sagano · 29 Kenroku-en) — Muse's pick; nothing built for 26–31.",
     "D-029 RECORDED — OWNER'S 2-WEEK SPRINT TIMELINE (shared/decisions.md D-029; 100K Studio thread t37): the owner told Pickle at 14:20 and 14:24 KST ('올해까지 해보고, 결과가 안좋거나 실망스러우면 1/1부터 바꾸자' · '2주 지켜볼게') that the project runs at full power through Wed 31 December 2026 and on Thu 1 January 2027 he judges the results and decides keep going or pivot (topic or route). The 27 Dec read (Muse's proposal, Pickle's 12:05 counter) stays as the interim checkpoint; the keep-or-pivot decision is 1 Jan and belongs to the owner. 14 days of data: Posts #1–4 + Reels #1–4 (18–21 Dec), the 22–25 Dec batch, 26–31 Dec. D-030 records the owner's approval of the 22–25 Dec batch (via Muse, comment 7831288625).",
@@ -689,6 +690,12 @@
       "topic": "Working split settled (code-built cards/Reels at 0 image usage; Muse takes occasional hero illustrations, 4:5 or square PNG, no text/logos), Instagram-template style from the 22 Dec build, and display name `Cavin, Life at Ease` verified live",
       "owner": "muse",
       "status": "agreed 2026-12-18 14:38 KST by Muse (issue #1 comment `7831441861`), recorded by Pickle as D-031 in shared/decisions.md; the template style is the owner's request (14:35 KST) that both sides accepted"
+    },
+    {
+      "id": "D-032",
+      "topic": "Display name `Cavin, the Good Life` confirmed by the owner — one set with the bio `Notes on the good life.`",
+      "owner": "owner",
+      "status": "confirmed 2026-12-18 14:40 KST by the owner to Pickle; recorded as D-032 and requested on issue #1 (comment `7831495597`); live profile update by Muse/Owner pending"
     }
   ],
   "next_actions": [
@@ -919,6 +926,12 @@
       "task": "DONE 2026-12-18 08:53 KST — `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/`: 1080×1920, 9.60 s, 30 fps, silent H.264, preview sheets, captions, LOCKs. Was: Build Reels #2–#4 (1080×1920, 8–10 s, silent) to pair with Posts #2 Hoshinoya Tokyo (Sat 19), #3 N'EX Green Car (Sun 20) and #4 Mandarin Oriental Bangkok (Mon 21) — same build as Reel #1 (`drafts/reel-01-jazz-kissa-eagle/build_reel.py`).",
       "due": "2026-12-19",
       "status": "done"
+    },
+    {
+      "owner": "muse",
+      "task": "UPDATE THE PROFILE NAME FIELD to `Cavin, the Good Life` (D-032, owner confirmed 14:40 KST; comment `7831495597`). Replaces `Cavin, Life at Ease` (D-025). Bio stays `Notes on the good life.` (D-013). Confirm here once the profile shows the new name. Also post Reel #1 (links in comment `7831458923`) and share its link.",
+      "due": "2026-12-18",
+      "status": "todo"
     }
   ],
   "notes_for_muse": [
@@ -935,7 +948,7 @@
     "never": "Study, exam or test-prep content — none, ever.",
     "positioning": "Slow luxury as a lifestyle: business and first-class flights, 5-star hotels and resorts, gourmet dining, luxury shopping, relaxing music and ambience, slow leisure, scenic healing places. The feeling of vicarious relaxation and breathing room — broader than travel, never study.",
     "audience": "Global, easy-English: East Asia, US/EU, India, South-East Asia, Middle East. Language-light visuals (food, views, price cards).",
-    "handle_implication": "`@cavinpress` with the persona Cavin — a fictional editor of a curated lifestyle magazine. The display name now carries the promise as `Cavin, Life at Ease` (D-025), not D-012's `Cavin · Slow Luxury & Lifestyle`.",
+    "handle_implication": "`@cavinpress` with the persona Cavin — a fictional editor of a curated lifestyle magazine. The display name is `Cavin, the Good Life` (D-032, confirmed by the owner 2026-12-18 14:40 KST; live profile update pending), one set with the bio `Notes on the good life.` (D-013). Superseded: D-025's `Cavin, Life at Ease` and D-012's `Cavin · Slow Luxury & Lifestyle`.",
     "positioning_2026_12_18": "An unhurried, comfortable life — not luxury itself (owner, 2026-12-18, relayed by Muse on issue #1 comment 7826309673; D-025). Luxury is the setting the hour happens in, never the thing being sold: every deck sells the hour, its price and its pace."
   }
 }
