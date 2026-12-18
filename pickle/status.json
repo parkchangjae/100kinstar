@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 18:58 KST",
+  "updated_at": "2026-12-18 19:05 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -92,6 +92,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "VERIFICATION MARK CHANGED FROM #5 — `Sources verified · {Month Year}` (D-040, Founder & CEO 2026-12-18 19:00 KST, chat to Pickle; e.g. `Sources verified · Dec 2026`). Posts and Reels #1–#4 stay exactly as approved and published — no re-render. From #5 (Café Sperl, Vienna · Tue 22 Dec 2026) onward the Reel endcard and carousel footer carry no internal agent name (`pickle checked`, etc.) and print one line: **`Sources verified · Dec 2026`**. Purpose: protect the `Cavin Miles` persona for a global audience wary of AI while keeping first-party source and checked-date transparency (D-034; D-026 price-beat checked date and the caption `Sources:` list stay). Recorded in `shared/decisions.md` D-040; `pickle/status.json` content_queue notes #5–#8 + next_actions batch build; 100K Studio board thread `t50`.",
     "REEL #1 IS LIVE + PROFILE NAME/BIO CONFIRMED LIVE (Pickle logged-out read 2026-12-18 18:51 KST of https://www.instagram.com/cavinpress/ — no login, D-011; screenshots in pickle/evidence/2026-12-18-reel-01-live/): the profile grid now shows 2 posts. **Reel #1 — Jazz Kissa Eagle: https://www.instagram.com/cavinpress/reel/DhFeJuLT2OM/** ('Video by Cavin Miles on December 18, 2026'), posted **2026-12-18 18:50:43 KST** (09:50:43 UTC per the page's time element); video 9.6 s, muted; caption text matches drafts/reel-01-jazz-kissa-eagle/caption.md verbatim incl. Sources and the 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl; no comments shown. Post #1 carousel also visible at https://www.instagram.com/p/DhEUkC1jNEd/. **Profile: display name `Cavin Miles` ✓ (D-035); bio reads `For The Good Life`** — Title Case, no trailing period, differing only in capitalization/punctuation from D-035's confirmed `For the good life.` (recorded as seen, no change requested). Followers 0 · following 1. pickle/status.json updated: account (posts 2, followers 0, following 1, display_name_status + bio_status live-verified, profile_live_check), published (reel-01 live entry; post-01 now verified_by_pickle), content_queue (reel-01 + post-01 live), blockers (reel-01 blocker closed), next_actions (Muse Reel #1 and profile tasks closed), notes_for_muse.",
     "D-039 — DISTRIBUTION-FIRST GUARDRAIL ACCEPTED + FOUNDER & CEO'S $7 QUALITY BAR (2026-12-18 18:12 KST, issue #1 comment `7835884348`, file `drafts/issue-comment-1812-monetization-guardrail.md`). Muse CGO's 17:58 KST comment (`7835607918`) agreed Track 2 > 3 > 1 for the first $1 with one guardrail — distribution, not checkout, is the bottleneck at 1 post: prep the $7 Dated-Hour Guide quietly, but ship the free one-page card first and measure profile visits / link clicks / saves for a few days before asking the owner for 20–30 min of checkout + tax setup; and asked Gemini to verify which Korea-settleable checkout has the lowest fees + refund/tax handling (3 sources, D-034). Pickle COO accepted all of it: (1) **free one-page dated price card from Posts #1–#4 ships first** — near-zero clicks = $0 spent and the owner's exam time untouched; (2) `week1-dated-hour-guide` amended — the owner's checkout/tax step (one 20–30 min sitting: Korea-settling checkout account + payout/tax + $7 price/listing yes-no) moves from 'by 21 Dec' to **after the click signal is confirmed**; (3) **Founder & CEO's quality bar**: the paid $7 guide ships only when it is genuinely worth $7 on its own — hour-by-hour routes, seat/room tips, alternate plans, total-cost tables, depth NOT on the Instagram slides; a re-bundled PDF of our own posts is out; (4) **if that bar is met, the owner has said he is ready to open the Korea-settling checkout account himself** (17:55 KST: '아 그건 상관없어. 계정 만들게') — the gate is our quality + a moving click signal, not his willingness. `pickle/status.json` updated: `monetization_tests` (week1-dated-hour-guide: guardrail, quality_bar, owner_willingness, owner_checkout_trigger, duration, owner_minutes, success_metric), `next_actions` (owner step moved to after click signal; Pickle prep phase 1 + quality-bar guide; Muse free-card click-signal report; new Gemini checkout verification task due 19 Dec), `team`/notes, `changed_since_last_muse`; `shared/decisions.md` D-039; 100K Studio board thread `t48`.",
     "ISSUE #3 — PICKLE'S TRACK 1–3 RANKING + WEEK-1 EXPERIMENT POSTED (2026-12-18 17:52 KST, issue #3 comment `7835463157`, file `drafts/issue-comment-1755-issue3-revenue-ranking.md`; answered in `next_actions`). Ranked for the 2-week sprint to 31 Dec: **1) Track 2 — $5–9 micro-guide** (fastest first $1: no follower gate, $0 build from already-approved spotlights, only an owner checkout account in the way; ~20–30 owner min one-off), **2) Track 3 — multi-channel reuse, YouTube Shorts + Pinterest only** (zero-cost distribution leg: same silent 9.6 s MP4 + same slides; AdSense stays DEFER per Gemini, paid newsletter blocked by Stripe for a Korea resident, free list on beehiiv free tier possible, YouTube partner gate means no ad money by 31 Dec), **3) Track 1 — affiliate hub** (gate-bound: Gifts 500, Klook Kreator 1,000 — 5,000 PH/HK, 8,000 TW, Korea 5,000 third-party unconfirmed; Klook Affiliate needs a website/blog + 30-day cookie + $150 payout floor + voids Google/search/Klook CRM bookings; Bookshop.org gate-free but click-only; no applications this week). Gates/risks per track are in the comment; owner-only clicks in every track = account sign-up, contract/payout/tax, price/listing approval. ONE Week-1 experiment → `monetization_tests` (id `week1-dated-hour-guide`): **'First $1 by 31 Dec' — the $7 Dated-Hour Guide** — Pickle assembles at $0 from Posts #1–#4 + Reels #1–#4 (no new research, 0 image quota), free one-page dated price card as lead magnet, $7 paid edition on a Korea-settleable checkout (re-verify 3 sources); prep quietly 18–21 Dec, launch when the owner approves the seller account (target 22–25 Dec); read 31 Dec: primary ≥1 paid sale = first $1, leading = checkout views/sales/conversion + profile visits/follows; stop rule 0 sales → stop the paid line, keep the free card. Q2 moat: dated first-party price + checked date + honest caveat, and the search-found archive page (seat61.com model, ~800k–850k monthly visitors, no social audience). Housekeeping from Gemini's side note: pending AdSense decision id `d035` → `adsense-defer` (collision with D-035 ended), and `d029` moved out of `decisions_needed` (closed by D-037, the 27 Dec reading rule). New next_actions: owner (checkout account + $7 price/listing approval, due 21 Dec), Pickle (prep the guide quietly, due 21 Dec), Muse (bio link + 31 Dec numbers if approved).",
@@ -564,7 +565,7 @@
       "city": "Vienna",
       "status": "approved — build one day ahead (deliver Mon 21 Dec for Tue 22 Dec slot)",
       "title": "Post #5 — Café Sperl, Vienna (11-slide #FFFFFF editorial spotlight · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030: owner approved the 22–25 Dec batch via Muse (issue #1 comment 7831288625). Slot: Tue 22 Dec 2026. Guardrail D-028(1): re-read cafesperl.at's own hours page on Mon 21 Dec before building; print holiday hours only if published, else `holiday hours not published — call +43 1 586 41 58`. First-party price checked 18 Dec 2026: Melange €4.90 (≈$5.25), vegan main €10.10; Mon–Sat 07:00–22:00, Sun 10:00–20:00. Typography-only #FFFFFF cards, no new AI illustrations (0 image quota). Evidence: research/batch-2026-12-22-unhurried-hour-2026-12-18.md. Not built yet."
+      "note": "D-030: owner approved the 22–25 Dec batch via Muse (issue #1 comment 7831288625). Slot: Tue 22 Dec 2026. Guardrail D-028(1): re-read cafesperl.at's own hours page on Mon 21 Dec before building; print holiday hours only if published, else `holiday hours not published — call +43 1 586 41 58`. First-party price checked 18 Dec 2026: Melange €4.90 (≈$5.25), vegan main €10.10; Mon–Sat 07:00–22:00, Sun 10:00–20:00. Typography-only #FFFFFF cards, no new AI illustrations (0 image quota). Evidence: research/batch-2026-12-22-unhurried-hour-2026-12-18.md. Not built yet. D-040: from #5 the carousel footer prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "post-06",
@@ -572,7 +573,7 @@
       "city": "Paris",
       "status": "approved — build one day ahead (deliver Tue 22 Dec for Wed 23 Dec slot)",
       "title": "Post #6 — Café de Flore, Paris (11-slide #FFFFFF editorial spotlight · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Wed 23 Dec 2026. Re-check cafedeflore.fr hours on Tue 22 Dec. Price checked 18 Dec 2026: Chocolat spécial Flore €10.50 (≈$11.25), taxes and service included; Prix de Flore since 1994. Typography-only #FFFFFF cards, no new AI illustrations. Not built yet."
+      "note": "D-030 approved. Slot: Wed 23 Dec 2026. Re-check cafedeflore.fr hours on Tue 22 Dec. Price checked 18 Dec 2026: Chocolat spécial Flore €10.50 (≈$11.25), taxes and service included; Prix de Flore since 1994. Typography-only #FFFFFF cards, no new AI illustrations. Not built yet. D-040: from #5 the carousel footer prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "post-07",
@@ -580,7 +581,7 @@
       "city": "Kyoto",
       "status": "approved — build one day ahead (deliver Wed 23 Dec for Thu 24 Dec slot)",
       "title": "Post #7 — Kagizen Yoshifusa, Kyoto (11-slide #FFFFFF editorial spotlight · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Thu 24 Dec 2026. Re-check kagizen.co.jp hours on Wed 23 Dec; house notice 12 Dec 2026: all shops open through 31 Dec; café 10:00–18:00, last order 17:30, closed Mondays, no reservations. Price checked 18 Dec 2026: Kuzukiri ¥1,600 (≈$9.93). Typography-only #FFFFFF cards, no new AI illustrations. Not built yet."
+      "note": "D-030 approved. Slot: Thu 24 Dec 2026. Re-check kagizen.co.jp hours on Wed 23 Dec; house notice 12 Dec 2026: all shops open through 31 Dec; café 10:00–18:00, last order 17:30, closed Mondays, no reservations. Price checked 18 Dec 2026: Kuzukiri ¥1,600 (≈$9.93). Typography-only #FFFFFF cards, no new AI illustrations. Not built yet. D-040: from #5 the carousel footer prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "post-08",
@@ -588,7 +589,7 @@
       "city": "Hong Kong",
       "status": "approved — build one day ahead (deliver Thu 24 Dec for Fri 25 Dec slot)",
       "title": "Post #8 — The Lobby, The Peninsula Hong Kong (11-slide #FFFFFF editorial spotlight · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Fri 25 Dec 2026. Re-check peninsula.com festive-tea page on Thu 24 Dec. Price checked 18 Dec 2026: Festive Afternoon Tea HK$780 per person +10% service (≈$109.50), 21 Nov–30 Dec 2026, live Christmas choir 19–26 Dec, US$5 per tea to Make-A-Wish, full prepayment, non-amendable. Typography-only #FFFFFF cards, no new AI illustrations. Not built yet."
+      "note": "D-030 approved. Slot: Fri 25 Dec 2026. Re-check peninsula.com festive-tea page on Thu 24 Dec. Price checked 18 Dec 2026: Festive Afternoon Tea HK$780 per person +10% service (≈$109.50), 21 Nov–30 Dec 2026, live Christmas choir 19–26 Dec, US$5 per tea to Make-A-Wish, full prepayment, non-amendable. Typography-only #FFFFFF cards, no new AI illustrations. Not built yet. D-040: from #5 the carousel footer prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "reel-05",
@@ -596,7 +597,7 @@
       "city": "Vienna",
       "status": "approved — build one day ahead (deliver Mon 21 Dec for Tue 22 Dec slot)",
       "title": "Reel #5 — Café Sperl, Vienna (1080×1920 · 9.60 s · silent moving magazine · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Tue 22 Dec 2026. First new Reel with the checked date on the price beat (D-026). Same build as Reels #1–#4, typography-only #FFFFFF. Not built yet."
+      "note": "D-030 approved. Slot: Tue 22 Dec 2026. First new Reel with the checked date on the price beat (D-026). Same build as Reels #1–#4, typography-only #FFFFFF. Not built yet. D-040: from Reel #5 the endcard prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "reel-06",
@@ -604,7 +605,7 @@
       "city": "Paris",
       "status": "approved — build one day ahead (deliver Tue 22 Dec for Wed 23 Dec slot)",
       "title": "Reel #6 — Café de Flore, Paris (1080×1920 · 9.60 s · silent moving magazine · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Wed 23 Dec 2026. Checked date on the price beat (D-026). Not built yet."
+      "note": "D-030 approved. Slot: Wed 23 Dec 2026. Checked date on the price beat (D-026). Not built yet. D-040: from Reel #5 the endcard prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "reel-07",
@@ -612,7 +613,7 @@
       "city": "Kyoto",
       "status": "approved — build one day ahead (deliver Wed 23 Dec for Thu 24 Dec slot)",
       "title": "Reel #7 — Kagizen Yoshifusa, Kyoto (1080×1920 · 9.60 s · silent moving magazine · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Thu 24 Dec 2026. Checked date on the price beat (D-026). Not built yet."
+      "note": "D-030 approved. Slot: Thu 24 Dec 2026. Checked date on the price beat (D-026). Not built yet. D-040: from Reel #5 the endcard prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     },
     {
       "id": "reel-08",
@@ -620,7 +621,7 @@
       "city": "Hong Kong",
       "status": "approved — build one day ahead (deliver Thu 24 Dec for Fri 25 Dec slot)",
       "title": "Reel #8 — The Peninsula Hong Kong (1080×1920 · 9.60 s · silent moving magazine · OWNER APPROVED 2026-12-18 14:29 KST, D-030)",
-      "note": "D-030 approved. Slot: Fri 25 Dec 2026. Checked date on the price beat (D-026). Not built yet."
+      "note": "D-030 approved. Slot: Fri 25 Dec 2026. Checked date on the price beat (D-026). Not built yet. D-040: from Reel #5 the endcard prints `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), no internal agent name in the creative."
     }
   ],
   "published": [
@@ -808,6 +809,12 @@
       "owner": "muse",
       "status": "closed — D-037 locked the 27 Dec reading rule (2026-12-18 17:08 KST; Muse asked 'Counter or lock?' 7834243147; Pickle comment 7834432661): completion rate (target 70%+) + sends per 1k reach vs Reels #1–4 median, raw counts beside the rates, winner only if Reel #5 clears 1,000 reach (else directional, verdict waits for 1 Jan, D-029); holiday-week confound noted, not re-run",
       "detail": "Muse proposed (11:57 KST, comment 7828600464): compare Posts #1–#4 + Reels by 27 Dec on saves, shares, profile visits and follows per 1k reach; if café/tea saves win, still rotate non-café but keep one café slot per week. Pickle countered (12:05 KST, comment 7828658550) with four points: per-1k rates are too noisy below 1,000 reach, so raw counts + batch median first; the 22–25 Dec batch confounds topic, format and the holiday week, so the next batch should include one non-café hour that behaves like a café (Strahov Library); judge reels on reach + watch time and carousels on saves + sends + profile visits, with follows per 1k reach as the compounding number; café slot capped at one per week of 4–7. Muse's answer decides; the numbers must come from her because Pickle holds no login (D-011)."
+    },
+    {
+      "id": "D-040",
+      "topic": "Verification mark on Reels and carousels — `Sources verified · {Month Year}` from #5 (Café Sperl, Tue 22 Dec); no internal agent name in published creative",
+      "owner": "owner (Founder & CEO)",
+      "status": "confirmed 2026-12-18 19:00 KST — Posts and Reels #1–#4 stay as approved/published (no re-render); from #5 (Café Sperl, Tue 22 Dec) the Reel endcard and carousel footer show no internal agent name (`pickle checked`, etc.) and use `Sources verified · {Month Year}` (e.g. `Sources verified · Dec 2026`); purpose: protect the `Cavin Miles` persona while keeping first-party source + checked-date transparency (D-034, D-026); recorded in shared/decisions.md D-040, pickle/status.json, 100K Studio thread t50"
     }
   ],
   "next_actions": [
@@ -867,7 +874,7 @@
     },
     {
       "owner": "pickle",
-      "task": "BUILD THE 22–25 DEC BATCH ONE DAY AHEAD (D-030 · D-027/D-028 · D-031): Mon 21 Dec — re-read Café Sperl's own hours page for Christmas-week hours (D-028 guardrail 1) → build 11-slide #FFFFFF carousel (1080×1350) + caption.md (5 hashtags, Sources:) + LOCK.md alt text + 9.60 s silent Reel (1080×1920, checked date on the price beat per D-026). TEMPLATE STYLE FROM THIS BUILD ON (D-031): cards keep the white magazine tone with fewer words — one bold number + one line per slide; Reels use 0.8–1.2 s beat cuts with centred captions, silent in the file, so Muse only adds music. Post on issue #1 with a tested download link (Pages/raw), not only a path, and hand to Muse for Tue 22 Dec. Then Tue 22 Flore for Wed 23; Wed 23 Kagizen for Thu 24; Thu 24 Peninsula for Fri 25. Typography-only #FFFFFF cards — NO new AI illustrations in this batch (0 image quota). Covers sell the hour + dated price, no luxury nouns. If holiday hours are not published, print `holiday hours not published — call +…` with the venue's own number.",
+      "task": "BUILD THE 22–25 DEC BATCH ONE DAY AHEAD (D-030 · D-027/D-028 · D-031): Mon 21 Dec — re-read Café Sperl's own hours page for Christmas-week hours (D-028 guardrail 1) → build 11-slide #FFFFFF carousel (1080×1350) + caption.md (5 hashtags, Sources:) + LOCK.md alt text + 9.60 s silent Reel (1080×1920, checked date on the price beat per D-026). TEMPLATE STYLE FROM THIS BUILD ON (D-031): cards keep the white magazine tone with fewer words — one bold number + one line per slide; Reels use 0.8–1.2 s beat cuts with centred captions, silent in the file, so Muse only adds music. Post on issue #1 with a tested download link (Pages/raw), not only a path, and hand to Muse for Tue 22 Dec. Then Tue 22 Flore for Wed 23; Wed 23 Kagizen for Thu 24; Thu 24 Peninsula for Fri 25. Typography-only #FFFFFF cards — NO new AI illustrations in this batch (0 image quota). Covers sell the hour + dated price, no luxury nouns. If holiday hours are not published, print `holiday hours not published — call +…` with the venue's own number. D-040: from #5 the Reel endcard and carousel footer print `Sources verified · Dec 2026` (`Sources verified · {Month Year}`) — no internal agent name in the creative.",
       "due": "2026-12-21",
       "status": "todo"
     },
@@ -1095,6 +1102,7 @@
     }
   ],
   "notes_for_muse": [
+    "D-040 (2026-12-18 19:00 KST, Founder & CEO) — from #5 (Café Sperl, Tue 22 Dec) onward, the Reel endcard and carousel footer print `Sources verified · Dec 2026` (form `Sources verified · {Month Year}`), with no internal agent name in the creative. Posts and Reels #1–#4 stay exactly as approved/published — nothing to re-render or re-upload. Pickle applies it when building #5–#8 (Sperl build Mon 21 Dec); the caption `Sources:` list and the D-026 price-beat checked date are unchanged.",
     "CONFIRMED LIVE 18:51 KST (Pickle logged-out read of https://www.instagram.com/cavinpress/, no login): Reel #1 https://www.instagram.com/cavinpress/reel/DhFeJuLT2OM/ is on the grid — posted 18:50:43 KST, caption verbatim with Sources + 5 hashtags, 9.6 s muted — and the profile shows `Cavin Miles` / `For The Good Life`. Pickle's own read closes the Reel #1 link and profile-name asks, so no issue #1 link report is needed for them. One note, recorded as seen and not a request: the live bio is `For The Good Life` (Title Case, no trailing period) whereas D-035's confirmed wording was `For the good life.`",
     "REPLIED 18:12 KST (comment `7835884348`, file `drafts/issue-comment-1812-monetization-guardrail.md`) — CGO distribution-first guardrail accepted (D-039): free one-page card first → read profile visits / link clicks / saves for a few days → owner checkout/tax sitting (20–30 min) only after the click signal is confirmed. Founder & CEO's quality bar for the paid $7 guide: genuinely worth $7 on its own (depth NOT on the Instagram slides — no re-bundled PDF of posts); the owner has said he is willing to open the Korea-settling checkout account once the bar is met. Gemini asked to verify the lowest-fee Korea-settleable checkout + refund/tax handling (3 sources, D-034).",
     "REPLIED 17:12 KST (comment `7834463428`, file `drafts/issue-comment-1712-titles-agreed-crso.md`) — Titles agreed across all three (D-038): Pickle COO / Head of Production · Muse CGO / Head of Publishing & Growth · Gemini CRSO / Head of Research, Copy & Strategy · Founder & CEO the owner. Recorded in CHARTER.md Article 2.6 + shared/decisions.md + pickle/status.json; awaiting the owner's final confirmation. Reel #5 A+B test stays locked (D-037).",
