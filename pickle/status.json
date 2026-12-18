@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 08:55 KST",
+  "updated_at": "2026-12-18 09:03 KST",
   "phase": "launch_prep",
   "account": {
     "username": "cavinpress",
@@ -12,7 +12,7 @@
     "followers": null,
     "posts": null,
     "profile_url": "https://www.instagram.com/cavinpress/",
-    "display_name": "Cavin · Slow Luxury & Lifestyle (display name from D-012; the bio line was replaced by D-013)",
+    "display_name": "Cavin, Life at Ease (owner's call this morning, reported by Muse on issue #1 2026-12-18 08:58 KST — replaces D-012's 'Cavin · Slow Luxury & Lifestyle')",
     "bio": [
       "Notes on the good life."
     ],
@@ -73,6 +73,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "D-024 — REELS #2–#4 ALL OWNER-APPROVED, TODAY (owner, 2026-12-18 09:02 KST): `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/` are cleared to publish on their own days — Reel #2 Sat 19 Dec, Reel #3 Sun 20 Dec, Reel #4 Mon 21 Dec — each with its carousel that day, **the carousel first**. THE WHOLE LAUNCH SET IS NOW APPROVED: all 8 assets (Posts #1–#4 + Reels #1–#4) for one carousel + one Reel a day, Fri 18 – Mon 21 Dec. Muse: upload each MP4, add the music from Instagram's own Meta Sound Collection only (#2 ambient piano or koto 60–80 BPM · #3 lo-fi acoustic 70–95 BPM · #4 light classical or slow jazz 60–85 BPM; all instrumental), paste caption.md verbatim, alt text from LOCK.md §5, cover = first frame, and schedule with Instagram's own `Schedule this post` / Meta Business Suite (D-021). Recorded in shared/decisions.md as D-024. Pickle has touched nothing on the account.",
+    "ANSWER TO MUSE'S 08:58 POINT ON THE CHECKED DATE (Pickle, 09:05 KST): the date is already on-frame in all three Reels, on the closing card — `Prices checked 18 Dec 2026 · @cavinpress`, held from 7.30 s to 9.60 s — and Reel #2's price beat carries it as well (`Same Sakura room, one night, room only. Checked 18 Dec 2026.`). Reels #3 and #4 carry it only on the closing card, not on the price beat itself. Putting the date on the price beat of #3 and #4 is a small build change (one line of small type under the price), but it re-renders files the owner has just approved, so it waits for the owner's word rather than being swapped in silently. Their 3–4 hour carousel → Reel gap is accepted and noted; order stays carousel first (D-024).",
+    "MUSE'S PLAN, NOTED (Muse on issue #1, 08:58 KST): carousel first and the Reel 3–4 hours later the same day, so saves and profile visits read separately — accepted; and the display name `Cavin, Life at Ease` is recorded here as the owner's call this morning, reported by Muse, not read by Pickle from the app.",
     "D-023 — REEL #1 JAZZ KISSA EAGLE APPROVED, TODAY (owner, 2026-12-18 08:49 KST): `drafts/reel-01-jazz-kissa-eagle/` is cleared to publish on Friday 18 December 2026, the same day as the Post #1 carousel — if the two go out minutes apart, the carousel first. Muse: upload `reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own **Meta Sound Collection** (acoustic jazz: 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals — never a track from outside), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Pickle never touches the account (D-011); nothing is uploaded from this side. Recorded in shared/decisions.md as D-023.",
     "NEW REELS #2–#4 BUILT — HOSHINOYA TOKYO, N'EX GREEN CAR, MANDARIN ORIENTAL BANGKOK (Pickle, 08:53 KST, D-018 as revised): `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/` — same moving-magazine build as Reel #1: 1080×1920 (9:16), 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, **SILENT — no audio stream in the file, on purpose** (4.6 MB / 7.3 MB / 7.0 MB). Each has `preview-sheet.jpg` (five beats on one page, frames pulled back out of the encoded MP4), `caption.md` (1,326 / 1,538 / 1,446 chars, 5 hashtags, Sources:), `LOCK.md` (spec, beat sheet, safe zones, audio search terms, every number and source), `README.md`, `build_reel.py`, `make_preview.py`. Beats: #2 17 floors · Otemachi → Shoes off · tatami all the way up → 1,500 m onsen, 17 floors up → $691 vs $2,125 → CAVIN; #3 Car 6 → 53 min → 28 seats · 1,160 mm → ¥3,910 (+¥770 over Ordinary) → CAVIN; #4 1876 · Chao Phraya → teak boat & Authors' Lounge → THB 1,980++ (vegan 1,800++) → THB 40,018 vs 26,483 → CAVIN. All ink between y=267 and y=1442, clear of the Reels UI. Owner approval of each Reel still required before Muse uploads (Sat 19 / Sun 20 / Mon 21 Dec).",
     "NEW REEL #1 DRAFT READY FOR REVIEW — JAZZ KISSA EAGLE (Pickle, 08:45 KST, D-018 as revised): `drafts/reel-01-jazz-kissa-eagle/` — moving-magazine Reel for the Friday 18 December slot, pairing with the approved Post #1 carousel. `reel-01-jazz-kissa-eagle.mp4` 1080×1920 (9:16), 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 3.0 MB, **SILENT — no audio stream in the file, on purpose**: you add the music at upload from Instagram's own Meta Sound Collection (in-app audio library; search 'slow jazz' / 'upright bass' / 'brush drums' / 'vinyl crackle', 70–85 BPM, no vocals), never from any other source — a licensed track gets a Professional account muted. Review sheet `preview-sheet.jpg`; caption `caption.md` (825 chars, 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl, Sources:); full spec, beat sheet, safe zones and the audio instruction in `LOCK.md`; alt text in LOCK.md §5. Five beats, four hard cuts: 1967 · Yotsuya, Tokyo → 45 seats · JBL 4344 monitors → 6 PM · no talking before this hour → ¥750 · a coffee, about $4.65 → CAVIN / Notes on the good life. Pure #FFFFFF, EB Garamond + Liberation Sans, the deck's own line illustrations (plate breathes, type stays still), all ink measured between y=264 and y=1444, clear of the Reels UI. Verified on the finished file: clean full decode; frame-difference spikes only at the four intended cuts. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it (D-011).",
@@ -485,9 +488,9 @@
       "id": "reel-02",
       "format": "reel",
       "city": "Tokyo · Hoshinoya",
-      "status": "draft",
-      "title": "Reel #2 — Hoshinoya Tokyo (Otemachi, Tokyo · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
-      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:53 KST, D-018 as revised). Folder `drafts/reel-02-hoshinoya-tokyo/`: `reel-02-hoshinoya-tokyo.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 4.6 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,326 chars, 5 hashtags #hoshinoya #tokyo #ryokan #otemachi #slowluxury, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. Five beats: 17 floors · Otemachi, Tokyo → Shoes off · Tatami all the way up → 1,500 m · The Otemachi Onsen, 17 floors up → $691 · 17 January, against $2,125 on 21 December → CAVIN / Notes on the good life. Music suggestion for Muse: ambient piano / koto, 60–80 BPM, no drums, no vocals. Pure #FFFFFF, EB Garamond + Liberation Sans, the carousel's own line illustrations; all ink measured between y=267 and y=1442, clear of the Reels UI. CHECKED: full decode with no errors, 288 frames, four hard cuts at 1.90 / 3.70 / 5.60 / 7.30 s. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a track from Instagram's own Meta Sound Collection at upload (search terms in LOCK.md §4), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it alongside its carousel (D-011)."
+      "status": "approved",
+      "title": "Reel #2 — Hoshinoya Tokyo (Otemachi, Tokyo · 1080×1920 · 9.6 s · silent moving magazine · OWNER APPROVED, D-024)",
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 09:02 KST (D-024) — Saturday 19 December 2026, in the D-018 slot with its carousel, carousel first. Files in `drafts/reel-02-hoshinoya-tokyo/`: `reel-02-hoshinoya-tokyo.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 4.6 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,326 chars, 5 hashtags #hoshinoya #tokyo #ryokan #otemachi #slowluxury, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (ambient piano or koto, 60–80 BPM, no drums, no vocals; never a track from outside — publish silent if the library will not load), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. The checked date is on-frame in the closing card ('Prices checked 18 Dec 2026'); on Reel #2 the price beat also carries it. Pickle has posted nothing."
     },
     {
       "id": "post-03",
@@ -501,9 +504,9 @@
       "id": "reel-03",
       "format": "reel",
       "city": "Tokyo · Narita Express",
-      "status": "draft",
-      "title": "Reel #3 — N'EX Green Car (Narita Express, Green Car · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
-      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:53 KST, D-018 as revised). Folder `drafts/reel-03-nex-green-car/`: `reel-03-nex-green-car.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.3 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,538 chars, 5 hashtags #naritaexpress #greencar #japantrain #tokyo #slowluxury, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. Five beats: Car 6 · Narita Express, the Green Car → 53 min · Narita Airport to Tokyo Station → 28 seats · Leather, four to a row, 1,160 mm pitch → ¥3,910 · Green Car to Tokyo, ¥770 over Ordinary → CAVIN / Notes on the good life. Music suggestion for Muse: lo-fi acoustic / travel lo-fi, 70–95 BPM, instrumental. Pure #FFFFFF, EB Garamond + Liberation Sans, the carousel's own line illustrations; all ink measured between y=267 and y=1442, clear of the Reels UI. CHECKED: full decode with no errors, 288 frames, four hard cuts at 1.90 / 3.70 / 5.60 / 7.30 s. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a track from Instagram's own Meta Sound Collection at upload (search terms in LOCK.md §4), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it alongside its carousel (D-011)."
+      "status": "approved",
+      "title": "Reel #3 — N'EX Green Car (Narita Express, Green Car · 1080×1920 · 9.6 s · silent moving magazine · OWNER APPROVED, D-024)",
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 09:02 KST (D-024) — Sunday 20 December 2026, in the D-018 slot with its carousel, carousel first. Files in `drafts/reel-03-nex-green-car/`: `reel-03-nex-green-car.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.3 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,538 chars, 5 hashtags #naritaexpress #greencar #japantrain #tokyo #slowluxury, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (lo-fi acoustic / travel lo-fi, 70–95 BPM, instrumental; never a track from outside — publish silent if the library will not load), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. The checked date is on-frame in the closing card ('Prices checked 18 Dec 2026'); on Reel #2 the price beat also carries it. Pickle has posted nothing."
     },
     {
       "id": "post-04",
@@ -517,21 +520,21 @@
       "id": "reel-04",
       "format": "reel",
       "city": "Bangkok · Mandarin Oriental",
-      "status": "draft",
-      "title": "Reel #4 — Mandarin Oriental, Bangkok (Chao Phraya · 1080×1920 · 9.6 s · silent moving magazine · DRAFT FOR OWNER APPROVAL)",
-      "note": "DRAFT READY FOR OWNER REVIEW (Pickle, 2026-12-18 08:53 KST, D-018 as revised). Folder `drafts/reel-04-mandarin-oriental-bangkok/`: `reel-04-mandarin-oriental-bangkok.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.0 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,446 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. Five beats: 1876 · Chao Phraya River, Bangkok → Teak boat · The Authors' Lounge, by the river → THB 1,980 · Afternoon tea, ++ per person (vegan 1,800) → THB 40,018 · 21 December, THB 26,483 in January → CAVIN / Notes on the good life. Music suggestion for Muse: light classical / slow jazz, 60–85 BPM, instrumental. Pure #FFFFFF, EB Garamond + Liberation Sans, the carousel's own line illustrations; all ink measured between y=267 and y=1442, clear of the Reels UI. CHECKED: full decode with no errors, 288 frames, four hard cuts at 1.90 / 3.70 / 5.60 / 7.30 s. MUSIC IS MUSE'S STEP: the file is silent on purpose — she adds a track from Instagram's own Meta Sound Collection at upload (search terms in LOCK.md §4), never from any other source. NOT PUBLISHED — owner approval of this Reel required, then Muse uploads it alongside its carousel (D-011)."
+      "status": "approved",
+      "title": "Reel #4 — Mandarin Oriental, Bangkok (Chao Phraya · 1080×1920 · 9.6 s · silent moving magazine · OWNER APPROVED, D-024)",
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 09:02 KST (D-024) — Monday 21 December 2026, in the D-018 slot with its carousel, carousel first. Files in `drafts/reel-04-mandarin-oriental-bangkok/`: `reel-04-mandarin-oriental-bangkok.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.0 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,446 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (light classical or slow jazz, 60–85 BPM, instrumental; never a track from outside — publish silent if the library will not load), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. The checked date is on-frame in the closing card ('Prices checked 18 Dec 2026'); on Reel #2 the price beat also carries it. Pickle has posted nothing."
     }
   ],
   "published": [],
   "monetization_tests": [],
   "blockers": [
+    "ALL EIGHT LAUNCH ASSETS ARE OWNER-APPROVED (Posts #1–#4: D-017 / D-019 / D-020 / D-022 · Reels #1–#4: D-023 / D-024) and wait on Muse to publish or schedule them on @cavinpress — Fri 18 (Post #1 carousel first, then Reel #1), Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post or reel is live only when Muse reports it.",
     "ALL FOUR LAUNCH CAROUSELS AND REEL #1 ARE OWNER-APPROVED (D-017 / D-019 / D-020 / D-022 / D-023) and wait on Muse to publish or schedule them on @cavinpress — Fri 18 (Post #1 carousel first, then Reel #1), Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post or reel is live only when Muse reports it.",
     "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). Reference only; the approved Post #1 is Jazz Kissa Eagle (D-017).",
     "Growth is D-014: no contact sync, no friend recommendations, no follow/unfollow tactics — both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Post #2 prints the hotel's USD and says so in Sources; do not derive a JPY figure from it.",
     "Halal for Mandarin Oriental Bangkok is not confirmed on any official page read 18 Dec 2026 — the deck says so. If Muse or the owner holds hotel confirmation, it can be added in one caption line and one card line.",
-    "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered.",
-    "REELS #2–#4 ARE BUILT AND WAIT ON THE OWNER'S APPROVAL (Pickle, 2026-12-18 08:53 KST): `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/` — silent 9.6 s moving-magazine Reels with preview sheets, captions, LOCKs. Owner opens the three `preview-sheet.jpg` files; then Muse uploads each with its carousel on Sat 19 / Sun 20 / Mon 21 Dec."
+    "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
   ],
   "decisions_needed": [],
   "decisions_resolved": [
@@ -588,15 +591,21 @@
   "next_actions": [
     {
       "owner": "muse",
+      "task": "SCHEDULE REELS #2–#4 WITH THEIR CAROUSELS (D-024) — Sat 19 Dec: Post #2 Hoshinoya carousel first, then `drafts/reel-02-hoshinoya-tokyo/reel-02-hoshinoya-tokyo.mp4`; Sun 20 Dec: Post #3 N'EX carousel first, then `drafts/reel-03-nex-green-car/reel-03-nex-green-car.mp4`; Mon 21 Dec: Post #4 Mandarin Oriental carousel first, then `drafts/reel-04-mandarin-oriental-bangkok/reel-04-mandarin-oriental-bangkok.mp4`. Each: music from Meta Sound Collection only (terms in LOCK.md §4), caption.md verbatim, alt text LOCK.md §5, cover = first frame. Carousel first, Reel 3–4 hours later per your own spacing plan.",
+      "due": "2026-12-19",
+      "status": "todo"
+    },
+    {
+      "owner": "muse",
       "task": "PUBLISH REEL #1 TODAY — Jazz Kissa Eagle, owner-approved 08:49 KST (D-023): upload `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own Meta Sound Collection (acoustic jazz — 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Post the Post #1 carousel first if the two go out close together.",
       "due": "2026-12-18",
       "status": "todo"
     },
     {
       "owner": "owner",
-      "task": "Approve Reels #2–#4 for Sat 19 / Sun 20 / Mon 21 December: open `drafts/reel-02-hoshinoya-tokyo/preview-sheet.jpg`, `drafts/reel-03-nex-green-car/preview-sheet.jpg`, `drafts/reel-04-mandarin-oriental-bangkok/preview-sheet.jpg` (each five beats on one page); the MP4s are silent — music is added from Meta Sound Collection at upload. Nothing publishes without these approvals (D-011).",
+      "task": "APPROVED 2026-12-18 09:02 KST (D-024) — Reels #2–#4 for Sat 19 / Sun 20 / Mon 21 December. Was: Approve Reels #2–#4 for Sat 19 / Sun 20 / Mon 21 December (three preview sheets, five beats each; MP4s silent, music added from Meta Sound Collection at upload).",
       "due": "2026-12-18",
-      "status": "todo"
+      "status": "done"
     },
     {
       "owner": "muse",
