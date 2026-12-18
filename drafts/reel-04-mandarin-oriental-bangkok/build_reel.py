@@ -1,7 +1,20 @@
 #!/usr/bin/env python3
-"""Cavin · Reel 04 — Mandarin Oriental, Bangkok
+"""Cavin · Reel 04 — Mandarin Oriental, Bangkok  ·  v2 RE-CUT (price-first first frame)
 Moving-magazine Reel, 1080×1920 (9:16), 30 fps, 9.6 s, silent (music added by Muse from
 Meta Sound Collection), H.264 MP4.
+
+v2 (re-cut 2026-12-19 KST after Muse CGO comment `7851772112` and the locked first-frame rule
+`7840329652` / D-044; same build as Reel #2 v2): the price beat is now FIRST — 0.00–1.90 s,
+fully opaque from frame 0, two lines only:
+    Line 1  THB 26,483 (~$778)          verified price — hotel's own booking engine, Deluxe
+                                        Premier, 1 guest, 1 night, room only, 17 Jan 2027
+                                        (THB 26,482.50 all-in: 22,500 + 10 % + 7 %); USD
+                                        at ECB 17 Dec 2026 (THB 34.036)
+    Line 2  17 Jan · or THB 40,018 on 21 Dec  the cost-changing condition: the date; same room,
+                                        same plan on 21 Dec 2026 is THB 40,018 (34,000 +
+                                        10 % + 7 %), 51 % more
+No kicker, no sub-line on that beat. Then THE HOTEL → THE DOOR → THE TEA, and the closing card
+carries `SOURCES VERIFIED · DEC 2026` (D-040) with `Prices checked 18 Dec 2026`.
 
 Every word and figure on screen comes from drafts/post-04-mandarin-oriental-bangkok/ (D-016) and the
 research notes behind it (research/post-04-mandarin-oriental-bangkok-2026-12-18.md, checked 18 Dec 2026).
@@ -49,27 +62,30 @@ TEXT_TOP = 1096
 TEXT_BOTTOM = 1456
 
 # --- scene table (one dict per beat; replaced wholesale when this build is reused) ---
+# v2 RE-CUT (2026-12-19): the price beat is FIRST and is the only beat with a two-line,
+# no-kicker frame — Line 1 verified price, Line 2 the cost-changing condition (the date),
+# fully opaque from frame 0 and held through 1.5 s. `fadein` / `fadeout` optional per scene.
 SCENES = [
+    dict(kicker="", art="04-river-view-room.png",
+         lead=["THB 26,483 (~$778)"], tail="17 Jan · or THB 40,018 on 21 Dec",
+         sub="", dur=1.90, fadein=0.0, fadeout=0.20,
+         pan=(0.430, 0.500, 0.560, 0.500), zoom=(1.06, 1.12)),
     dict(kicker="THE HOTEL", art="01-hotel-facade.png",
          lead=["1876"], tail="Chao Phraya River, Bangkok",
-         sub="One hundred and fifty years. 331 rooms.", dur=1.90,
+         sub="One hundred and fifty years. 331 rooms.", dur=1.70,
          pan=(0.470, 0.500, 0.400, 0.515), zoom=(1.10, 1.00)),
     dict(kicker="THE DOOR", art="03-shuttle-boat.png",
          lead=["Teak boat"], tail="The Authors' Lounge, by the river",
-         sub="Free to ICONSIAM every 30 minutes.", dur=1.80,
+         sub="Free to ICONSIAM every 30 minutes.", dur=1.70,
          pan=(0.420, 0.500, 0.470, 0.505), zoom=(1.14, 1.04)),
     dict(kicker="THE TEA", art="02-authors-lounge.png",
          lead=["THB 1,980"], tail="Afternoon tea, ++ per person",
-         sub="Vegan set THB 1,800. Daily, noon to six.", dur=1.90,
+         sub="Vegan set THB 1,800. Daily, noon to six.", dur=1.70,
          pan=(0.500, 0.500, 0.440, 0.505), zoom=(1.06, 1.14)),
-    dict(kicker="WHAT IT COSTS", art="04-river-view-room.png",
-         lead=["THB 40,018"], tail="21 December — THB 26,483 in January",
-         sub="Same Deluxe Premier, one night: $1,176 against $778.", dur=1.70,
-         pan=(0.430, 0.500, 0.560, 0.500), zoom=(1.06, 1.12)),
     dict(kicker="", art=None,
-         lead=["Notes on", "the good life."], tail="", sub="", dur=2.30),
+         lead=["Notes on", "the good life."], tail="", sub="", dur=2.60),
 ]
-# --- end scene table ---# --- end scene table ---
+# --- end scene table ---
 
 FADE_IN = 0.34
 FADE_OUT = 0.22
@@ -149,11 +165,12 @@ def fit_size(lines, maxw, start, floor, style="Bold"):
 def fit_block(scene, maxw, avail):
     """Display size that fits both the column width and the height left for the type block."""
     sub_font = sans(23)
-    size = 152
+    kick = 30 + 22 if scene["kicker"] else 0
+    size = 152 if scene["kicker"] else 188     # two-line price beat: one big number, no label
     while True:
         tail = fit_size([scene["tail"]], maxw, 52, 36, style="Regular")
         sub_lines = wrap(scene["sub"], sub_font, maxw) if scene["sub"] else []
-        block = (30 + 22 + size * 1.02 * len(scene["lead"]) + 20 + tail * 1.2
+        block = (kick + size * 1.02 * len(scene["lead"]) + 20 + tail * 1.2
                  + (24 + 31 * len(sub_lines) if sub_lines else 0))
         wide = any(tw(ln, serif(size), 0) > maxw for ln in scene["lead"])
         if (not wide and block <= avail) or size <= 76:
@@ -228,10 +245,12 @@ def header(layer):
 def scene_text(scene, t_local, dur):
     """Text layer for a scene at local time t_local, with editorial fade in / fade out."""
     a = 1.0
-    if t_local < FADE_IN:
-        a = min(a, t_local / FADE_IN)
-    if dur - t_local < FADE_OUT:
-        a = min(a, max(0.0, (dur - t_local) / FADE_OUT))
+    fi = scene.get("fadein", FADE_IN)
+    fo = scene.get("fadeout", FADE_OUT)
+    if fi > 0 and t_local < fi:
+        a = min(a, t_local / fi)
+    if fo > 0 and dur - t_local < fo:
+        a = min(a, max(0.0, (dur - t_local) / fo))
     a = max(0.0, min(1.0, a))
     if a <= 0.001:
         return None
@@ -252,8 +271,9 @@ def scene_text(scene, t_local, dur):
         d.line([(W / 2 - 60, y), (W / 2 + 60, y)], fill=ACCENT, width=2)
         y += 50
         draw_line(d, (W / 2, y), "Illustrations, not a trip we took.", sans(23), MUTED, anchor="ma")
-        draw_line(d, (W / 2, y + 46), "Prices checked 18 Dec 2026 · @cavinpress", sans(20), MUTED,
-                  anchor="ma")
+        draw_line(d, (W / 2, y + 46), "Prices checked 18 Dec 2026", sans(20), MUTED, anchor="ma")
+        draw_line(d, (W / 2, y + 90), "SOURCES VERIFIED · DEC 2026", sans(20, True), INK,
+                  tracking=2.6, anchor="ma")
     else:
         maxw = W - 2 * M
         lead_size, tail_size, sub_lines, block = fit_block(scene, maxw, TEXT_BOTTOM - TEXT_TOP)
@@ -261,8 +281,9 @@ def scene_text(scene, t_local, dur):
 
         y = TEXT_TOP + max(0, (TEXT_BOTTOM - TEXT_TOP - block) / 2)
 
-        draw_line(d, (M, y), scene["kicker"].upper(), sans(15, True), ACCENT, tracking=3.0)
-        y += 30 + 22
+        if scene["kicker"]:
+            draw_line(d, (M, y), scene["kicker"].upper(), sans(15, True), ACCENT, tracking=3.0)
+            y += 30 + 22
         for ln in scene["lead"]:
             draw_line(d, (M, y), ln, serif(lead_size), INK)
             y += lead_size * 1.02

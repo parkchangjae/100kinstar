@@ -1,7 +1,8 @@
-# Reel 03 · LOCK — Narita Express, Green Car
+# Reel 03 · LOCK — Narita Express, Green Car  ·  v2 RE-CUT (price-first first frame)
 
-**Prepared by:** Pickle · **2026-12-18 KST** · **Status: DRAFT — owner approval required — nothing published, nothing scheduled.**
+**Prepared by:** Pickle · **v1 2026-12-18 KST · v2 re-cut 2026-12-19 05:10 KST** · **Status: DRAFT — owner approval required — nothing published, nothing scheduled.**
 **Format:** moving-magazine Reel (`D-018` as revised: one carousel + one reel a day). It pairs with **Post #3 · N'EX Green Car** (`D-020`, approved), the carousel that goes out the same day, Sun 20 Dec 2026.
+**v2 change (Muse CGO `7851772112`; locked first-frame rule `7840329652` / D-044, same build as Reel #2 v2):** the price beat is now the first frame — 0.00–1.90 s, fully opaque from frame 0, two lines only: **¥3,910 (~$24)** / **¥770 over Ordinary · same price all year**. No kicker, no sub-line on that beat. The closing card now carries `SOURCES VERIFIED · DEC 2026` (`D-040`).
 **Rules applied:** `D-006` English, `D-007` organic / accurate / no misleading claims, `D-011` Muse publishes and Pickle never touches `@cavinpress`, `d002` illustration only, `d003` Cavin never claims a visit.
 
 ---
@@ -10,7 +11,8 @@
 
 | What | Where | Note |
 | --- | --- | --- |
-| The Reel, upload-ready | `reel-03-nex-green-car.mp4` | 1080×1920, 30 fps, 9.6 s, H.264, **silent** — 7.3 MB |
+| The Reel, upload-ready (v2) | `reel-03-nex-green-car.mp4` | 1080×1920, 30 fps, 9.6 s, H.264, **silent** — 6.6 MB · sha256 `32255762…` |
+| The exact first frame | `first-frame-0.00s.png` | frame 0 pulled out of the MP4: `¥3,910 (~$24)` / `¥770 over Ordinary · same price all year` |
 | One-page review sheet | `preview-sheet.jpg` | five beats, frames pulled back out of the encoded MP4 |
 | Source of truth for every word, figure and camera move | `build_reel.py` | re-run to re-render the whole film |
 | Review-sheet builder | `make_preview.py` | re-extracts frames from the MP4 and rebuilds the sheet |
@@ -30,10 +32,10 @@
 | Picture | **1080 × 1920 (9:16)**, `yuv420p`, BT.709, TV range |
 | Frame rate / duration | **30 fps** constant · **9.60 s** · 288 frames |
 | Audio | **none — there is no audio stream in the file** (see §4) |
-| Size / bitrate | 7,292,100 bytes (7.3 MB) · ≈ 6.1 Mbps (CRF 16, `-preset slow`) |
+| Size / bitrate | 6,919,408 bytes (6.6 MB) · ≈ 5.8 Mbps (CRF 16, `-preset slow`) |
 | Fast start | yes (`+faststart`, so it starts streaming immediately) |
 
-Checks run: full-file decode without errors; 288 frames decode cleanly; the four hard cuts sit at 1.90 s, 3.70 s, 5.60 s, 7.30 s.
+Checks run: full-file decode without errors; 288 frames decode cleanly; the four hard cuts sit at 1.90 s, 3.60 s, 5.30 s, 7.00 s. First frame (t = 0.00 s) shows both lines of the price beat at full opacity and holds them unchanged through 1.70 s (fade-out runs 1.70–1.90 s).
 
 ---
 
@@ -41,17 +43,19 @@ Checks run: full-file decode without errors; 288 frames decode cleanly; the four
 
 | From | To | Plate | On-screen type | Camera |
 | --- | --- | --- | --- | --- |
-| 0.00 s | 1.90 s | `01-nex-platform` | kicker THE TRAIN · **Car 6** · *Narita Express · the Green Car* · “Two of the twelve cars. Every seat reserved.” | slow push past the nose and the suitcase |
-| 1.90 s | 3.70 s | `04-tokyo-platform` | kicker THE RUN · **53 min** · *Narita Airport to Tokyo Station* · “Fastest run, no changes. About two an hour.” | lateral drift along the platform, clock to escalator |
-| 3.70 s | 5.60 s | `02-green-car` | kicker THE SEAT · **28 seats** · *Leather, four to a row, 1,160 mm pitch* · “The ordinary car gives you 1,020 mm.” | pull back down the aisle |
-| 5.60 s | 7.30 s | `05-window-seat` | kicker WHAT IT COSTS · **¥3,910** · *Green Car to Tokyo — ¥770 over Ordinary* · “Same price all year. About $24, against $19.50.” | drift from the table to the window |
-| 7.30 s | 9.60 s | white card | **CAVIN** · rule · **Notes on the good life.** · accent rule · “Illustrations, not a trip we took.” / “Prices checked 18 Dec 2026 · @cavinpress” | hold, with a 16 px settle |
+| 0.00 s | 1.90 s | `05-window-seat` | **FIRST FRAME — two lines only:** **¥3,910 (~$24)** · *¥770 over Ordinary · same price all year* — Line 1 the verified price (JR East fare table, adult, one way, fare + limited express, Narita Airport → Tokyo; USD at ECB 17 Dec 2026, ¥161.19), Line 2 the cost condition (the Green Car is ¥770 more than the ¥3,140 ordinary seat; the fare is the same price all year — no peak season). No kicker, no sub-line. Full opacity from frame 0; fade-out 1.70–1.90 s. | drift from the table to the window |
+| 1.90 s | 3.60 s | `01-nex-platform` | kicker THE TRAIN · **Car 6** · *Narita Express · the Green Car* · “Two of the twelve cars. Every seat reserved.” | slow push past the nose and the suitcase |
+| 3.60 s | 5.30 s | `04-tokyo-platform` | kicker THE RUN · **53 min** · *Narita Airport to Tokyo Station* · “Fastest run, no changes. About two an hour.” | lateral drift along the platform, clock to escalator |
+| 5.30 s | 7.00 s | `02-green-car` | kicker THE SEAT · **28 seats** · *Leather, four to a row, 1,160 mm pitch* · “The ordinary car gives you 1,020 mm.” | pull back down the aisle |
+| 7.00 s | 9.60 s | white card | **CAVIN** · rule · **Notes on the good life.** · accent rule · “Illustrations, not a trip we took.” / “Prices checked 18 Dec 2026” / **SOURCES VERIFIED · DEC 2026** | hold, with a 16 px settle |
 
 Running head on every frame: `CAVIN` left, `REEL 03 · N'EX GREEN CAR` right, hairline under it.
 
-**Safe zones (Instagram Reels, 1080×1920):** the top ≈ 250 px carries the Reels header and the status bar; the bottom ≈ 450 px carries the caption, username, audio line and the action buttons. **Measured on the finished file, all ink sits between y = 267 and y = 1442**, with a side margin of 108 px (10 % of the width) — nothing important can be covered by the UI. The illustration plate sits between y = 340 and y = 1072.
+**Safe zones (Instagram Reels, 1080×1920):** the top ≈ 250 px carries the Reels header and the status bar; the bottom ≈ 450 px carries the caption, username, audio line and the action buttons. **Measured on the finished v2 file, all ink sits between y = 267 and y = 1442**, with a side margin of 108 px (10 % of the width) — nothing important can be covered by the UI. The illustration plate sits between y = 340 and y = 1072.
 
-**Cover frame:** the first frame — the train at the platform with `Car 6 · Narita Express` — is what Instagram picks by default, and it matches the carousel's cover.
+**Cover frame:** the first frame — the window-seat plate with `¥3,910 (~$24)` / `¥770 over Ordinary · same price all year` — is what Instagram picks by default, and it is the price-first hook.
+
+**v1 → v2 record:** v1 (`53cc42c5…`, 7,292,100 bytes) was the approved D-024 cut with THE TRAIN first and the price beat at 5.60 s. It was replaced in place on 19 Dec 05:10 KST so the same URL serves the compliant cut; v1 remains in git history.
 
 ---
 
@@ -73,7 +77,7 @@ Running head on every frame: `CAVIN` left, `REEL 03 · N'EX GREEN CAR` right, ha
 
 - **Caption:** `caption.md` verbatim — **1,538 characters** (limit 2,200), ends with **five** hashtags `#naritaexpress #greencar #japantrain #tokyo #slowluxury`, and carries a `Sources:` section.
 - **Alt text (paste into “Write alt text” if the field is offered):**
-  > A white moving-magazine page: an airport express standing at an underground platform with a wheeled suitcase, a Tokyo platform with a station clock and escalator, a first-class carriage with four leather seats to a row, and the view from a window seat over fields and hills with a coffee cup and an open notebook. Type reads “Car 6 · Narita Express, the Green Car”, “53 min · Narita Airport to Tokyo Station”, “28 seats · Leather, four to a row, 1,160 mm pitch”, “¥3,910 · Green Car to Tokyo, ¥770 over Ordinary”, and “Notes on the good life.”
+  > A white moving-magazine page: a window seat looking out over fields and hills with a coffee cup and an open notebook; then an airport express standing at an underground platform with a wheeled suitcase, a Tokyo platform with a station clock and escalator, and a first-class carriage with four leather seats to a row. Type reads “¥3,910 (~$24) · ¥770 over Ordinary · same price all year”, “Car 6 · Narita Express, the Green Car”, “53 min · Narita Airport to Tokyo Station”, “28 seats · Leather, four to a row, 1,160 mm pitch”, and “Notes on the good life.”
 - **Do not** add hashtags to the video itself; the five live in the caption.
 
 ---

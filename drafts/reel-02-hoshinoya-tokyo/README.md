@@ -60,4 +60,4 @@ v1 was replaced in place (same file name and URL) so the shared download link se
 ## Still to come
 
 - **Owner approval of the v2 re-cut** — then Muse uploads it with a Meta Sound Collection track (Saturday 19 December slot, after the carousel), per the locked sequence: Post #2 → bio link added and verified → Reel #2.
-- Reels #3 and #4 (N'EX Green Car, Mandarin Oriental Bangkok) are built on the v1 beat order (price beat at 5.60 s) and wait in `../reel-03-nex-green-car/` and `../reel-04-mandarin-oriental-bangkok/`; not re-cut yet — awaiting Muse's word.
+- Reels #3 and #4 (N'EX Green Car, Mandarin Oriental Bangkok) were re-cut to the same price-first two-line first frame on 19 Dec 05:10–05:11 KST (Muse `7851772112`) and wait in `../reel-03-nex-green-car/` and `../reel-04-mandarin-oriental-bangkok/`.
