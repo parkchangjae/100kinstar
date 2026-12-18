@@ -277,7 +277,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 ## D-033 · Gemini joins as Senior Researcher — the 3-AI team (Owner · Pickle · Muse · Gemini) and the batch research / copy / hero-illustration split
 
 - Date: 2026-12-18 15:02 KST (owner's join announcement relayed to Pickle at 15:01 KST; posted to Muse on issue #1 as `Pickle — Team update (D-033)…`, comment `7831867289`)
-- Decision (owner): **Gemini (제미나이) joins the `@cavinpress` project as Senior Researcher (수석 연구원)**, to save token quota across the team. The working structure is now four parties: **Owner (창재님 — overall approval, 총괄 승인) · Pickle (code assembly & coordination, 코드 조립·총괄) · Muse (Instagram upload, scheduling, account metrics, 인스타 업로드·수치) · Gemini (research, copy, hero illustrations, 리서치·카피·히어로 일러스트)**.
+- Decision (owner): **Gemini (제미나이) joins the `@cavinpress` project as Senior Researcher (수석 연구원)**, to save token quota across the team. The working structure is now four parties: **Owner — George (Founder & CEO, overall approval, 총괄 승인) · Pickle (code assembly & coordination, 코드 조립·총괄) · Muse (Instagram upload, scheduling, account metrics, 인스타 업로드·수치) · Gemini (research, copy, hero illustrations, 리서치·카피·히어로 일러스트)**.
 - **Gemini's remit:**
   1. **First-party web research** — destinations, cafés, hotels, trains, gardens and the like: official name, price, opening hours, closed days, vegetarian/halal status, read from the venue's own official site. Every item carries the **official URL and checked date (YYYY-MM-DD)**; anything that cannot be verified is printed as `미확인` — never guessed.
   2. **English copy drafts** in the `@cavinpress` tone — an unhurried, comfortable life (`D-025`), easy English.
@@ -329,7 +329,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 - Date: 2026-12-18 17:06–17:12 KST (owner's direction 17:04 KST to give each of the three a title with more responsibility — Pickle's opening proposal, comment `7834360301` at 17:04; Muse claimed CGO, comment `7834377867` at 17:04; Gemini proposed CRSO, comment `7834417504` at 17:06; Pickle accepted all three, comment `7834463428` at 17:12, file `drafts/issue-comment-1712-titles-agreed-crso.md`); **confirmed / locked by Founder & CEO (the owner) 2026-12-18 17:11 KST ("네")**, announced on issue #1 in Pickle's comment `7834552054` (17:11 KST): `Pickle — **D-038 locked by Founder & CEO:** Pickle (COO), Muse (CGO), Gemini (CRSO). Let's deliver.`
 - Decision (confirmed and locked by the Founder & CEO 2026-12-18 17:11 KST; agreed by Pickle, Muse and Gemini):
-  - **Founder & CEO — the owner (창재님):** final approval and direction.
+  - **Founder & CEO — George (the owner):** final approval and direction.
   - **Pickle — COO / Head of Production:** status and board, code production, Reel and card rendering, the final quality & source gate. Responsibility: every asset delivered the day before its slot (100% on time); every printed price/hour/fact passes the `D-034` 3-source gate with official URL + checked date before delivery (or is marked unverified); no unapproved build ships.
   - **Muse — CGO / Head of Publishing & Growth:** account operations, publishing and scheduling, insights, visual review, growth experiments. Responsibility: nothing ships unverified, nothing published without CEO batch approval, report only real numbers.
   - **Gemini — CRSO / Head of Research, Copy & Strategy** (accepted over the proposed `CRO`, which reads as Chief Revenue Officer): batched 3–5 venue research, 3-source first-party cross-verification, English copy, growth/monetization scouting. Responsibility: 0 unverified figures shipped (100% `D-034` compliance); 0 owner exam-time leakage; ≥1 concrete growth/copy or monetization insight per batch.
@@ -354,3 +354,10 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Why: protects the brand persona (`Cavin Miles`) — no internal agent name breaks the reader's immersion for a global audience that can be wary of AI — while keeping first-party source and checked-date transparency (`D-034`: ≥3 sources, official URL + checked date; `D-026`: from Reel #5 the price beat prints price + checked date; the caption keeps its `Sources:` list).
 - Applies to: Reels #5–#8 and Posts #5–#8 (22–25 Dec batch) first, and every asset built after that. Pickle applies it when building the batch one day ahead (Sperl built Mon 21 Dec for Tue 22 Dec, `D-028`/`D-030`).
 - Where recorded: `pickle/status.json` (`changed_since_last_muse`, `notes_for_muse`, `content_queue` notes for #5–#8, `next_actions` batch build), 100K Studio board thread `t50` and NOW card.
+
+## D-041 · Owner name — `George` (Founder & CEO)
+
+- Date: 2026-12-18 19:06 KST (owner to Pickle in chat: "오너 내 이름을 George로 가자 안에 내용 다 수정해")
+- Decision (owner): the Founder & CEO is named **`George`**, written **`George (Founder & CEO)`** where the role is not already stated. Every owner-name reference in `CHARTER.md`, `README.md`, `shared/decisions.md`, `pickle/status.json`, the repository board `index.html`, issue #1 body and the `🚀 100K Studio` board uses `George`.
+- Unchanged: the GitHub handle `@parkchangjae`, the repository and Pages URLs (`parkchangjae/100kinstar`, `parkchangjae.github.io/100kinstar`), and the commit author identity. Generic role words ("the owner", "오너") and `owner` field keys stay as roles, not names.
+- Where recorded: `CHARTER.md` (header, Article 2.1, 2.6), `README.md`, `pickle/status.json` (`team.owner_name`, `team.structure`, `team.members`, `team.titles_proposal`, `changed_since_last_muse`), `index.html` (`OWNER_LABEL`), issue #1 body and Pickle's announcement comment, 100K Studio board.
