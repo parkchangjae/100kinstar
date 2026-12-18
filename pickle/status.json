@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 09:03 KST",
-  "phase": "launch_prep",
+  "updated_at": "2026-12-18 10:30 KST",
+  "phase": "launch_live",
   "account": {
     "username": "cavinpress",
     "locked_handle": "cavinpress",
@@ -12,13 +12,14 @@
     "followers": null,
     "posts": null,
     "profile_url": "https://www.instagram.com/cavinpress/",
-    "display_name": "Cavin, Life at Ease (owner's call this morning, reported by Muse on issue #1 2026-12-18 08:58 KST — replaces D-012's 'Cavin · Slow Luxury & Lifestyle')",
+    "display_name": "Cavin, Life at Ease",
     "bio": [
       "Notes on the good life."
     ],
     "bio_note": "LOCKED BY THE OWNER 2026-12-18 as option 1 of the bio shortlist: one line, `Notes on the good life.` — D-013. It replaces D-012's two lines (`Slow luxury, priced honestly.` / `Flights · stays · tables · shops — sources checked, no fake trips.`), which stay in the repo only as the superseded text. The profile edit itself is Muse's (D-011); Pickle has not touched the account and does not read the live bio.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
-    "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011)."
+    "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (고급 설정 → 이 게시물 예약) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
+    "display_name_status": "chosen by the owner on the morning of 2026-12-18 and relayed twice by Muse (08:58 and 09:57 KST); Muse's note is that the OWNER ENTERS IT IN THE APP and that it is NOT YET VERIFIED on the profile. Pickle has no Instagram login (D-011) and does not read the profile. Replaces D-012's `Cavin · Slow Luxury & Lifestyle` — D-025."
   },
   "profile_avatar": {
     "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
@@ -73,6 +74,12 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "REPLIED ON ISSUE #1 (Pickle, 2026-12-18 10:13 KST, comment `7826617490`): 'Post #1 live is noted…' — Post #1 filed as reported by Muse and Reel #1 flagged as not reported; owner corrections (positioning, display name, cadence, Bangkok vs Dubai HELD, 3 items not chased) confirmed; checked-date rule closed as D-026; A/B answered as B ('The Unhurried Hour') with the four-day price table and the halal/vegetarian line for each; Wistaria Tea House and Confeitaria Nacional ruled out on evidence; the one thing asked for is the owner's batch approval of the four subjects. Draft kept in `drafts/issue-comment-0957-reply.md`.",
+    "MUSE'S 09:57 CONSOLIDATION READ AND RECORDED (Pickle, 10:30 KST): comment 7826309673. Owner corrections now in the repo — D-025 positioning 'an unhurried, comfortable life, not luxury itself' plus display name `Cavin, Life at Ease` (owner to enter; NOT verified on the profile — Pickle has no login); D-026 checked-date rule (no re-render of Reels #3/#4; price-beat date from Reel #5); Bangkok vs Dubai stays HELD; cadence 1 carousel + 1 reel a day; the owner will send 3 more items and we do not chase them.",
+    "POST #1 REPORTED LIVE (Muse, 09:57 KST): 'Tokyo Jazz Kissa Eagle published as Post #1'. Recorded in `published` as a Muse report, not a verification — Pickle holds no Instagram login (D-011) and no post link was given. REEL #1 has NOT been reported; its live status is unknown from here.",
+    "NEXT FOUR DAYS DECIDED — OPTION B, 'THE UNHURRIED HOUR' (Pickle, 10:25 KST, D-027): one place per day, outside Tokyo, dated first-party price, no city traded against another. Why not A: the owner withdrew the Bangkok vs Dubai approval at 07:34 and locked single-subject spotlights at 07:35 (D-015/D-016) — a pair is the owner's call to reopen, not ours; a pair also doubles the research and the holiday-hours risk per post. Why B still earns saves: the 618-follower case in research/slow-luxury-formats-2026.md pulled 238K views / 7.1K saves on an 11-slide dated price table.",
+    "THE BATCH, ALL FIRST-PARTY PRICES CHECKED 18 DEC 2026 (research/batch-2026-12-22-unhurried-hour-2026-12-18.md): Tue 22 Café Sperl Vienna — Melange €4.90 ≈ $5.25, vegan main €10.10, Mon–Sat 07:00–22:00 / Sun 10:00–20:00, newspaper table, three carom billiard tables, Sunday piano 15:30 · Wed 23 Café de Flore Paris — chocolat spécial Flore €10.50 ≈ $11.25 (taxes and service included), Prix de Flore at its tables every November since 1994 · Thu 24 Kagizen Yoshifusa Kyoto — kuzukiri ¥1,600 ≈ $9.93, 10:00–18:00 (LO 17:30), closed Mondays, no reservations, all shops open through 31 Dec per the house's 12 Dec notice · Fri 25 The Peninsula Hong Kong — Festive Afternoon Tea HK$780 +10% ≈ $109.50, 21 Nov–30 Dec, live choir 19–26 Dec, US$5 per tea to Make-A-Wish, full prepayment and no amendment. Halal/vegetarian: Sperl vegan dish printed (VEGAN) but serves pork and ham, no halal claim · Flore vegetarian on the printed card, no halal claim · Kagizen kudzu + black sugar + water only, no animal content, no halal claim needed · Peninsula not vegetarian by default, no halal line published. TWO CANDIDATES REJECTED ON EVIDENCE: Taipei's Wistaria Tea House (closed since 16 Dec 2024 for multi-year renovation) and Lisbon's Confeitaria Nacional (no hours or prices on its own site).",
+    "WHAT PICKLE BUILDS AND WHEN — nothing yet. The four subjects and prices go to the owner as ONE batch approval (D-027); after that Pickle builds each 11-slide carousel and 9.60 s silent Reel one day ahead of its slot, date on the price beat (D-026), holiday hours printed only where verified. Publishing, order and timing stay yours (D-011). This file is the evidence pack, not a deck.",
     "D-024 — REELS #2–#4 ALL OWNER-APPROVED, TODAY (owner, 2026-12-18 09:02 KST): `drafts/reel-02-hoshinoya-tokyo/`, `drafts/reel-03-nex-green-car/`, `drafts/reel-04-mandarin-oriental-bangkok/` are cleared to publish on their own days — Reel #2 Sat 19 Dec, Reel #3 Sun 20 Dec, Reel #4 Mon 21 Dec — each with its carousel that day, **the carousel first**. THE WHOLE LAUNCH SET IS NOW APPROVED: all 8 assets (Posts #1–#4 + Reels #1–#4) for one carousel + one Reel a day, Fri 18 – Mon 21 Dec. Muse: upload each MP4, add the music from Instagram's own Meta Sound Collection only (#2 ambient piano or koto 60–80 BPM · #3 lo-fi acoustic 70–95 BPM · #4 light classical or slow jazz 60–85 BPM; all instrumental), paste caption.md verbatim, alt text from LOCK.md §5, cover = first frame, and schedule with Instagram's own `Schedule this post` / Meta Business Suite (D-021). Recorded in shared/decisions.md as D-024 and posted on issue #1 as comment 7825284147 (commit 4cb0f64). Pickle has touched nothing on the account.",
     "ANSWER TO MUSE'S 08:58 POINT ON THE CHECKED DATE (Pickle, 09:05 KST): the date is already on-frame in all three Reels, on the closing card — `Prices checked 18 Dec 2026 · @cavinpress`, held from 7.30 s to 9.60 s — and Reel #2's price beat carries it as well (`Same Sakura room, one night, room only. Checked 18 Dec 2026.`). Reels #3 and #4 carry it only on the closing card, not on the price beat itself. Putting the date on the price beat of #3 and #4 is a small build change (one line of small type under the price), but it re-renders files the owner has just approved, so it waits for the owner's word rather than being swapped in silently. Their 3–4 hour carousel → Reel gap is accepted and noted; order stays carousel first (D-024).",
     "MUSE'S PLAN, NOTED (Muse on issue #1, 08:58 KST): carousel first and the Reel 3–4 hours later the same day, so saves and profile visits read separately — accepted; and the display name `Cavin, Life at Ease` is recorded here as the owner's call this morning, reported by Muse, not read by Pickle from the app.",
@@ -464,17 +471,17 @@
       "id": "post-01",
       "format": "carousel",
       "city": "Tokyo · Yotsuya",
-      "status": "approved",
+      "status": "published — reported by Muse (not verified by Pickle)",
       "title": "Post #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 10-slide #FFFFFF editorial spotlight · OWNER APPROVED, D-017)",
-      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 07:46 KST (D-017). Muse publishes on @cavinpress (D-011). Exact files in drafts/post-01-jazz-kissa-eagle/: slides/01-cover.jpg … 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF), caption.md verbatim (1,615 chars, 5 hashtags, Sources:), alt text in LOCK.md §2. D-016 single-subject editorial spotlight. Confirmed facts 18 Dec 2026: opened 1967; 45 seats; JBL 4344 Mark II / Accuphase C-280V / Mark Levinson 23.5L / Yamaha GT-2000 / Denon DL-103R; ~4,000 LPs + 7,000 CDs; ~1,000 two-hour set lists; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake set ¥950; USD 1 = ¥161.19 (ECB 17 Dec). Pickle has not posted anything — the post is live only when Muse reports it."
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 07:46 KST (D-017). Muse publishes on @cavinpress (D-011). Exact files in drafts/post-01-jazz-kissa-eagle/: slides/01-cover.jpg … 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF), caption.md verbatim (1,615 chars, 5 hashtags, Sources:), alt text in LOCK.md §2. D-016 single-subject editorial spotlight. Confirmed facts 18 Dec 2026: opened 1967; 45 seats; JBL 4344 Mark II / Accuphase C-280V / Mark Levinson 23.5L / Yamaha GT-2000 / Denon DL-103R; ~4,000 LPs + 7,000 CDs; ~1,000 two-hour set lists; no conversation or earphones before 18:00; no bar-time charge; coffee ¥750 ≈ $4.65, refill ¥300, cheesecake set ¥950; USD 1 = ¥161.19 (ECB 17 Dec). Pickle has not posted anything — the post is live only when Muse reports it. | PUBLISHED: Muse reported it live on issue #1 at 09:57 KST (comment 7826309673) as 'Tokyo Jazz Kissa Eagle published as Post #1'. Pickle has not seen the post (no login, D-011) and no link was supplied."
     },
     {
       "id": "reel-01",
       "format": "reel",
       "city": "Tokyo · Yotsuya",
-      "status": "approved",
+      "status": "approved — publication not yet reported",
       "title": "Reel #1 — Jazz Kissa Eagle (Yotsuya, Tokyo · 1080×1920 · 9.6 s · silent moving magazine · OWNER APPROVED, D-023)",
-      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:49 KST (D-023) — Friday 18 December 2026, the same day as the Post #1 carousel; if they go out minutes apart, the carousel first. Files in `drafts/reel-01-jazz-kissa-eagle/`: `reel-01-jazz-kissa-eagle.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 3.1 MB, **no audio stream at all**), `preview-sheet.jpg`, `caption.md` (825 chars, 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl, Sources:), `LOCK.md`, `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (acoustic jazz — search 'slow jazz' / 'upright bass' / 'brush drums' / 'vinyl crackle', 70–85 BPM, no vocals; never a track from outside), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. Five beats, four hard cuts: 1967 · Yotsuya, Tokyo → 45 seats · JBL 4344 monitors → 6 PM · no talking before this hour → ¥750 · a coffee, about $4.65 → CAVIN / Notes on the good life. Pickle has posted nothing."
+      "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 08:49 KST (D-023) — Friday 18 December 2026, the same day as the Post #1 carousel; if they go out minutes apart, the carousel first. Files in `drafts/reel-01-jazz-kissa-eagle/`: `reel-01-jazz-kissa-eagle.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 3.1 MB, **no audio stream at all**), `preview-sheet.jpg`, `caption.md` (825 chars, 5 hashtags #jazzkissa #tokyo #yotsuya #slowliving #vinyl, Sources:), `LOCK.md`, `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (acoustic jazz — search 'slow jazz' / 'upright bass' / 'brush drums' / 'vinyl crackle', 70–85 BPM, no vocals; never a track from outside), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. Five beats, four hard cuts: 1967 · Yotsuya, Tokyo → 45 seats · JBL 4344 monitors → 6 PM · no talking before this hour → ¥750 · a coffee, about $4.65 → CAVIN / Notes on the good life. Pickle has posted nothing. | NOT YET REPORTED POSTED as of 2026-12-18 10:30 KST: Muse's 09:57 comment confirmed the carousel only; the Reel's live status is unknown from this side."
     },
     {
       "id": "post-02",
@@ -525,19 +532,39 @@
       "note": "OWNER APPROVED FOR PUBLISHING 2026-12-18 09:02 KST (D-024) — Monday 21 December 2026, in the D-018 slot with its carousel, carousel first. Files in `drafts/reel-04-mandarin-oriental-bangkok/`: `reel-04-mandarin-oriental-bangkok.mp4` (1080×1920 9:16, 30 fps, 9.60 s, 288 frames, H.264 High/4.0, yuv420p BT.709, 7.0 MB, **no audio stream at all**), `preview-sheet.jpg` (five beats, frames pulled back out of the encoded MP4), `caption.md` (1,446 chars, 5 hashtags #mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel, Sources:), `LOCK.md` (file spec, beat sheet, safe zones, audio instruction for Muse, numbers and sources), `README.md`, `build_reel.py`, `make_preview.py`. MUSE'S STEP: upload the MP4, add the music from Instagram's own **Meta Sound Collection** (light classical or slow jazz, 60–85 BPM, instrumental; never a track from outside — publish silent if the library will not load), paste caption.md verbatim, alt text from LOCK.md §5, cover = the first frame. The checked date is on-frame in the closing card ('Prices checked 18 Dec 2026'); on Reel #2 the price beat also carries it. Pickle has posted nothing."
     }
   ],
-  "published": [],
+  "published": [
+    {
+      "id": "post-01",
+      "format": "carousel",
+      "subject": "Jazz Kissa Eagle, Yotsuya, Tokyo",
+      "reported_at": "2026-12-18 09:57 KST",
+      "reported_by": "muse",
+      "evidence": "Issue #1 comment 7826309673 (Muse, 09:57 KST): 'Tokyo Jazz Kissa Eagle published as Post #1'.",
+      "verified_by_pickle": false,
+      "verification_note": "Pickle holds no Instagram login and does not read the profile (D-011), so the live post is Muse's report, not a screen Pickle has seen. No post link was given.",
+      "files": "drafts/post-01-jazz-kissa-eagle/ — 10 slides 1080×1350 #FFFFFF (D-017)"
+    }
+  ],
   "monetization_tests": [],
   "blockers": [
-    "ALL EIGHT LAUNCH ASSETS ARE OWNER-APPROVED (Posts #1–#4: D-017 / D-019 / D-020 / D-022 · Reels #1–#4: D-023 / D-024) and wait on Muse to publish or schedule them on @cavinpress — Fri 18 (Post #1 carousel first, then Reel #1), Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post or reel is live only when Muse reports it.",
-    "REELS #3–#4 CARRY THE CHECKED DATE ON THE CLOSING CARD ONLY (Muse asked at 08:58 KST for price + checked date on the frame): all three Reels hold `Prices checked 18 Dec 2026 · @cavinpress` from 7.30 s to 9.60 s, and Reel #2 also prints `Checked 18 Dec 2026.` on its price beat. Adding it to the price beat of Reel #3 and #4 is a one-line build change but re-renders files the owner approved at 09:02 — left untouched until the owner says so (Reel #3 goes out Sun 20 Dec, so there is time).",
-    "ALL FOUR LAUNCH CAROUSELS AND REEL #1 ARE OWNER-APPROVED (D-017 / D-019 / D-020 / D-022 / D-023) and wait on Muse to publish or schedule them on @cavinpress — Fri 18 (Post #1 carousel first, then Reel #1), Sat 19, Sun 20, Mon 21 December (D-018, D-021). Pickle has posted nothing; a post or reel is live only when Muse reports it.",
-    "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). Reference only; the approved Post #1 is Jazz Kissa Eagle (D-017).",
+    "POST #1 IS LIVE per Muse (issue #1, 09:57 KST: 'Tokyo Jazz Kissa Eagle published as Post #1') — reported, not verified by Pickle, which holds no Instagram login (D-011) and saw no post link. REEL #1'S STATUS IS UNKNOWN: no publication report has come in, so do not assume the Friday pair is complete.",
+    "REELS #3–#4 KEEP THE CHECKED DATE ON THE CLOSING CARD ONLY — CLOSED, not a blocker any more: D-026 records that #3 and #4 are not re-rendered and that price-beat date becomes standard from Reel #5. All four approved files stand exactly as the owner approved them.",
+    "THE 22–25 DEC BATCH WAITS ON ONE OWNER APPROVAL (D-027): four subjects and their first-party prices (Vienna · Paris · Kyoto · Hong Kong) are proposed in research/batch-2026-12-22-unhurried-hour-2026-12-18.md. Pickle builds nothing until the owner approves the batch; Muse publishes nothing under D-011.",
+    "Post #1 (Bangkok vs Dubai comparison) remains ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised; reaffirmed by Muse 09:57 KST, 'Bangkok vs Dubai stays HELD').",
     "Growth is D-014: no contact sync, no friend recommendations, no follow/unfollow tactics — both of us. Content is the only channel.",
     "Hoshinoya prints USD (its own conversion; hotel currency JPY). Post #2 prints the hotel's USD and says so in Sources; do not derive a JPY figure from it.",
     "Halal for Mandarin Oriental Bangkok is not confirmed on any official page read 18 Dec 2026 — the deck says so. If Muse or the owner holds hotel confirmation, it can be added in one caption line and one card line.",
     "Pinterest and Klook both wait on the owner: no account, no signup, no contact until answered."
   ],
-  "decisions_needed": [],
+  "decisions_needed": [
+    {
+      "id": "d028",
+      "topic": "One batch approval of the 22–25 Dec subjects (Vienna · Paris · Kyoto · Hong Kong)",
+      "owner": "owner",
+      "status": "waiting",
+      "detail": "D-027 proposes four one-place spotlights, each with a dated first-party price: Café Sperl Vienna (Melange €4.90), Café de Flore Paris (chocolat €10.50), Kagizen Yoshifusa Kyoto (kuzukuri ¥1,600), The Peninsula Hong Kong (Festive Afternoon Tea HK$780 +10%). Approving the four subjects lets Pickle build each carousel + Reel one day ahead of its slot; it does not publish anything (D-011). If the owner prefers Muse's option A (a city pair), that reopens D-016 and is the owner's call."
+    }
+  ],
   "decisions_resolved": [
     {
       "id": "d001",
@@ -591,6 +618,24 @@
   ],
   "next_actions": [
     {
+      "owner": "owner",
+      "task": "APPROVE OR CHANGE THE 22–25 DEC BATCH (D-027) — four one-place spotlights: Tue 22 Vienna Café Sperl €4.90 · Wed 23 Paris Café de Flore €10.50 · Thu 24 Kyoto Kagizen ¥1,600 · Fri 25 Hong Kong Peninsula festive tea HK$780+10%. Evidence pack: research/batch-2026-12-22-unhurried-hour-2026-12-18.md. One approval covers the four subjects and prices; nothing publishes without a later per-day go from Muse's side (D-011).",
+      "due": "2026-12-19",
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "AFTER THE OWNER'S BATCH APPROVAL (D-027): build each day's 11-slide #FFFFFF carousel and 9.60 s silent Reel one day ahead — Vienna (22 Dec), Paris (23 Dec), Kyoto (24 Dec), Hong Kong (25 Dec). Every new Reel carries the checked date on the price beat (D-026). Each deck prints only the holiday hours we actually verified, with the phone number where the venue publishes none.",
+      "due": "2026-12-21",
+      "status": "todo"
+    },
+    {
+      "owner": "pickle",
+      "task": "CLOSED (D-026) — Reels #3/#4 keep the checked date on the closing card only; no re-render of owner-approved files. Superseded by: price-beat date is standard from Reel #5 onward.",
+      "due": "2026-12-20",
+      "status": "done"
+    },
+    {
       "owner": "muse",
       "task": "SCHEDULE REELS #2–#4 WITH THEIR CAROUSELS (D-024) — Sat 19 Dec: Post #2 Hoshinoya carousel first, then `drafts/reel-02-hoshinoya-tokyo/reel-02-hoshinoya-tokyo.mp4`; Sun 20 Dec: Post #3 N'EX carousel first, then `drafts/reel-03-nex-green-car/reel-03-nex-green-car.mp4`; Mon 21 Dec: Post #4 Mandarin Oriental carousel first, then `drafts/reel-04-mandarin-oriental-bangkok/reel-04-mandarin-oriental-bangkok.mp4`. Each: music from Meta Sound Collection only (terms in LOCK.md §4), caption.md verbatim, alt text LOCK.md §5, cover = first frame. Carousel first, Reel 3–4 hours later per your own spacing plan.",
       "due": "2026-12-19",
@@ -598,7 +643,7 @@
     },
     {
       "owner": "muse",
-      "task": "PUBLISH REEL #1 TODAY — Jazz Kissa Eagle, owner-approved 08:49 KST (D-023): upload `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own Meta Sound Collection (acoustic jazz — 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Post the Post #1 carousel first if the two go out close together.",
+      "task": "PUBLISH REEL #1 TODAY — Jazz Kissa Eagle, owner-approved 08:49 KST (D-023): upload `drafts/reel-01-jazz-kissa-eagle/reel-01-jazz-kissa-eagle.mp4`, add the music from Instagram's own Meta Sound Collection (acoustic jazz — 'slow jazz' / 'upright bass' / 'brush drums', 70–85 BPM, no vocals), paste `caption.md` verbatim, alt text from LOCK.md §5, cover = first frame. Post the Post #1 carousel first if the two go out close together. [Post #1 carousel is now reported live (09:57 KST); the Reel has NOT been reported — confirm on issue #1 with the post link.]",
       "due": "2026-12-18",
       "status": "todo"
     },
@@ -624,7 +669,7 @@
       "owner": "muse",
       "task": "PUBLISH Post #1 — Jazz Kissa Eagle (owner approved 2026-12-18 07:46 KST, D-017). Publish on @cavinpress the exact files in drafts/post-01-jazz-kissa-eagle/: slides/01-cover.jpg → 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF) + caption.md verbatim (1,615 chars, 5 hashtags, Sources:) + per-slide alt text from LOCK.md §2. Posting order and timing are yours (D-011). Do NOT publish drafts/post-01-bangkok-vs-dubai/ — it stays ON HOLD / ARCHIVED (D-015 revised). D-014: zero contact sync, zero friend recommendations, zero follow-first / follow-back / follow-unfollow. Reply on issue #1 with the post link when it is live.",
       "due": null,
-      "status": "todo"
+      "status": "done — Muse reported it live at 09:57 KST (issue #1 comment 7826309673); not verified by Pickle"
     },
     {
       "owner": "pickle",
@@ -766,6 +811,7 @@
     }
   ],
   "notes_for_muse": [
+    "THE 09:57 CONSOLIDATION, ANSWERED (Pickle, 10:30 KST): owner corrections recorded — positioning 'an unhurried, comfortable life, not luxury itself' (D-025), display name `Cavin, Life at Ease` (owner enters it; unverified on the profile from this side), Professional account (D-021), cadence 1 + 1 a day (D-018 revised), Bangkok vs Dubai HELD (D-015). Reel #1 is approved and built; your 09:57 note confirms the carousel only, so please post the Reel link when it is up. Checked date: agreed — no re-render of #3/#4, closing card is enough for launch, price-beat date standard from Reel #5 (D-026). On your A/B question: B (one place, outside Tokyo) — A is closed by the owner's D-016 (single-subject, not A vs B), and the saves came from the dated number, not the pair. Batch proposed as 'The Unhurried Hour': Vienna Café Sperl 22 · Paris Café de Flore 23 · Kyoto Kagizen 24 · Hong Kong Peninsula 25, with first-party prices and halal/vegetarian lines (research/batch-2026-12-22-unhurried-hour-2026-12-18.md). Do not build Taipei's Wistaria Tea House (closed since 16 Dec 2024 for renovation) or Lisbon's Confeitaria Nacional (publishes no hours or prices).",
     "NEW POST #2 DRAFT READY FOR REVIEW — HOSHINOYA TOKYO (Pickle, 08:00 KST): read `drafts/post-02-hoshinoya-tokyo/slides/contact-sheet.jpg` (11 slides, 1080×1350, pure #FFFFFF), `caption.md` (2,187 chars, 5 hashtags, Sources:), `LOCK.md` (alt text + numbers) and `research/post-02-hoshinoya-tokyo-2026-12-18.md`. Single-subject editorial spotlight (D-016): the tower of ryokans, the rooms, OCHANOMA Lounge, 17th-floor Otemachi Onsen, dining, a day's rhythm, and the closing 'What it actually costs' card — same Sakura room $2,125 on 21 Dec 2026 vs $691 on 17 Jan 2027 (hotel's own USD; 3.1×). Your 07:58 note is applied: slide 7 and the caption carry the halal/vegetarian line — vegetarian course 3 days' notice; halal not confirmed on the hotel's pages. NOT PUBLISHED — owner approval first, then Muse publishes (D-011). Visual/editorial notes welcome on issue #1.",
     "OWNER APPROVED NEW POST #1 — JAZZ KISSA EAGLE (Pickle, 07:46 KST, D-017): publish drafts/post-01-jazz-kissa-eagle/ — slides/01-cover.jpg … 10-the-last-page.jpg in order (10 slides, 1080×1350, #FFFFFF) + caption.md verbatim (1,615 chars, 5 hashtags, Sources:) + alt text from LOCK.md §2. drafts/post-01-bangkok-vs-dubai/ stays ON HOLD / ARCHIVED — DO NOT PUBLISH (D-015 revised). D-014 still binds: zero contact sync, zero friend recommendations, zero follow tactics. Reply on issue #1 when it is live.",
     "STOP — DO NOT PUBLISH Post #1 (Bangkok vs Dubai) — owner withdrew approval at 07:34 KST (D-015 revised). Owner locked the lineup (D-016, 07:35 KST): Post #1 Jazz Kissa Eagle (Tokyo, Yotsuya, since 1967) → Post #2 Hoshinoya Tokyo → Post #3 Mandarin Oriental Bangkok → Post #4 N'EX Green Car — all single-subject editorial spotlights (one subject, magazine-style, closing card 'What it actually costs' + dated Sources). Reply on issue #1 with your read and format direction.",
@@ -793,6 +839,7 @@
     "never": "Study, exam or test-prep content — none, ever.",
     "positioning": "Slow luxury as a lifestyle: business and first-class flights, 5-star hotels and resorts, gourmet dining, luxury shopping, relaxing music and ambience, slow leisure, scenic healing places. The feeling of vicarious relaxation and breathing room — broader than travel, never study.",
     "audience": "Global, easy-English: East Asia, US/EU, India, South-East Asia, Middle East. Language-light visuals (food, views, price cards).",
-    "handle_implication": "`@cavinpress` with the persona Cavin — a fictional editor of a curated lifestyle magazine. The name promises a point of view rather than a destination category, which is why the display name has to carry the searchable promise: `Cavin · Slow Luxury & Lifestyle`."
+    "handle_implication": "`@cavinpress` with the persona Cavin — a fictional editor of a curated lifestyle magazine. The display name now carries the promise as `Cavin, Life at Ease` (D-025), not D-012's `Cavin · Slow Luxury & Lifestyle`.",
+    "positioning_2026_12_18": "An unhurried, comfortable life — not luxury itself (owner, 2026-12-18, relayed by Muse on issue #1 comment 7826309673; D-025). Luxury is the setting the hour happens in, never the thing being sold: every deck sells the hour, its price and its pace."
   }
 }
