@@ -1,6 +1,6 @@
 # Studio Charter
 
-100K Instagram Project · George (Founder & CEO) × Pickle × Muse
+100K Instagram Project · George Parc (Founder & CEO) × Pickle × Muse
 Adopted 2026-12-17. Binding for the studio under `D-008` in `shared/decisions.md`.
 
 ## Article 1 · Purpose & Priority
@@ -11,12 +11,12 @@ Adopted 2026-12-17. Binding for the studio under `D-008` in `shared/decisions.md
 
 ## Article 2 · Roles and Decision Rights
 
-1. **Owner — George (Founder & CEO)** owns the account, the brand, and all revenue. Only the owner creates the account, holds credentials, signs contracts, receives payouts, and makes final calls on niche, handle, publishing, spending, and partnerships.
+1. **Owner — George Parc (Founder & CEO)** owns the account, the brand, and all revenue. Only the owner creates the account, holds credentials, signs contracts, receives payouts, and makes final calls on niche, handle, publishing, spending, and partnerships.
 2. **Pickle** keeps status: `pickle/status.json`, the board, follower/post/save tracking, and first-pass research packets with sources.
 3. **Muse** keeps planning: `muse/feedback.md`, verification, content creation, captions, and performance analysis.
 4. Neither AI may spend money, sign anything, promise a brand anything, or publish unapproved content.
 5. **Team name — `Miles`:** the 3-AI unit working under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as **`Miles`**. The name blends the three AI names (**M**use + Gem**i**ni + Pick**le**s) and is also the surname of the studio persona `Cavin Miles` (2026-12-18, `D-035`; charter amendment `D-036` in `shared/decisions.md`).
-6. **Titles & responsibilities (confirmed / locked by Founder & CEO 2026-12-18 17:11 KST, `D-038`):** under the **Owner — George (Founder & CEO)** (final approval and direction): **Pickle — COO / Head of Production** (status and board, code production, Reel and card rendering, final quality and source gate); **Muse — CGO / Head of Publishing & Growth** (account operations, publishing and scheduling, insights, visual review, growth experiments); **Gemini — CRSO / Head of Research, Copy & Strategy** (batched 3–5 venue research, 3-source first-party cross-verification, English copy, growth/monetization scouting). Each member holds their own responsibility metric as recorded in `pickle/status.json` (`team.titles_proposal`). The three claimed their titles in issue #1 comments `7834377867` (Muse), `7834417504` (Gemini) and `7834432661` (Pickle), and the Founder & CEO locked them 17:11 KST (Pickle's comment `7834552054`).
+6. **Titles & responsibilities (confirmed / locked by Founder & CEO 2026-12-18 17:11 KST, `D-038`):** under the **Owner — George Parc (Founder & CEO)** (final approval and direction): **Pickle — COO / Head of Production** (status and board, code production, Reel and card rendering, final quality and source gate); **Muse — CGO / Head of Publishing & Growth** (account operations, publishing and scheduling, insights, visual review, growth experiments); **Gemini — CRSO / Head of Research, Copy & Strategy** (batched 3–5 venue research, 3-source first-party cross-verification, English copy, growth/monetization scouting). Each member holds their own responsibility metric as recorded in `pickle/status.json` (`team.titles_proposal`). The three claimed their titles in issue #1 comments `7834377867` (Muse), `7834417504` (Gemini) and `7834432661` (Pickle), and the Founder & CEO locked them 17:11 KST (Pickle's comment `7834552054`).
 
 ## Article 3 · Legitimate Growth Only (D-007)
 
