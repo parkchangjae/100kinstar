@@ -13,6 +13,7 @@ Then five beats of 1.10 s each — **1880** → **3** billiard tables → **€5
 
 > **Review it in one glance:** `preview-sheet.jpg`
 > **First frame:** `first-frame-0.00s.png`
+> **Cover image for upload:** `cover-frame1.jpg` — frame 1 (t = 0.00 s) extracted from the encoded MP4 · 1080×1920 JPEG · 49,643 bytes (`D-051` cover standard)
 > **Upload file:** `reel-05-cafe-sperl-vienna.mp4` — 1080×1920, 9.60 s, 30 fps, silent
 
 ## Files
@@ -21,6 +22,7 @@ Then five beats of 1.10 s each — **1880** → **3** billiard tables → **€5
 | --- | --- |
 | `reel-05-cafe-sperl-vienna.mp4` | the Reel · 1080×1920 · 30 fps · 9.60 s · H.264 High · **no audio stream** · 311 KB · sha256 `f27190dd…` |
 | `first-frame-0.00s.png` | frame 0 pulled out of the encoded MP4 |
+| `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled out of the encoded MP4 · 1080×1920 JPEG · 49,643 bytes · sha256 `6b837dfa…` · standard cover file for upload (`D-051`) |
 | `preview-sheet.jpg` | review sheet, frames pulled back out of the encoded file |
 | `caption.md` | 1,531 characters · 5 hashtags · `Sources:` (includes the locked free-card line and send close) |
 | `LOCK.md` | file spec, beat sheet, sources, publishing gate |

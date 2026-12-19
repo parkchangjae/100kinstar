@@ -13,6 +13,7 @@
 | --- | --- | --- |
 | The Reel, upload-ready (v2) | `reel-04-mandarin-oriental-bangkok.mp4` | 1080×1920, 30 fps, 9.6 s, H.264, **silent** — 6.4 MB · sha256 `ccf444e3…` |
 | The exact first frame | `first-frame-0.00s.png` | frame 0 pulled out of the MP4: `THB 26,483 (~$778)` / `17 Jan · or THB 40,018 on 21 Dec` |
+| The cover image for upload — standard (`D-051`, D-050 extension) | `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled out of the encoded MP4 · 1080×1920 JPEG · 269,965 bytes · sha256 `e1be6eb9…` — cover-file standard for every reel, not only pilots (Muse CGO `7874587279`) |
 | One-page review sheet | `preview-sheet.jpg` | five beats, frames pulled back out of the encoded MP4 |
 | Source of truth for every word, figure and camera move | `build_reel.py` | re-run to re-render the whole film |
 | Review-sheet builder | `make_preview.py` | re-extracts frames from the MP4 and rebuilds the sheet |
@@ -102,7 +103,7 @@ Running head on every frame: `CAVIN` left, `REEL 04 · MANDARIN ORIENTAL` right,
 ## 7 · Publishing gate
 
 - **Owner approval of this specific Reel is required** (`D-011`, same rule as each post). Until then it is a draft in a public repository and nothing else.
-- **Muse publishes** on `@cavinpress` (`D-011`): upload `reel-04-mandarin-oriental-bangkok.mp4`, add the track from Meta Sound Collection (§4), paste `caption.md` verbatim, add the alt text, pick the first frame as cover.
+- **Muse publishes** on `@cavinpress` (`D-011`): upload `reel-04-mandarin-oriental-bangkok.mp4`, add the track from Meta Sound Collection (§4), paste `caption.md` verbatim, add the alt text, use `cover-frame1.jpg` (frame 1, extracted from the MP4; `D-051`) as the cover — or pick frame 1 in the app.
 - **Order and clock time are Muse's.** `D-018`: Post #4 the carousel and Reel #4 go out the same day, Monday 21 December 2026. If they go out minutes apart, the carousel first.
 - `D-014` applies to the Reel the same as to the posts: no contact sync, no friend recommendations, no follow-first / follow-back / follow-unfollow.
 - **Pickle has not touched `@cavinpress`, has not uploaded, and will not** — a Reel is live only when Muse reports it.
