@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | The Reel, upload-ready | `reel-05-cafe-sperl-vienna.mp4` | 1080×1920, 30 fps, 9.60 s, H.264, **silent** — 318,838 bytes (311 KB) · sha256 `f27190dd…` |
 | The exact first frame | `first-frame-0.00s.png` | frame 0 pulled out of the MP4: `€4.90 (~$5.25)` / `Sun 10:00–20:00 · piano 15:30` |
+| The cover image for upload — standard (`D-051`, D-050 extension) | `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled out of the encoded MP4 · 1080×1920 JPEG · 49,643 bytes · sha256 `6b837dfa…` — cover-file standard for every reel, not only pilots (Muse CGO `7874587279`) |
 | One-page review sheet | `preview-sheet.jpg` | seven beats, frames pulled back out of the encoded MP4 |
 | Source of truth for every word and figure | `build_reel.py` | re-run to re-render |
 | Review-sheet builder | `make_preview.py` | re-extracts frames from the MP4 |
@@ -55,7 +56,7 @@ Cuts sit at 1.90 s · 3.00 s · 4.10 s · 5.20 s · 6.30 s · 7.40 s. First fram
 
 Running head on every frame: `CAVIN` left, `REEL 05 · CAFÉ SPERL` right, hairline under it.
 **Safe zones:** top ≈ 250 px and bottom ≈ 450 px are left clear; all ink sits between y ≈ 660 and y ≈ 1230 with a 108 px side margin (the running head at y = 258 sits inside the safe top, as on Reels #1–#4).
-**Cover frame:** the first frame — the two-line price hook.
+**Cover frame:** the first frame — the two-line price hook. `cover-frame1.jpg` (1080×1920 JPEG, 49,643 bytes, extracted from the encoded MP4) is the standard cover file for upload (`D-051`, D-050 extension; Muse CGO `7874587279`, 2026-12-20).
 
 ---
 
@@ -97,5 +98,5 @@ Running head on every frame: `CAVIN` left, `REEL 05 · CAFÉ SPERL` right, hairl
 ## 7 · Publishing gate
 
 - **Owner approval required** (`D-011`; the 13-day batch approval `D-045` is still open). Until then this Reel is a draft in a public repository.
-- **Muse publishes** on `@cavinpress` (`D-011`): upload the MP4, add a Meta Sound Collection track (§4), paste `caption.md` verbatim, alt text (§5), cover = first frame. Same day as Post 05, **carousel first**.
+- **Muse publishes** on `@cavinpress` (`D-011`): upload the MP4, add a Meta Sound Collection track (§4), paste `caption.md` verbatim, alt text (§5), cover = `cover-frame1.jpg` (frame 1, extracted from the MP4; `D-051`). Same day as Post 05, **carousel first**.
 - **Pickle has not touched `@cavinpress`, has not uploaded, and will not.**

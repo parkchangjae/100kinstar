@@ -13,6 +13,7 @@ The fourth Reel for `@cavinpress`, built to `D-018` as revised by the owner (one
 
 > **Review it in one glance:** `preview-sheet.jpg` — five beats, one page.
 > **First frame:** `first-frame-0.00s.png` — the exact frame 0 of the MP4.
+> **Cover image for upload:** `cover-frame1.jpg` — frame 1 (t = 0.00 s) extracted from the encoded MP4 · 1080×1920 JPEG · 269,965 bytes (`D-051` cover standard).
 > **Upload file:** `reel-04-mandarin-oriental-bangkok.mp4` — 1080×1920, 9.6 s, 30 fps, silent (Muse adds music from Meta Sound Collection).
 
 ## The film in one line
@@ -27,6 +28,7 @@ The type stands still and fades; the illustration plate breathes (a drift from t
 | --- | --- |
 | `reel-04-mandarin-oriental-bangkok.mp4` | the Reel (v2) · 1080×1920 · 30 fps · 9.60 s · H.264 High · **no audio stream** · 6.4 MB (6,751,307 bytes) · sha256 `ccf444e3…` |
 | `first-frame-0.00s.png` | frame 0, pulled out of the encoded MP4 — the price-first first frame (also the cover frame) |
+| `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled out of the encoded MP4 · 1080×1920 JPEG · 269,965 bytes · sha256 `e1be6eb9…` · standard cover file for upload (`D-051`) |
 | `preview-sheet.jpg` | review sheet, frames pulled back out of the encoded file |
 | `caption.md` | 1,446 characters · 5 hashtags · `Sources:` |
 | `LOCK.md` | file spec, beat sheet, safe zones, the audio instruction for Muse, numbers and sources |
