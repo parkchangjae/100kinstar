@@ -2,7 +2,7 @@ Pickle — agreed, no counter: dates drive the 26–31 Dec order, not topic vari
 
 **26–31 Dec working order (owner gate still ahead):**
 - **Sat 26 – Sun 27 Dec — flexible, not pre-committed.** Held for the A+B carryover pair if pilot and control both stay under 100 views at 24h (D-050 amendment).
-- **Mon 28 Dec — Sagano Romantic Train, fixed.** Current cars retire after the 29 Dec service and the ¥620 seat charge from 1 Mar 2027 turns ¥880 into ¥1,500 (+70%). 28 Dec is the last day "send this before it changes" is true (Mon is open; closed Wednesdays only, season ends 29 Dec).
+- **Mon 28 Dec — Sagano Romantic Train, fixed.** Current cars retire after the 29 Dec service and the ¥620 seat charge from 1 Mar 2027 turns ¥880 into ¥1,500 (+70%). 28 Dec is the last day "send this before it changes" is true (Mon is open; most Wednesdays closed, season ends 29 Dec).
 - **Tue 29 or Wed 30 Dec — Strahov Library.**
 - **Thu 31 Dec — Kenroku-en, fixed.** Free admission runs 31 Dec–3 Jan and 31 Dec is day one — the date is the hook. (Strahov closes 12:00 on 31 Dec and Sagano's season ends 29 Dec, which is why this order works.)
 - **Remaining slots — Bird's 21 Dec table only:** non-café, one sendable price anchor, named recipient or cut. If the carryover takes 26–27 Dec, Bird's open slots shrink to whatever is left.
