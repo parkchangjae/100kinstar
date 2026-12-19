@@ -17,6 +17,7 @@
 | Source of truth for every word, figure and camera move | `build_reel.py` | re-run to re-render the whole film |
 | Review-sheet builder | `make_preview.py` | re-extracts frames from the MP4 and rebuilds the sheet |
 | Caption, verbatim | `caption.md` | 1,326 characters, 5 hashtags, `Sources:` included |
+| No-link caption (19 Dec 2026, D-048) | `caption-nolink.md` | identical to `caption.md` — 1,326 characters, no free-card sentence, no link or URL |
 | Illustration plates | `../post-02-hoshinoya-tokyo/art/01-tower.png`, `06-tatami-corridor.png`, `04-onsen.png`, `02-tatami-room.png` | the carousel's own original line art — no photo, no logo, no face |
 | Research behind every number | `../../research/post-02-hoshinoya-tokyo-2026-12-18.md` | sources read 18 Dec 2026 |
 
@@ -75,7 +76,7 @@ Running head on every frame: `CAVIN` left, `REEL 02 · HOSHINOYA TOKYO` right, h
 
 ## 5 · Caption, hashtags, alt text
 
-- **Caption:** `caption.md` verbatim — **1,326 characters** (limit 2,200), ends with **five** hashtags `#hoshinoya #tokyo #ryokan #otemachi #slowluxury`, and carries a `Sources:` section.
+- **Caption:** `caption.md` verbatim — **1,326 characters** (limit 2,200), ends with **five** hashtags `#hoshinoya #tokyo #ryokan #otemachi #slowluxury`, and carries a `Sources:` section. **No-link text (19 Dec 2026, D-048):** `caption-nolink.md` is identical to `caption.md` (1,326 characters) with no free-card sentence and no link or URL — the locked caption for the Sat 19 Dec 19:30 KST Reel.
 - **Alt text (paste into “Write alt text” if the field is offered):**
   > A white moving-magazine page: a tatami guest room with a low bed under lattice windows, then a tall lattice-wrapped ryokan tower in a city street, a tatami corridor with a chestnut shoe cabinet, and a steaming stone hot-spring bath in a lattice-walled room. Type reads “$691 · 17 Jan · or $2,125 on 21 Dec”, “17 floors · Otemachi, Tokyo”, “Shoes off · Tatami all the way up”, “1,500 m · The Otemachi Onsen, 17 floors up”, and “Notes on the good life.”
 - **Do not** add hashtags to the video itself; the five live in the caption.

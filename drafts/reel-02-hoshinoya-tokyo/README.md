@@ -29,6 +29,7 @@ The type stands still and fades; the illustration plate breathes. Four hard cuts
 | `first-frame-0.00s.png` | frame 0, pulled out of the encoded MP4 — the price-first first frame (also the cover frame) |
 | `preview-sheet.jpg` | review sheet, frames pulled back out of the encoded file |
 | `caption.md` | 1,326 characters · 5 hashtags · `Sources:` |
+| `caption-nolink.md` | no-link caption (19 Dec 2026, D-048) — identical to `caption.md` · 1,326 characters · no free-card sentence, no link or URL |
 | `LOCK.md` | file spec, beat sheet, safe zones, the audio instruction for Muse, numbers and sources |
 | `build_reel.py` | every word, figure and camera move; re-run to rebuild the film |
 | `make_preview.py` | rebuilds `preview-sheet.jpg` from the MP4 |

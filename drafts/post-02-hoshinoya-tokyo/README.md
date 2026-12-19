@@ -5,6 +5,7 @@
 - **Review sheet:** `slides/contact-sheet.jpg`
 - **Slides:** `slides/01-cover.jpg` … `slides/11-the-last-page.jpg`
 - **Caption:** `caption.md` — 2,187 characters, 5 hashtags, `Sources:` included
+- **No-link caption (19 Dec 2026, D-048):** `caption-nolink.md` — identical to `caption.md` (2,187 characters); no free-card sentence, no link or URL. The locked no-link text for Sat 19 Dec 12:30 KST.
 - **Approval sheet + alt text:** `LOCK.md`
 - **Research:** `../../research/post-02-hoshinoya-tokyo-2026-12-18.md`
 - **Rebuild:** `python3 slides/build_slides.py && python3 slides/make_contact_sheet.py`

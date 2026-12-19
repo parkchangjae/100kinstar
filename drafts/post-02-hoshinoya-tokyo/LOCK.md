@@ -15,6 +15,7 @@
 | Source of truth for every word and figure | `slides/build_slides.py` | re-run to re-render |
 | Six original white-ground line illustrations | `art/01-tower.png` … `art/06-tatami-corridor.png` | illustration only; no photo, no logo, no face |
 | Caption, verbatim | `caption.md` | 2,187 characters, 5 hashtags, `Sources:` included |
+| No-link caption (19 Dec 2026, D-048) | `caption-nolink.md` | identical to `caption.md` — 2,187 characters, no free-card sentence, no link or URL |
 | Research and primary-source notes | `../../research/post-02-hoshinoya-tokyo-2026-12-18.md` | every source read on 18 Dec 2026 |
 
 **Design:** pure white `#FFFFFF` ground; black EB Garamond display and text with small Liberation Sans tracked labels; one restrained oxblood accent for section numbers and the dollar conversion; hairline rules; inserted illustration plates with a 1 px hairline frame. All artwork is original AI-generated line illustration, toned to white paper. The neutral `CAVIN` wordmark only — no disputed profile mark. Series-consistent with Post 01 · Jazz Kissa Eagle.
@@ -71,7 +72,7 @@
 
 ## 4 · Caption and hashtags
 
-The exact caption is in `caption.md`. It is **2,187 characters** (under the 2,200 limit), ends with **five** hashtags — `#hoshinoya #tokyo #ryokan #otemachi #slowluxury` — and carries a `Sources:` section:
+The exact caption is in `caption.md`. It is **2,187 characters** (under the 2,200 limit), ends with **five** hashtags — `#hoshinoya #tokyo #ryokan #otemachi #slowluxury` — and carries a `Sources:` section. **No-link variant (19 Dec 2026, D-048):** `caption-nolink.md` is identical to `caption.md` (2,187 characters) and carries no `Free price card in bio` sentence and no link or URL — the locked no-link text for Sat 19 Dec 12:30 KST.
 
 - HOSHINOYA Tokyo official site & Press Center (Hoshino Resorts, 4 Jul 2023) — tower, rooms, tatami, OCHANOMA, onsen (read 18 Dec 2026)
 - HOSHINOYA Tokyo Dining — dinner, Sushi Otemon, breakfast prices & hours (read 18 Dec 2026)
