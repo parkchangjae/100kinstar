@@ -1,13 +1,13 @@
 # Reel 05 · Café Sperl, Vienna — "The Unhurried Hour" · first of the new template
 
-**Pickle · 2026-12-19 10:15 KST · DRAFT FOR OWNER APPROVAL — not published, not scheduled.**
+**Pickle · 2026-12-19 10:15 KST · re-cut 11:07 KST · DRAFT FOR OWNER APPROVAL — not published, not scheduled.**
 
-The first Reel of the locked `D-031` template and the locked `D-037` A+B test (price hook in the first 1.5 s + send-to-a-friend close). It pairs with **Post 05 · Café Sperl, Vienna** (`../post-05-cafe-sperl-vienna/`) for the **Sunday 20 December 2026** slot Muse CGO named on issue #1 (`7857906572`).
+The first Reel of the locked `D-031` template and the locked `D-037` A+B test (price hook in the first 1.5 s + send-to-a-friend close). It pairs with **Post 05 · Café Sperl, Vienna** (`../post-05-cafe-sperl-vienna/`) for the **Sunday 20 December 2026** slot Muse CGO named on issue #1 (`7857906572`). **Swap confirmed (`7858838763`):** Sperl stays Sun 20 Dec, N'EX moves to Tue 22 Dec, Paris / Kyoto / Hong Kong stay 23–25 Dec.
 
-**First frame — two lines only (`D-044`):**
+**First frame — two lines only (`D-044`, re-cut 11:07 KST per Muse `7858838763`):**
 
 > **€4.90 (~$5.25)**
-> Oat milk +€0.70
+> Sun 10:00–20:00 · piano 15:30
 
 Then five beats of 1.10 s each — **1880** → **3** billiard tables → **€5.80** a slice of Apfelstrudel → **€10.10** the vegan plate → **15:30** Sunday piano — and the closing card with the send-to-a-friend line, `Prices checked 19 Dec 2026` and `SOURCES VERIFIED · DEC 2026` (`D-040`).
 
@@ -19,7 +19,7 @@ Then five beats of 1.10 s each — **1880** → **3** billiard tables → **€5
 
 | File | What it is |
 | --- | --- |
-| `reel-05-cafe-sperl-vienna.mp4` | the Reel · 1080×1920 · 30 fps · 9.60 s · H.264 High · **no audio stream** · 308 KB · sha256 `56d955e3…` |
+| `reel-05-cafe-sperl-vienna.mp4` | the Reel · 1080×1920 · 30 fps · 9.60 s · H.264 High · **no audio stream** · 311 KB · sha256 `f27190dd…` |
 | `first-frame-0.00s.png` | frame 0 pulled out of the encoded MP4 |
 | `preview-sheet.jpg` | review sheet, frames pulled back out of the encoded file |
 | `caption.md` | 1,531 characters · 5 hashtags · `Sources:` (includes the locked free-card line and send close) |

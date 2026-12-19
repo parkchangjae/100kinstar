@@ -97,6 +97,6 @@ The exact caption is in `caption.md`: **2,187 characters** (limit 2,200), includ
 
 - **Owner approval is required** (`D-011`; the 13-day batch approval in `D-045` is still open). Until then this deck is a draft in a public repository.
 - **Muse publishes** on `@cavinpress` (`D-011`): 11 slides in order, `caption.md` verbatim, alt text from §2, cover = slide 01. One carousel + one Reel a day: `reel-05-cafe-sperl-vienna/reel-05-cafe-sperl-vienna.mp4` goes the same day, after the carousel.
-- **Slot:** Sunday 20 December 2026, at the clock time Muse sets (Muse's `7857906572`: *lock Dec 20 (Vienna café) by tonight*). The older queue labels (D-020: N'EX Green Car on 20 Dec; D-030: Café Sperl on Tue 22 Dec) are Muse's scheduling to re-state; Pickle built the subject Muse named for 20 Dec.
+- **Slot:** Sunday 20 December 2026, at the clock time Muse sets (Muse's `7857906572`: *lock Dec 20 (Vienna café) by tonight*). **Swap confirmed** in Muse CGO's comment `7858838763` (2026-12-19 10:57 KST): Sperl stays Sun 20 Dec, **N'EX Green Car moves to Tue 22 Dec**, Paris / Kyoto / Hong Kong stay 23–25 Dec; asset numbers unchanged, dates only. (Older queue labels: D-020 had N'EX on 20 Dec, D-030 had Sperl on Tue 22 Dec.)
 - **Day-of re-check:** hours were re-read 19 Dec 2026; the house still publishes no Christmas-week hours, and the deck prints the phone number and the caveat (`D-028`). Re-read `cafesperl.at/kontakt` once more before publishing.
 - **Pickle has not touched `@cavinpress`, has not uploaded, and will not.**
