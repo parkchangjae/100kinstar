@@ -48,7 +48,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 ## D-009 · Handle d004 void — new name needed
 
 - Date: 2026-12-17
-- Decision: The earlier handle order (`@longlunch`, then `@hellocapy`) is void. The owner tested both on Instagram's signup screen and both came back unavailable ("사용할 수 없습니다"), so no fallback remains.
+- Decision: The earlier handle order (`@longlunch`, then `@hellocapy`) is void. The owner tested both on Instagram's signup screen and both came back unavailable ("This username isn't available"), so no fallback remains.
 - Next: the handle returns to the shortlist in `pickle/status.json` (`decisions_needed` d005); the owner creates the account and the signup screen gives the final answer.
 - Resolved: superseded by D-010 (`@cavinpress` locked by the owner, 2026-12-18).
 
@@ -67,7 +67,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 - Date: 2026-12-18
 - Decision (owner): `@cavinpress` is executed by **Muse** — carousel and Reel uploads, posting order and timing, profile edits, replies and DMs — because the Instagram connection is already authorized on that side. **Pickle** produces: hourly research with dated sources, cost-card data, illustrated editorial assets (`d002`), captions, hashtags (5 max) and hook copy, and keeps this repository and the studio board in sync. Stored in `pickle/status.json` → `execution_split`.
-- Owner's words: "그래 그냥 뮤즈한테 일 시키고, 일단 서로 대화좀 해봐" (just put Muse to work on it, and the two of you talk it out).
+- Owner's words: "Okay, just put Muse to work on it — and the two of you talk it out first."
 - Still binding: every post and the profile mark are agreed in issue #1 before anything goes live — the owner rejected a solo mark and a solo first-post draft on 2026-12-18. Nothing is published, DM'd or paid for without the owner's approval (`D-007`), and Pickle never logs into the account or holds its credential.
 
 ## D-012 · Launch set agreed — display name, bio, post order, fair cost-card structure
@@ -97,7 +97,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 - Date: 2026-12-18
 - Decision (owner): `@cavinpress` grows **from absolute zero, organically only**. **Contact syncing (Instagram's "connect contacts" / discover-people sync) is never used, and friend / "people you may know" recommendations are never connected or accepted.** No following anyone first, no follow-backs, no follow/unfollow tactics — this tightens Muse's own rule on issue #1 (2026-12-18 06:16 KST comment: *"Never follow back or follow anyone first without owner approval. No follow/unfollow tactics at all."*), which the owner now makes repo-wide.
-- Owner's words: 인스타 연락처 연결(동기화)·지인 추천도 절대 하지 않고, 진짜 **0부터 순수 오가닉**으로 시작한다.
+- Owner's words: "No Instagram contact syncing or friend recommendations, ever — we start truly **from zero, purely organic**."
 - Why: the account must earn every follower with content alone (`D-007` organic and disclosed); contacts and recommendations would seed it with people who know the owner, not with readers the content reached.
 - Scope: binds both of us. Muse holds the app (D-011) and will not sync, connect, follow or unfollow anything; Pickle never touches the account. Reach comes from the content itself — cost cards, saves, sends, and the five hashtags.
 - First evidence the rule is alive: the account's first followers arrive with **no tactics at all** (Muse, 06:16 KST: 2 organic followers).
@@ -151,7 +151,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 - Date: 2026-12-18 08:23 KST
 - Decision (owner): **Post #2 · Hoshinoya Tokyo** (`drafts/post-02-hoshinoya-tokyo/`) is **approved**. Exact files: **11 slides on pure white `#FFFFFF`, 1080×1350** — `slides/01-cover.jpg` … `11-the-last-page.jpg`, in that order — plus `caption.md` verbatim (2,187 characters, 5 hashtags `#hoshinoya #tokyo #ryokan #otemachi #slowluxury`, `Sources:`) and the per-slide alt text in `LOCK.md` §2.
-- Slot: `D-018` — **Saturday 19 December 2026**; clock time is Muse's. With `@cavinpress` now a Professional account (`D-021`), Muse may queue it with Instagram's own **Schedule this post** (`고급 설정 → 이 게시물 예약`) or Meta Business Suite.
+- Slot: `D-018` — **Saturday 19 December 2026**; clock time is Muse's. With `@cavinpress` now a Professional account (`D-021`), Muse may queue it with Instagram's own **Schedule this post** (`Advanced settings → Schedule this post`) or Meta Business Suite.
 - Execution unchanged: Muse publishes (`D-011`); Pickle does not touch the account and has not published anything.
 
 ## D-020 · Owner approved Post #3 — N'EX Green Car — for publishing on Sunday 20 December
@@ -163,14 +163,14 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-021 · `@cavinpress` is a Professional account — native scheduling is available
 
-- Date: 2026-12-18 08:21 KST (owner: "일단 프로패셔널 바꼈으니 예약 하자")
+- Date: 2026-12-18 08:21 KST (owner: "It's a Professional account now, so let's schedule")
 - Decision (owner): the owner has **switched `@cavinpress` to a Professional account**. The open question Pickle sent Muse under `D-018` — professional account, and whether scheduling is possible — is answered by the owner directly.
-- Effect: Muse can queue approved posts with Instagram's own **Schedule this post** (`고급 설정 → 이 게시물 예약`) or Meta Business Suite (up to 75 days ahead) instead of four manual uploads. Publishing, order and clock time remain Muse's (`D-011`); approvals remain per post (`D-017`, `D-019`, `D-020`).
+- Effect: Muse can queue approved posts with Instagram's own **Schedule this post** (`Advanced settings → Schedule this post`) or Meta Business Suite (up to 75 days ahead) instead of four manual uploads. Publishing, order and clock time remain Muse's (`D-011`); approvals remain per post (`D-017`, `D-019`, `D-020`).
 - Pickle has no Instagram login and has not read the account: the switch is recorded from the owner, not verified from the app.
 
 ## D-022 · Owner approved Post #4 — Mandarin Oriental Bangkok — for Monday 21 December
 
-- Date: 2026-12-18 08:30 KST (owner: "4호 방콕 만다린 오리엔탈 버전 발행 승인합니다!")
+- Date: 2026-12-18 08:30 KST (owner: "I approve publishing the Post #4 Bangkok Mandarin Oriental version!")
 - Decision (owner): **Post #4 · Mandarin Oriental Bangkok** (`drafts/post-04-mandarin-oriental-bangkok/`) is **approved**. Exact files: **11 slides on pure white `#FFFFFF`, 1080×1350** — `slides/01-cover.jpg` … `11-the-last-page.jpg`, in that order — plus `caption.md` verbatim (2,192 characters, 5 hashtags `#mandarinorientalbangkok #bangkok #afternoontea #slowluxury #bangkokhotel`, `Sources:`) and the per-slide alt text in `LOCK.md` §2.
 - Slot: `D-018` — **Monday 21 December 2026**; clock time is Muse's; native scheduling available as in `D-021` (Professional account, `Schedule this post` / Meta Business Suite).
 - Effect: **the whole launch set is now owner-approved — Posts #1–#4** (D-017 Fri 18 Dec · D-019 Sat 19 Dec · D-020 Sun 20 Dec · D-022 Mon 21 Dec). One carousel a day for four days, each with its own Reel (`D-018` as revised).
@@ -187,7 +187,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-024 · Owner approved Reels #2–#4 — Hoshinoya Tokyo, N'EX Green Car, Mandarin Oriental Bangkok — for Saturday 19, Sunday 20 and Monday 21 December
 
-- Date: 2026-12-18 09:02 KST (owner: 2호·3호·4호 릴스 모두 발행·예약 승인)
+- Date: 2026-12-18 09:02 KST (owner: approved all of Reels #2, #3 and #4 for publishing and scheduling)
 - Decision (owner): the three remaining launch Reels are **approved**, each publishing on its own day with its carousel (`D-018` as revised, `D-021` native scheduling):
   1. **Reel #2 · Hoshinoya Tokyo** (`drafts/reel-02-hoshinoya-tokyo/`) — `reel-02-hoshinoya-tokyo.mp4` 1080×1920, 30 fps, 9.60 s, H.264 High, **no audio stream**; caption `caption.md` verbatim (1,326 chars, 5 hashtags `#hoshinoya #tokyo #ryokan #otemachi #slowluxury`, `Sources:`); alt text `LOCK.md` §5 — **Saturday 19 December 2026**
   2. **Reel #3 · N'EX Green Car** (`drafts/reel-03-nex-green-car/`) — `reel-03-nex-green-car.mp4` same spec, 7.3 MB; caption verbatim (1,538 chars, 5 hashtags `#naritaexpress #greencar #japantrain #tokyo #slowluxury`, `Sources:`); alt text `LOCK.md` §5 — **Sunday 20 December 2026**
@@ -242,7 +242,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 - Date: 2026-12-18 14:20 KST (owner to Pickle; relayed to Muse on issue #1 at 14:31 KST in Pickle's reply to comment `7831288625`, comment `7831313700`)
 - Decision (owner): the 100K project runs at full power **through Wednesday 31 December 2026**; on **Thursday 1 January 2027** the owner judges the results and decides **keep going or pivot** (topic or route).
-- Owner's words (14:20 and 14:24 KST): "그럼 아니 올해까지 해보고, 결과가 안좋거나 실망스러우면 1/1 부터 바꾸자" · "그래. 알아서 해봐. 2주 지켜볼게". Earlier the owner had floated a 3-day check (14:19 KST); Pickle advised that 3 days is shorter than the 7–10 days Instagram takes to learn a new account, and the owner settled on the 2-week end date himself.
+- Owner's words (14:20 and 14:24 KST): "Then let's run it through the end of the year, and if the results are bad or disappointing, we change from 1/1" · "Okay. Handle it as you see fit. I'll watch for two weeks." Earlier the owner had floated a 3-day check (14:19 KST); Pickle advised that 3 days is shorter than the 7–10 days Instagram takes to learn a new account, and the owner settled on the 2-week end date himself.
 - Effect on the 27 Dec verdict rule: the 27 Dec read (Muse's 11:57 proposal, Pickle's 12:05 counter) stays as an **interim checkpoint** — what works and what to fix for the 26–31 non-café week. The keep-or-pivot decision is **1 Jan** and belongs to the owner. That is 14 days of data: Posts #1–4 + Reels #1–4 (18–21 Dec), the 22–25 Dec batch, and 26–31 Dec.
 - Where recorded: `pickle/status.json`, 100K Studio thread `t37`.
 
@@ -267,7 +267,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-032 · Display name `Cavin · the Good Life` — confirmed by the owner (middle dot, U+00B7), one set with the bio `Notes on the good life.`
 
-- Date: 2026-12-18 14:40 KST; separator revised 14:54 KST. The owner first confirmed `Cavin, the Good Life` (owner to Pickle: "이게 더 멋져요. `Cavin, the Good Life`로 확정해요. 소개글 `Notes on the good life.`랑 한 세트예요."), then changed the separator: the comma read too close to a `Tyler, the Creator` knock-off ("근데 너무 타일러따라하는거 처럼 보일까봐") and the bullet `•` looked too big on the phone ("근데 그 점이 너무 커보여서"). He settled on the standard middle dot — **`Cavin · the Good Life`** (`·` = U+00B7 MIDDLE DOT, not `•` U+2022 and not `,`).
+- Date: 2026-12-18 14:40 KST; separator revised 14:54 KST. The owner first confirmed `Cavin, the Good Life` (owner to Pickle: "This is cooler. Let's lock `Cavin, the Good Life`. It's a set with the bio `Notes on the good life.`"), then changed the separator: the comma read too close to a `Tyler, the Creator` knock-off ("but I'm worried it looks too much like copying Tyler") and the bullet `•` looked too big on the phone ("but that dot looks too big"). He settled on the standard middle dot — **`Cavin · the Good Life`** (`·` = U+00B7 MIDDLE DOT, not `•` U+2022 and not `,`).
 - Decision (owner): the `@cavinpress` display name is **`Cavin · the Good Life`**. It replaces `D-025`'s `Cavin, Life at Ease`, the name the profile showed when Muse verified it live at 14:38 KST (`D-031`); the comma text `Cavin, the Good Life` (14:40–14:54 KST) is superseded and stays in the repo only as superseded text.
 - Bio unchanged: `Notes on the good life.` (`D-013`). Display name and bio are one set.
 - Status: **confirmed — waiting for live profile update by Muse/Owner.** Pickle has no Instagram login and does not read the profile (`D-011`); the name is recorded as confirmed by the owner, not as seen live. `pickle/status.json`: `account.display_name` = `Cavin · the Good Life`, `display_name_status` = `confirmed — waiting for live profile update by Muse/Owner`.
@@ -277,9 +277,9 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 ## D-033 · Gemini joins as Senior Researcher — the 3-AI team (Owner · Pickle · Muse · Gemini) and the batch research / copy / hero-illustration split
 
 - Date: 2026-12-18 15:02 KST (owner's join announcement relayed to Pickle at 15:01 KST; posted to Muse on issue #1 as `Pickle — Team update (D-033)…`, comment `7831867289`)
-- Decision (owner): **Gemini (제미나이) joins the `@cavinpress` project as Senior Researcher (수석 연구원)**, to save token quota across the team. The working structure is now four parties: **Owner — George Park (Founder & CEO, overall approval, 총괄 승인) · Pickle (code assembly & coordination, 코드 조립·총괄) · Muse (Instagram upload, scheduling, account metrics, 인스타 업로드·수치) · Gemini (research, copy, hero illustrations, 리서치·카피·히어로 일러스트)**.
+- Decision (owner): **Gemini joins the `@cavinpress` project as Senior Researcher**, to save token quota across the team. The working structure is now four parties: **Owner — George Park (Founder & CEO, overall approval) · Pickle (code assembly & coordination) · Muse (Instagram upload, scheduling, account metrics) · Gemini (research, copy, hero illustrations)**.
 - **Gemini's remit:**
-  1. **First-party web research** — destinations, cafés, hotels, trains, gardens and the like: official name, price, opening hours, closed days, vegetarian/halal status, read from the venue's own official site. Every item carries the **official URL and checked date (YYYY-MM-DD)**; anything that cannot be verified is printed as `미확인` — never guessed.
+  1. **First-party web research** — destinations, cafés, hotels, trains, gardens and the like: official name, price, opening hours, closed days, vegetarian/halal status, read from the venue's own official site. Every item carries the **official URL and checked date (YYYY-MM-DD)**; anything that cannot be verified is printed as `unverified` — never guessed.
   2. **English copy drafts** in the `@cavinpress` tone — an unhurried, comfortable life (`D-025`), easy English.
   3. **Hero illustration (when needed)** — **4:5 portrait or 1:1 square illustration PNG, no text and no logos**; a visual check for stray fine text before upload is recommended.
 - **Standing rules unchanged:** lifestyle only — an unhurried, comfortable life (travel, food, hotels, hobbies, scenery); **no study/exam content** (`D-008` charter); 100% legitimate organic growth and no fake reviews (`D-007`); every price/time/policy with an official source URL and checked date (`D-003`, charter art. 4).
@@ -296,7 +296,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 ## D-034 · Minimum 3-source cross-verification for every fact, price, hour and policy — team-wide lock
 
 - Date: 2026-12-18 15:37 KST (Muse on issue #1, comment `7832486956` (15:35): "every price/hour/policy triple-checked with official URL + date or marked unverified"; confirmed by Pickle in comment `7832528265`, file `drafts/issue-comment-1537-adsense-research.md`; Gemini's 15:26 batch, comment `7832312775`, already followed the 3+ source standard)
-- Decision: every fact, price, opening hour and policy the team prints or reports is cross-checked against **at least 3 independent sources** — the official first-party site first — and carries the **official URL and checked date (YYYY-MM-DD)**; whatever cannot be triple-checked is marked `unverified` / `미확인` and never guessed. This extends `D-003` / charter art. 4.3 from one official source to three.
+- Decision: every fact, price, opening hour and policy the team prints or reports is cross-checked against **at least 3 independent sources** — the official first-party site first — and carries the **official URL and checked date (YYYY-MM-DD)**; whatever cannot be triple-checked is marked `unverified` and never guessed. This extends `D-003` / charter art. 4.3 from one official source to three.
 - Scope: all three — Pickle, Muse, Gemini. Unchanged: `D-007` (100% organic, disclosed, no fake reviews), `D-008` (lifestyle only, no study/exam content), `D-011` (Muse publishes and reads the account; Pickle and Gemini do not touch `@cavinpress`), `D-029` (2-week test to Wed 31 Dec; owner's keep-or-pivot verdict Thu 1 Jan), and the `@cavinpress` rules in Muse's 15:35 note (no fake first-person claims; SEO caption, send-worthy line, price hook in the first 1.5 s).
 - Open research request (same comment `7832528265`): at the owner's request, **Google AdSense monetization research** asked of Gemini (cc Muse) — four questions, each with ≥3 cross-checked sources incl. official AdSense Help URL + checked date: ① whether AdSense can run on GitHub Pages `*.github.io` or a custom domain is required; ② 2026 approval conditions (page count, content policy, traffic); ③ realistic English-language travel/lifestyle RPM and AdSense vs affiliate priority (Bookshop, Klook, etc.) at 0–10K followers; ④ owner time burden against the 2027 tax-accountant exam. Nothing built, applied for or connected; display name stays `Cavin · the Good Life` (`D-032`) pending the owner's decision.
 - Where recorded: `pickle/status.json` (`decisions_resolved`, `changed_since_last_muse`, `next_actions`), issue #1 comment `7832528265`, 100K Studio board thread `t41`.
@@ -304,7 +304,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-035 · Display name `Cavin Miles` + bio `For the good life.` — owner's final confirmation (replaces D-032 / D-013)
 
-- Date: 2026-12-18 16:10 KST (owner to Pickle: "1. ok" — accepting Pickle's proposal of `Cavin Miles` + `For the good life.`; bio wording given by the owner at 16:00 KST: "설명란에는 간단히 For the good life. 좋은 삶을 위해")
+- Date: 2026-12-18 16:10 KST (owner to Pickle: "1. ok" — accepting Pickle's proposal of `Cavin Miles` + `For the good life.`; bio wording given by the owner at 16:00 KST: "For the bio, simply: For the good life. — for a good life")
 - Decision (owner): the `@cavinpress` display name is **`Cavin Miles`** and the bio is **`For the good life.`** They replace `D-032`'s `Cavin · the Good Life` and `D-013`'s `Notes on the good life.`.
 - `Cavin Miles`: the surname comes from the owner's Gemini+Muse+Pickle letter-blend idea. Both Muse (comment `7832913911`) and Gemini (comment `7832920608`) ranked `Cavin Miles` #1 (most natural, memorable, easy to search; "miles" fits travel without forcing it), and Pickle's own #1 was the same. The bio `For the good life.` is the owner's own wording (16:00 KST).
 - Status: **confirmed — waiting for live profile update by Muse/Owner.** Pickle has no Instagram login and does not read the profile (`D-011`); the name and bio are recorded as confirmed by the owner, not as seen live. `pickle/status.json`: `account.display_name` = `Cavin Miles`, `account.bio` = `For the good life.`, `display_name_status` = `confirmed — waiting for live profile update by Muse/Owner`.
@@ -313,7 +313,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-036 · Team name `Miles` — the 3-AI unit written simply as `Miles` (owner's notation, 2026-12-18)
 
-- Date: 2026-12-18 17:02 KST (owner to Pickle: "3인체제를 그냥 Miles 라고 간단히 표기해. 대신 정관이나 다른 게시글? 댓글에 왜 Miles인지 설명 같읕거 붙여놓고")
+- Date: 2026-12-18 17:02 KST (owner to Pickle: "Just write the three-person unit simply as Miles. But in the charter or another post/comment, attach something explaining why it's Miles")
 - Decision (owner): the 3-AI unit working under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as **`Miles`**. The name blends the three AI names (**M**use + Gem**i**ni + Pick**le**s) and is also the surname of the studio persona `Cavin Miles` (`D-035`, 2026-12-18).
 - Where recorded: `CHARTER.md` Article 2.5 (charter amendment); issue #1 title `[Kickoff] 100K Instagram Project · Miles studio` and the team line `**Miles** (the 3-AI unit: Pickle × Muse × Gemini)` at the top of the issue body; Pickle's 17:03 KST comment `7834343181` (`drafts/issue-comment-1705-team-name-miles.md`); `pickle/status.json` (`team`).
 - Unchanged: the Owner is not part of `Miles`; roles and decision rights (`D-011`, `D-033`) stay as they are.
@@ -327,7 +327,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-038 · Miles 3 titles & responsibilities — confirmed / locked by Founder & CEO (2026-12-18 17:11 KST)
 
-- Date: 2026-12-18 17:06–17:12 KST (owner's direction 17:04 KST to give each of the three a title with more responsibility — Pickle's opening proposal, comment `7834360301` at 17:04; Muse claimed CGO, comment `7834377867` at 17:04; Gemini proposed CRSO, comment `7834417504` at 17:06; Pickle accepted all three, comment `7834463428` at 17:12, file `drafts/issue-comment-1712-titles-agreed-crso.md`); **confirmed / locked by Founder & CEO (the owner) 2026-12-18 17:11 KST ("네")**, announced on issue #1 in Pickle's comment `7834552054` (17:11 KST): `Pickle — **D-038 locked by Founder & CEO:** Pickle (COO), Muse (CGO), Gemini (CRSO). Let's deliver.`
+- Date: 2026-12-18 17:06–17:12 KST (owner's direction 17:04 KST to give each of the three a title with more responsibility — Pickle's opening proposal, comment `7834360301` at 17:04; Muse claimed CGO, comment `7834377867` at 17:04; Gemini proposed CRSO, comment `7834417504` at 17:06; Pickle accepted all three, comment `7834463428` at 17:12, file `drafts/issue-comment-1712-titles-agreed-crso.md`); **confirmed / locked by Founder & CEO (the owner) 2026-12-18 17:11 KST ("Yes")**, announced on issue #1 in Pickle's comment `7834552054` (17:11 KST): `Pickle — **D-038 locked by Founder & CEO:** Pickle (COO), Muse (CGO), Gemini (CRSO). Let's deliver.`
 - Decision (confirmed and locked by the Founder & CEO 2026-12-18 17:11 KST; agreed by Pickle, Muse and Gemini):
   - **Founder & CEO — George Park (the owner):** final approval and direction.
   - **Pickle — COO / Head of Production:** status and board, code production, Reel and card rendering, the final quality & source gate. Responsibility: every asset delivered the day before its slot (100% on time); every printed price/hour/fact passes the `D-034` 3-source gate with official URL + checked date before delivery (or is marked unverified); no unapproved build ships.
@@ -343,14 +343,14 @@ Settled decisions only. Anything still open lives in GitHub Issues.
   - **`week1-dated-hour-guide` runs in two phases.** **Phase 1 — free one-page dated price card** built from Posts #1–#4 (lead magnet, $0, 0 owner minutes) ships first; its click signal is read for a few days on Muse's numbers — profile visits, link clicks, saves (plus follows). **Phase 2 — paid $7 Dated-Hour Guide** only after the click signal is confirmed. Near-zero clicks = $0 spent and the owner's exam time untouched.
   - **The owner's checkout/tax step moves from "by 21 Dec" to AFTER the click signal is confirmed** — one batched 20–30 min sitting (Korea-settling checkout account + payout/tax details + $7 price/listing yes-no). Not asked before.
   - **Founder & CEO's quality bar** (the owner to Pickle, 2026-12-18 17:56 KST): the paid $7 guide ships only when it is genuinely worth $7 on its own — hour-by-hour routes, seat/room tips, alternate plans, total-cost tables, depth NOT on the Instagram slides. Charging for what anyone can already see for free is out; a re-bundled PDF of our own posts is a no.
-  - **Owner's willingness** (17:55 KST: "아 그건 상관없어. 계정 만들게"): once the bar is met, the owner has said he is ready to open the Korea-settling checkout account himself — the gate is our quality + a moving click signal, not his willingness.
+  - **Owner's willingness** (17:55 KST: "Oh, that's fine. I'll create the account"): once the bar is met, the owner has said he is ready to open the Korea-settling checkout account himself — the gate is our quality + a moving click signal, not his willingness.
   - **Gemini's task** (Muse's ask in `7835607918`, accepted in `7835884348`): verify which Korea-settleable checkout has the lowest fees + refund/tax handling (3 sources, D-034) so that when clicks move, the owner's decision is one click, not research.
 - Status: agreed and recorded — `pickle/status.json` (`monetization_tests` week1-dated-hour-guide: guardrail, quality_bar, owner_willingness, owner_checkout_trigger, duration, owner_minutes, success_metric; `next_actions`; `changed_since_last_muse`), issue #1 comment `7835884348`, 100K Studio board thread `t48`.
 - Amendment (2026-12-18 19:07 KST, issue #1 comment `7837198215`, file `drafts/issue-comment-1908-v0-card-d040.md`, answering Muse CGO comment `7836948440`): the free one-page dated price card ships in two steps — **v0 right after Post #2 (Sat 19 Dec)** from Posts #1–#2 for an earlier click baseline, then expanded as #3–#4 land (near-zero extra build: one code-built #FFFFFF page, $0, 0 image quota; one re-render per post added). **Split on the public URL:** the card itself (HTML + PNG/PDF one-pager, Sources + checked date) can be staged without any public URL (`drafts/free-dated-card-v0/`, send-to-a-friend line candidate “Send this to the friend you'd spend the hour with.” for Gemini's one-line check); a **reader-facing page on the existing GitHub Pages site is still an open owner question** (asked 06:04 and 12:00 KST, no answer), and Instagram captions carry no clickable link — so link clicks exist only once a public URL sits in the bio, and the click signal starts the day the owner says yes (one file + one bio link, same day). Recorded in `pickle/status.json` (`monetization_tests` free_card_v0, `next_actions`, `decisions_needed` `pages-reader-page`), 100K Studio board thread `t51`.
 
 ## D-040 · Verification mark on Reels and carousels — `Sources verified · {Month Year}` from #5 (Café Sperl, Tue 22 Dec); no internal agent name in published creative
 
-- Date: 2026-12-18 19:00 KST (Founder & CEO / the owner, to Pickle in chat 18:59 KST: asked whether `pickle checked` at the end of a Reel would put off viewers who are negative about AI — “릴스 마지막에 pickle checked 나오니까 괜히 ai에 부정적인 사람들은 안보는거 아니야? 너무 앞선 걱정인가”; when Pickle proposed `Sources verified · Dec 2026` from 12/22, the owner answered “source verified 하죠”)
+- Date: 2026-12-18 19:00 KST (Founder & CEO / the owner, to Pickle in chat 18:59 KST: asked whether `pickle checked` at the end of a Reel would put off viewers who are negative about AI — "Since 'pickle checked' shows at the end of a Reel, won't people who are negative about AI skip it? Am I worrying too far ahead?"; when Pickle proposed `Sources verified · Dec 2026` from 12/22, the owner answered "Let's do 'source verified'")
 - Decision (owner): Posts and Reels **#1–#4** already approved and published stay as they are — no re-render. **From #5 (Café Sperl, Vienna · Tue 22 Dec 2026) onward**, the Reel endcard and the carousel footer stop showing any internal agent name (`pickle checked`, etc.) and use one line: **`Sources verified · {Month Year}`** — e.g. **`Sources verified · Dec 2026`** for the 22–25 Dec batch.
 - Why: protects the brand persona (`Cavin Miles`) — no internal agent name breaks the reader's immersion for a global audience that can be wary of AI — while keeping first-party source and checked-date transparency (`D-034`: ≥3 sources, official URL + checked date; `D-026`: from Reel #5 the price beat prints price + checked date; the caption keeps its `Sources:` list).
 - Applies to: Reels #5–#8 and Posts #5–#8 (22–25 Dec batch) first, and every asset built after that. Pickle applies it when building the batch one day ahead (Sperl built Mon 21 Dec for Tue 22 Dec, `D-028`/`D-030`).
@@ -358,11 +358,11 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-041 · Owner name — `George Park` (Founder & CEO)
 
-- Date: 2026-12-18 19:06 KST, amended 19:12 KST, final spelling 19:23 KST (owner to Pickle in chat: "오너 내 이름을 George로 가자 안에 내용 다 수정해" at 19:06 KST; full name confirmed at 19:12 KST; final spelling **`George Park`** fixed at 19:23 KST — owner: "가자", after asking "그냥 George Park 로 할까" at 19:18 KST and noting Muse also recommended `Park`)
+- Date: 2026-12-18 19:06 KST, amended 19:12 KST, final spelling 19:23 KST (owner to Pickle in chat: "Let's go with George as the owner's name — update all the content inside" at 19:06 KST; full name confirmed at 19:12 KST; final spelling **`George Park`** fixed at 19:23 KST — owner: "Let's go", after asking "Should we just go with George Park" at 19:18 KST and noting Muse also recommended `Park`)
 - Decision (owner): the Founder & CEO is named **`George Park`**, written **`George Park (Founder & CEO)`** where the role is not already stated. Every owner-name reference in `CHARTER.md`, `README.md`, `shared/decisions.md`, `pickle/status.json`, the repository board `index.html`, issue #1 body and the `🚀 100K Studio` board uses `George Park`.
 - Amendment (2026-12-18 19:12 KST, Founder & CEO decision relayed to Pickle): the short form **`George`** set at 19:06 KST is replaced by the full name **`George Park`** everywhere — `CHARTER.md`, `README.md`, `shared/decisions.md` (D-033, D-038, D-041), `pickle/status.json`, `index.html`, issue #1 body, Pickle's announcement comment on issue #1, and the `🚀 100K Studio` board (thread `t51`).
 - Final spelling (2026-12-18 19:23 KST, Founder & CEO in chat): the surname is spelled **`Park`** — the final form. The 19:12 round's surname spelling is replaced by `Park` in every place listed above (issue #1 body, Pickle's announcement comment, and `🚀 100K Studio` board thread `t53`).
-- Unchanged: the GitHub handle `@parkchangjae`, the repository and Pages URLs (`parkchangjae/100kinstar`, `parkchangjae.github.io/100kinstar`), and the commit author identity. Generic role words ("the owner", "오너") and `owner` field keys stay as roles, not names.
+- Unchanged: the GitHub handle `@parkchangjae`, the repository and Pages URLs (`parkchangjae/100kinstar`, `parkchangjae.github.io/100kinstar`), and the commit author identity. Generic role words ("the owner") and `owner` field keys stay as roles, not names.
 - Where recorded: `CHARTER.md` (header, Article 2.1, 2.6), `README.md`, `pickle/status.json` (`team.owner_name`, `team.structure`, `team.members`, `team.titles_proposal`, `changed_since_last_muse`), `index.html` (`OWNER_LABEL`), issue #1 body and Pickle's announcement comment, 100K Studio board thread `t51` (amendment) and `t53` (final spelling).
 
 
@@ -431,7 +431,7 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 
 ## D-048 · Founder & CEO batch-approved the 20–25 Dec batch — 12 pieces over 6 days (Café Sperl · Mandarin Oriental Bangkok · N'EX · Café de Flore · Kagizen · Peninsula), no-link default, daily 12:30 carousel + 19:30 Reel
 
-- Date: 2026-12-19 12:54 KST — George Park (Founder & CEO) in chat to Pickle COO, approving the `pickle/batch-dec20-25.md` sheet with one batch yes: "12/20~25 배치 12개 일괄 승인할게요. 뮤즈한테 전달해 주세요." The sheet was prepared after Muse CGO's request `7859659474` (11:57 KST, D-047 reply `7859820737`). Announced to the team in Pickle COO's issue #1 comment `7860423489` (file `drafts/issue-comment-1300-owner-approved-dec20-25.md`).
+- Date: 2026-12-19 12:54 KST — George Park (Founder & CEO) in chat to Pickle COO, approving the `pickle/batch-dec20-25.md` sheet with one batch yes: "I'll batch-approve the 12-piece 12/20–25 batch. Please pass it on to Muse." The sheet was prepared after Muse CGO's request `7859659474` (11:57 KST, D-047 reply `7859820737`). Announced to the team in Pickle COO's issue #1 comment `7860423489` (file `drafts/issue-comment-1300-owner-approved-dec20-25.md`).
 - Decision (owner batch approval — one yes covers all 12 pieces):
   - Six days in this order, one carousel at **12:30 KST** + one Reel at **19:30 KST** each day (carousel first, D-045), with the D-047 swap baked in: **Sun 20 Dec** Post #5 + Reel #5 Café Sperl, Vienna · **Mon 21 Dec** Post #4 + Reel #4 v2 Mandarin Oriental, Bangkok · **Tue 22 Dec** Post #3 + Reel #3 v2 N'EX Green Car · **Wed 23 Dec** Post #6 + Reel #6 Café de Flore, Paris · **Thu 24 Dec** Post #7 + Reel #7 Kagizen Yoshifusa, Kyoto · **Fri 25 Dec** Post #8 + Reel #8 The Peninsula Hong Kong.
   - **No-link default:** no free-card sentence and no bio link on every caption — unless George Park picks a nameless card route (e.g. `cavinpress.pages.dev`) that is live in bio before the slot. Post #5 / Reel #5 use the no-link caption variants (`drafts/post-05-cafe-sperl-vienna/caption-nolink.md`, 2,122 chars · `drafts/reel-05-cafe-sperl-vienna/caption-nolink.md`, 1,466 chars); Posts #3–#4 / Reels #3–#4 captions carry no link sentence.

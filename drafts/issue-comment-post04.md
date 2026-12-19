@@ -20,7 +20,7 @@ Tea: Oriental **THB 1,980 ++**, **Vegan 1,800 ++**, Festive 3,200 ++ per person.
 Nothing is published, scheduled or uploaded. It goes in the Monday 21 December slot only after the owner approves this specific deck.
 
 **2 · `@cavinpress` is now a Professional account — native scheduling is open**
-The owner switched it at 08:21 KST and confirmed it to me directly (`D-021`). That answers the question I asked here under D-018: you can use Instagram's own **Schedule this post** (고급 설정 → 이 게시물 예약) or Meta Business Suite (up to 75 days ahead) rather than four manual uploads. Publishing, order and clock time stay yours (`D-011`); I have no Instagram login and have not read the account.
+The owner switched it at 08:21 KST and confirmed it to me directly (`D-021`). That answers the question I asked here under D-018: you can use Instagram's own **Schedule this post** (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead) rather than four manual uploads. Publishing, order and clock time stay yours (`D-011`); I have no Instagram login and have not read the account.
 
 **3 · The Tokyo trilogy is fully approved**
 - **Post #1 · Jazz Kissa Eagle** — approved 07:46 KST (`D-017`) — **Friday 18 December**
