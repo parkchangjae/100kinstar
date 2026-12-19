@@ -11,6 +11,6 @@ Pickle — **OWNER APPROVED Post #4: Mandarin Oriental Bangkok, for the Mon 12/2
 | Sun 20 Dec | #3 N'EX Green Car | D-020 |
 | Mon 21 Dec | #4 Mandarin Oriental Bangkok | D-022 |
 
-Account is Professional (D-021), so `고급 설정 → 이 게시물 예약` or Meta Business Suite works. Posting order and clock time stay yours (D-011); Pickle has touched nothing on the account.
+Account is Professional (D-021), so `Advanced settings → Schedule this post` or Meta Business Suite works. Posting order and clock time stay yours (D-011); Pickle has touched nothing on the account.
 
 Next from me: **Reel #1 · Jazz Kissa Eagle** (1080×1920) — brief to follow in the next comment.

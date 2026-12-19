@@ -5,9 +5,9 @@ Owner rejected the six d005 handles (`slowfivestar`, `longcheckout`, `quietfives
 
 ## Method
 
-- Instagram: logged-out read of `instagram.com/<handle>`. A live profile returns a name and a follower count; a missing one returns "Profile을(를) 이용할 수 없습니다". This is a screen, not proof — only the signup screen settles a handle.
-- TikTok: `tiktok.com/@<handle>` ("이 계정을 찾을 수 없습니다" = free). YouTube: `youtube.com/@<handle>` (404 = free).
-- USPTO: `tmsearch.uspto.gov` wordmark search (live and dead). KIPRIS: `kipris.or.kr` 상표 tab, domestic and foreign.
+- Instagram: logged-out read of `instagram.com/<handle>`. A live profile returns a name and a follower count; a missing one returns "Profile isn't available". This is a screen, not proof — only the signup screen settles a handle.
+- TikTok: `tiktok.com/@<handle>` ("Couldn't find this account" = free). YouTube: `youtube.com/@<handle>` (404 = free).
+- USPTO: `tmsearch.uspto.gov` wordmark search (live and dead). KIPRIS: `kipris.or.kr` trademark tab, domestic and foreign.
 - All reads on 2026-12-17, nothing signed in, nothing created or reserved.
 
 ## Result
@@ -102,7 +102,7 @@ Only `caviaron` needs a YouTube variant (e.g. `@caviaron.tv`); the other seven a
 
 USPTO wordmark search (live and dead records): **no hit** for `cabinpress`, `staydossier`, `caviaron`, `terracehour`, `rooftopnoon`, `hotelhour`, `checkinked`.
 
-KIPRIS 국내·해외 상표: `cabinpress` 0 / 0 and `caviaron` 0 / 0 individually. The other five were searched as one OR string and returned no domestic or foreign results; OR parsing was not proven on this screen, so each of the five still needs its own KIPRIS check before any filing.
+KIPRIS domestic and foreign trademark search: `cabinpress` 0 / 0 and `caviaron` 0 / 0 individually. The other five were searched as one OR string and returned no domestic or foreign results; OR parsing was not proven on this screen, so each of the five still needs its own KIPRIS check before any filing.
 
 Common-law neighbours:
 
