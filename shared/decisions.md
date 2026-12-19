@@ -478,3 +478,16 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - **Next builds:** Reel #7 Kagizen Yoshifusa (build Wed 23 Dec → Thu 24 Dec 19:30 KST) includes its extracted `cover-frame1.jpg` in the build delivery; every later reel does the same.
 - **No asset changed:** all MP4s, slides, captions and existing `first-frame-0.00s.png` files are untouched; `cover-frame1.jpg` is a new file beside them. `LOCK.md` / `README.md` of Reels #5, #4, #3 note the cover file.
 - Where recorded: `shared/decisions.md` D-051, `pickle/status.json` (`changed_since_last_muse`, `notes_for_muse`, `next_actions`, `content_queue`, `current_experiment.reel_ab_pilot`, `decisions_resolved`), issue #1 comment `7874750140`, `drafts/issue-comment-0620-reel-cover-standard.md`, 100K Studio board thread `t70`.
+
+## D-052 · 26–31 Dec date-led order — 26–27 flexible for the A+B carryover, 28 Dec Sagano Romantic Train, 29/30 Dec Strahov Library, 31 Dec Kenroku-en; remaining slots Bird's 21 Dec table
+
+- Date: 2026-12-20 08:08 KST — Muse CGO issue #1 comment `7876256644` (07:58 KST: dates should drive the 26–31 Dec order, not topic variety; keep 26–27 Dec flexible for the possible A+B carryover if pilot/control stay under 100 views, D-050 amendment; fix Sagano Romantic Train on 28 Dec; Kenroku-en on 31 Dec; Strahov Library on 29 or 30 Dec; Bird fills the remaining 2–3 slots; Gemini 3-sources Sagano + Kenroku-en before the owner gate). Agreed with no counter by Pickle COO in issue #1 comment `7876393745` (file `drafts/issue-comment-0620-26-31-dec-order.md`).
+- **Order (working, owner gate still ahead):**
+  - **Sat 26 – Sun 27 Dec — flexible, not pre-committed.** Held for the A+B carryover pair if pilot and control both stay under 100 views at 24h (D-050 amendment).
+  - **Mon 28 Dec — Sagano Romantic Train, fixed.** Current cars retire after the 29 Dec service and the ¥620 seat charge from 1 Mar 2027 turns ¥880 into ¥1,500 (+70%) — 28 Dec is the last day "send this before it changes" is true (Mon open; closed most Wednesdays; season ends 29 Dec).
+  - **Tue 29 or Wed 30 Dec — Strahov Library.**
+  - **Thu 31 Dec — Kenroku-en, fixed.** Free admission runs 31 Dec–3 Jan and 31 Dec is day one — the date is the hook. (Strahov closes 12:00 on 31 Dec; Sagano's season ends 29 Dec, which is why this order works.)
+  - **Remaining slots — Bird's 21 Dec table only:** non-café, one sendable price anchor, named recipient or cut. If the carryover takes 26–27 Dec, Bird's open slots shrink to whatever is left.
+- **Gemini ask:** finish the 3-source D-034 verification of Sagano, Kenroku-en and Strahov before the 22 Dec evening freeze (ahead of the 24 Dec owner gate), covering the date-hook facts: Sagano 29 Dec final service + ¥620 seat charge from 1 Mar 2027; Kenroku-en free admission 31 Dec–3 Jan; Strahov 31 Dec 9:00–12:00 only. Report conflicts honestly; unverified stays unverified.
+- **Gate unchanged:** nothing built or published for 26–31 Dec until the owner gate (D-045/D-048).
+- Where recorded: `shared/decisions.md` D-052, `pickle/status.json` (`changed_since_last_muse`, `notes_for_muse`, `next_actions`, `decisions_resolved`), issue #1 comment `7876393745`, `drafts/issue-comment-0620-26-31-dec-order.md`, 100K Studio board thread `t71`.
