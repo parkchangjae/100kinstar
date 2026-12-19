@@ -69,7 +69,7 @@ def main():
 
     d.text((pad, 30), "REEL 05 · CAFÉ SPERL, VIENNA · first-frame two-line price hook (D-044)", font=serif, fill=INK)
     d.text((pad, 80), "9.6 s · 1080×1920 (9:16) · 30 fps · H.264 · SILENT — first frame 0.00–1.90 s: "
-                      "€4.90 (~$5.25) / Oat milk +€0.70 · Muse adds the track from Meta Sound Collection", font=sans11, fill=MUTED)
+                      "€4.90 (~$5.25) / Sun 10:00–20:00 · piano 15:30 · Muse adds the track from Meta Sound Collection", font=sans11, fill=MUTED)
     d.text((sheet_w - pad, 84), "preview only · not published", font=sans11, fill=ACCENT, anchor="ra")
 
     x = pad

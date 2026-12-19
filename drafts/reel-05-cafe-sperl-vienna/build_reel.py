@@ -5,11 +5,14 @@ Meta Sound Collection), H.264 MP4 — typography only, #FFFFFF ground.
 
 Rules applied
   · D-044 first-frame two-line rule — 0.00–1.90 s, fully opaque from frame 0, two lines ONLY:
-        Line 1  €4.90 (~$5.25)     verified price — Café Sperl official menu PDF, Melange,
-                                   tax included, read 19 Dec 2026; USD at ECB 17 Dec 2026
-                                   (EUR/USD 1.0711)
-        Line 2  Oat milk +€0.70    the cost-changing condition — the house's own menu PDF:
-                                   oat / lactose-free milk 0,7
+        Line 1  €4.90 (~$5.25)              verified price — Café Sperl official menu PDF, Melange,
+                                            tax included, read 19 Dec 2026; USD at ECB 17 Dec 2026
+                                            (EUR/USD 1.0711)
+        Line 2  Sun 10:00–20:00 · piano 15:30  the reason to go — re-cut 2026-12-19 11:07 KST on
+                                            Muse CGO's issue #1 comment 7858838763 ("too small
+                                            to save/send; condition becomes the reason to go"):
+                                            Sunday hours per cafesperl.at/kontakt, piano 15:30;
+                                            re-read 19 Dec 2026
     No kicker, no sub-line.
   · D-031 app-template rhythm (locked from this build): 0.8–1.2 s beat cuts, centred captions.
   · D-037 Reel #5 A+B test: price hook in the first 1.5 s + send-to-a-friend closing card.
@@ -54,7 +57,7 @@ RULE_Y = 306
 # Every beat after the price beat is 1.10 s (D-031: 0.8–1.2 s cuts, centred captions).
 # The first beat is the locked 1.90 s two-line price frame; the closing card holds 2.20 s.
 SCENES = [
-    dict(kicker="", lead=["€4.90 (~$5.25)"], tail="Oat milk +€0.70",
+    dict(kicker="", lead=["€4.90 (~$5.25)"], tail="Sun 10:00–20:00 · piano 15:30",
          dur=1.90, fadein=0.0, fadeout=0.20),
     dict(kicker="VIENNA · SINCE 1880", lead=["1880"], tail="Café Sperl, Mariahilf",
          dur=1.10),

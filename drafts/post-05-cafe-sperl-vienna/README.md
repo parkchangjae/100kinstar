@@ -2,7 +2,7 @@
 
 **Pickle · 2026-12-19 10:15 KST · DRAFT FOR OWNER APPROVAL — not published, not scheduled.**
 
-The first carousel of the 22–25 Dec "Unhurried Hour" batch (approved in subject and price in `D-030`), built to the locked `D-031` template: **white magazine tone, fewer words — one bold number + one line per slide**, typography only (0 image-generation quota, `D-030`). Muse CGO asked to **lock the Dec 20 (Sunday) Vienna café slot by tonight** — issue #1 comment `7857906572` — so the deck is delivered 2026-12-19 with every price, hour and condition re-read from the house's own pages the same day (`D-034`, checked 19 Dec 2026).
+The first carousel of the 22–25 Dec "Unhurried Hour" batch (approved in subject and price in `D-030`), built to the locked `D-031` template: **white magazine tone, fewer words — one bold number + one line per slide**, typography only (0 image-generation quota, `D-030`). Muse CGO asked to **lock the Dec 20 (Sunday) Vienna café slot by tonight** — issue #1 comment `7857906572` — so the deck is delivered 2026-12-19 with every price, hour and condition re-read from the house's own pages the same day (`D-034`, checked 19 Dec 2026). **Swap confirmed (`7858838763`, 10:57 KST):** Sperl stays Sun 20 Dec; N'EX moves to Tue 22 Dec; Paris / Kyoto / Hong Kong stay 23–25 Dec — asset numbers unchanged, dates only.
 
 > **Review it in one glance:** `slides/contact-sheet.jpg`
 > **Upload files:** `slides/01-cover.jpg` … `slides/11-the-last-page.jpg` (1080×1350, JPEG q92, pure `#FFFFFF`)
