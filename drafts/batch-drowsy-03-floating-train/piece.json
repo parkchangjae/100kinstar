@@ -1,0 +1,44 @@
+{
+  "number": "03",
+  "slug": "batch-drowsy-03-floating-train",
+  "reel_file": "reel-03-floating-train.mp4",
+  "header_label": "DROWSY SUITCASE · 03",
+  "accent": "#7A3226",
+  "label_emphasis": false,
+  "art": {
+    "cover": { "src": "art/01-cover.jpg", "focus_x": 0.5, "focus_y": 0.5 },
+    "beat1": { "src": "art/02-menu.jpg", "focus_x": 0.45, "focus_y": 0.5 },
+    "beat2": { "src": "art/03-backup.jpg", "focus_x": 0.5, "focus_y": 0.5 },
+    "takeaway": { "src": "art/04-takeaway.jpg", "focus_x": 0.4, "focus_y": 0.5 }
+  },
+  "slides": {
+    "cover": {
+      "kicker": "FLOATING BREAKFAST TRAIN",
+      "main": ["Floating breakfast train", "above the sea."],
+      "sub": "Still packed a backup snack."
+    },
+    "beat1": {
+      "kicker": "THE MENU",
+      "main": "Breakfast, all morning.",
+      "sub": "Croissants, jam, fruit and coffee, above the clouds."
+    },
+    "beat2": {
+      "kicker": "THE BACKUP",
+      "main": "Just in case.",
+      "sub": "Drowsy Suitcase packed a banana and a little box."
+    },
+    "takeaway": {
+      "kicker": "SLOW-TRAVEL CHECKLIST · 03",
+      "main": ["Carry a reusable", "snack container."],
+      "item": "Reusable snack container",
+      "note": "For train breakfasts, market fruit and the croissant you can't finish.",
+      "reel_sub": "For the croissant you can't finish."
+    },
+    "close": {
+      "send": "Send this to the friend who packs snacks for the snack.",
+      "reel_send": "Send this to the friend who packs a backup snack.",
+      "signature": "Drowsy Suitcase",
+      "disclaimer": "Illustration / imaginary scene. Fictional artwork — no real train, hotel or price claimed."
+    }
+  }
+}

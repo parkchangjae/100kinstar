@@ -1,0 +1,44 @@
+{
+  "number": "02",
+  "slug": "batch-drowsy-02-waterfall-suite",
+  "reel_file": "reel-02-waterfall-suite.mp4",
+  "header_label": "DROWSY SUITCASE · 02",
+  "accent": "#7A3226",
+  "label_emphasis": true,
+  "art": {
+    "cover": { "src": "art/01-cover.jpg", "focus_x": 0.55, "focus_y": 0.5 },
+    "beat1": { "src": "art/02-view.jpg", "focus_x": 0.5, "focus_y": 0.5 },
+    "beat2": { "src": "art/03-shhh.jpg", "focus_x": 0.45, "focus_y": 0.5 },
+    "takeaway": { "src": "art/04-takeaway.jpg", "focus_x": 0.45, "focus_y": 0.5 }
+  },
+  "slides": {
+    "cover": {
+      "kicker": "WORLD-EDGE WATERFALL SUITE",
+      "main": ["Booked the world's-edge", "waterfall suite."],
+      "sub": "Asked for a quieter room."
+    },
+    "beat1": {
+      "kicker": "THE VIEW",
+      "main": "Worth it.",
+      "sub": "The waterfall runs right past the balcony."
+    },
+    "beat2": {
+      "kicker": "THE NIGHT",
+      "main": "Shhh.",
+      "sub": "The waterfall has other plans."
+    },
+    "takeaway": {
+      "kicker": "SLOW-TRAVEL CHECKLIST · 02",
+      "main": ["Add earplugs", "to your packing list."],
+      "item": "Earplugs",
+      "note": "Soft foam ones, for waterfalls, night buses and snoring seatmates.",
+      "reel_sub": "Soft foam ones. Tiny, cheap, useful everywhere."
+    },
+    "close": {
+      "send": "Send this to the friend who always asks for a quieter room.",
+      "reel_send": "Send this to the friend who needs a quieter room.",
+      "signature": "Drowsy Suitcase",
+      "disclaimer": "Illustration / imaginary scene. Fictional artwork — no real hotel, venue or price claimed."
+    }
+  }
+}

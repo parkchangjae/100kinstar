@@ -1,0 +1,44 @@
+{
+  "number": "01",
+  "slug": "batch-drowsy-01-moon-pillow",
+  "reel_file": "reel-01-moon-pillow.mp4",
+  "header_label": "DROWSY SUITCASE · 01",
+  "accent": "#7A3226",
+  "label_emphasis": false,
+  "art": {
+    "cover": { "src": "art/01-cover.jpg", "focus_x": 0.5, "focus_y": 0.5 },
+    "beat1": { "src": "art/02-room.jpg", "focus_x": 0.5, "focus_y": 0.5 },
+    "beat2": { "src": "art/03-wake-up-call.jpg", "focus_x": 0.5, "focus_y": 0.5 },
+    "takeaway": { "src": "art/04-takeaway.jpg", "focus_x": 0.5, "focus_y": 0.5 }
+  },
+  "slides": {
+    "cover": {
+      "kicker": "MOON-PILLOW HOTEL",
+      "main": "Booked a moon-pillow hotel.",
+      "sub": "Still asked for five more minutes."
+    },
+    "beat1": {
+      "kicker": "THE ROOM",
+      "main": "A whole moon, as a pillow.",
+      "sub": "The duvet is a cloud. There is no alarm clock."
+    },
+    "beat2": {
+      "kicker": "THE WAKE-UP CALL",
+      "main": "None.",
+      "sub": "Drowsy Suitcase slept until the stars went out."
+    },
+    "takeaway": {
+      "kicker": "SLOW-TRAVEL CHECKLIST · 01",
+      "main": "Pack a sleep mask.",
+      "item": "Sleep mask",
+      "note": "Blocks light on night flights, night buses and bright hotel rooms.",
+      "reel_sub": "Blocks light on night flights and bright rooms."
+    },
+    "close": {
+      "send": "Send this to the friend who always asks for five more minutes.",
+      "reel_send": "Send this to the friend who needs five more minutes.",
+      "signature": "Drowsy Suitcase",
+      "disclaimer": "Illustration / imaginary scene. Fictional artwork — no real hotel or price claimed."
+    }
+  }
+}
