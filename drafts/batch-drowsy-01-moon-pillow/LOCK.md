@@ -10,12 +10,12 @@
 
 | File | Spec | Size / sha256 |
 | --- | --- | --- |
-| `slides/01-cover.png` … `05-close.png` | 1080×1350 PNG (4:5), RGB, pure `#FFFFFF` ground | 1,131,246 / 1,071,964 / 1,106,517 / 861,947 / 255,192 bytes · sha256 `54bcddbd…` `2d3f8d1d…` `43b25e22…` `cd549d8f…` `73c04271…` |
-| `slides/contact-sheet.jpg` | 2072×524 review sheet (never upload) | 180,821 bytes |
-| `reel-01-moon-pillow.mp4` | 1080×1920 (9:16), 30 fps, **8.00 s · 240 frames**, H.264 High, `yuv420p`, BT.709, **silent** | 4,808,115 bytes (4,695 KB) · sha256 `641789106091…` |
-| `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled from the encoded MP4 · 1080×1920 JPEG q95 (D-051 cover standard) | 371,677 bytes · sha256 `b8283248b0cb…` |
-| `first-frame-0.00s.png` | same frame as PNG, from the encoded MP4 | 994,746 bytes |
-| `preview-sheet.jpg` | 1872×664, 5 frames pulled back out of the MP4 at 0.40 / 2.50 / 4.70 / 6.60 / 7.90 s | 187,158 bytes |
+| `slides/01-cover.png` … `05-close.png` | 1080×1350 PNG (4:5), RGB, pure `#FFFFFF` ground | 1,129,282 / 1,069,790 / 1,105,434 / 861,580 / 253,007 bytes · sha256 `28bf48cd…` `ef22da5e…` `f8eb0b93…` `354a0371…` `5d60f79f…` |
+| `slides/contact-sheet.jpg` | 2072×524 review sheet (never upload) | 184,507 bytes |
+| `reel-01-moon-pillow.mp4` | 1080×1920 (9:16), 30 fps, **8.00 s · 240 frames**, H.264 High, `yuv420p`, BT.709, **silent** | 4,862,319 bytes (4,748 KB) · sha256 `528388a20a61…` |
+| `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled from the encoded MP4 · 1080×1920 JPEG q95 (D-051 cover standard) | 377,792 bytes · sha256 `a72858fcb8aa…` |
+| `first-frame-0.00s.png` | same frame as PNG, from the encoded MP4 | 1,002,664 bytes |
+| `preview-sheet.jpg` | 1872×664, 5 frames pulled back out of the MP4 at 0.40 / 2.50 / 4.70 / 6.60 / 7.90 s | 191,741 bytes |
 | `art/01-cover.jpg` … `04-takeaway.jpg` | 1344×756 painterly paintings (original, Dec 2026) | ~340–390 KB each |
 | `caption-nolink.md` | caption verbatim · **985 characters** · 5 hashtags · `Sources:` | sha256 `da29f92a71ef…` |
 | `piece.json` | all copy + art paths | sha256 `718b02a426ba…` |
@@ -40,7 +40,7 @@
 | 5.80–7.75 s | SEND | beat-2 painting · `DROWSY SUITCASE` · **Send this to the friend who needs five more minutes.** · Illustration / imaginary scene. |
 | 7.75–8.00 s | LOOP | fades back into the frame-1 hook (periodic pan: t = 8.00 and t = 0.00 are the same frame) |
 
-Beats dip to white for 0.15 s between them; the running head `CAVIN` / `DROWSY SUITCASE · 01` never blinks. All ink sits inside y ≈ 356–1364 (hook ends y = 1281), inside the 4:5 profile-grid crop (y 285–1635) and clear of the top ≈ 250 px / bottom ≈ 450 px Instagram UI zones. Cover = `cover-frame1.jpg` (D-051). **The MP4 has no audio track on purpose** — Muse adds music from Meta Sound Collection only (`D-007`).
+Beats dip to white for 0.15 s between them; the running head `CAVIN` / `DROWSY SUITCASE · 01` never blinks. All ink sits inside y ≈ 356–1369 (hook ends y = 1369, character beats end y = 1281), inside the 4:5 profile-grid crop (y 285–1635) and clear of the top ≈ 250 px / bottom ≈ 450 px Instagram UI zones. Cover = `cover-frame1.jpg` (D-051). **The MP4 has no audio track on purpose** — Muse adds music from Meta Sound Collection only (`D-007`).
 
 ## 4 · Caption (`caption-nolink.md`)
 

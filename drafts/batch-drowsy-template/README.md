@@ -11,11 +11,11 @@ Every slide and every reel frame is **100% original painterly artwork** (created
 | File | What it does |
 | --- | --- |
 | `character-sheet.png` | Drowsy Suitcase character reference (front, side, sleepy pose). Used as the `--edit` base for every painting so the character stays the same. |
-| `drowsy_common.py` | Shared drawing helpers: fonts, tracked serif/sans text, headline fitting, painting crop, the fictional-artwork chip. |
+| `drowsy_common.py` | Shared drawing helpers: fonts, tracked display/label text, headline fitting, painting crop, the fictional-artwork chip. |
 | `build_carousel.py` | Renders the 5-slide 4:5 carousel (`1080x1350` PNG, pure `#FFFFFF` ground) for one piece folder. |
 | `build_reel.py` | Renders the 8.00 s 9:16 seamless-loop pilot Reel (`1080x1920` MP4, 30 fps, silent) + extracts `cover-frame1.jpg` and `first-frame-0.00s.png` from the encoded MP4. |
 | `make_preview.py` | Review sheets: `slides/contact-sheet.jpg` (5 slides in a row) and `preview-sheet.jpg` (5 frames pulled back out of the MP4 at 0.40 / 2.50 / 4.70 / 6.60 / 7.90 s). |
-| `fonts/EBGaramond.ttf` | SIL OFL font, same file as the earlier decks. Liberation Sans comes from the system. |
+| `fonts/PlusJakartaSans.ttf` | SIL OFL variable font (Regular / Medium / SemiBold / Bold / ExtraBold), licence in `fonts/OFL-PlusJakartaSans.txt`. Used for every line: wordmark, headlines, sublines, tracked labels, checklist card and footer. |
 
 ## 2 · One piece = one folder
 
@@ -42,7 +42,7 @@ drafts/batch-drowsy-NN-<slug>/
 
 ## 3 · The template (v1)
 
-**Palette & type:** pure `#FFFFFF` ground · EB Garamond display/text (**INK** `#0C0C0C`, soft `#322E2A`) · Liberation Sans tracked labels (`#706A63`) · one oxblood accent `#7A3226` · hairline rules `#D4D0C8` · pure `#FFFFFF` margin around every painting plate.
+**Palette & type:** pure `#FFFFFF` ground · Plus Jakarta Sans (Gothic sans-serif, SIL OFL) display/text — SemiBold headlines, Regular sublines, ExtraBold `CAVIN` wordmark (**INK** `#0C0C0C`, soft `#322E2A`) · same family Bold tracked labels (`#706A63`) · one oxblood accent `#7A3226` · hairline rules `#D4D0C8` · pure `#FFFFFF` margin around every painting plate.
 
 **Carousel · 1080×1350 (4:5)**
 
@@ -52,7 +52,7 @@ drafts/batch-drowsy-NN-<slug>/
 | 02 Beat 1 | calm, low-energy reaction (kicker / short headline / one explanatory line) | same as 01 |
 | 03 Beat 2 | second reaction beat | same as 01 |
 | 04 Takeaway | one save-worthy slow-travel packing tip | painting plate `936×560`; kicker `SLOW-TRAVEL CHECKLIST · NN`; headline; checklist card `840×112` with ticked box + item; one note line under it |
-| 05 Close | clean send-to-a-friend card | `340×340` cover vignette; kicker; send line (EB Garamond Medium); accent rule; `Drowsy Suitcase`; fictional-artwork disclaimer; footer |
+| 05 Close | clean send-to-a-friend card | `340×340` cover vignette; kicker; send line (Plus Jakarta Sans SemiBold); accent rule; `Drowsy Suitcase`; fictional-artwork disclaimer; footer |
 
 **Reel · 1080×1920 (9:16), 30 fps, 8.00 s (240 frames), silent H.264 High · CRF 16 · BT.709**
 

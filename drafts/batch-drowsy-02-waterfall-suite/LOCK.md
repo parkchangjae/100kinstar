@@ -11,12 +11,12 @@
 
 | File | Spec | Size / sha256 |
 | --- | --- | --- |
-| `slides/01-cover.png` … `05-close.png` | 1080×1350 PNG (4:5), RGB, pure `#FFFFFF` ground | 1,262,618 / 1,229,581 / 1,178,750 / 922,141 / 277,705 bytes · sha256 `18979b9b…` `d99e9a96…` `7bd73c7b…` `5f7541b9…` `81dcd683…` |
-| `slides/contact-sheet.jpg` | 2072×524 review sheet (never upload) | 195,551 bytes |
-| `reel-02-waterfall-suite.mp4` | 1080×1920 (9:16), 30 fps, **8.00 s · 240 frames**, H.264 High, `yuv420p`, BT.709, **silent** | 5,827,084 bytes (5,690 KB) · sha256 `67ddef08a418…` |
-| `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled from the encoded MP4 · 1080×1920 JPEG q95 (D-051 cover standard) | 419,047 bytes · sha256 `0e97a76ea942…` |
-| `first-frame-0.00s.png` | same frame as PNG, from the encoded MP4 | 1,100,947 bytes |
-| `preview-sheet.jpg` | 1872×664, 5 frames at 0.40 / 2.50 / 4.70 / 6.60 / 7.90 s | 202,126 bytes |
+| `slides/01-cover.png` … `05-close.png` | 1080×1350 PNG (4:5), RGB, pure `#FFFFFF` ground | 1,259,796 / 1,224,717 / 1,175,344 / 919,394 / 277,171 bytes · sha256 `8f480bf8…` `2404d0f7…` `3198aa5a…` `8e2ef78f…` `218d38f1…` |
+| `slides/contact-sheet.jpg` | 2072×524 review sheet (never upload) | 198,004 bytes |
+| `reel-02-waterfall-suite.mp4` | 1080×1920 (9:16), 30 fps, **8.00 s · 240 frames**, H.264 High, `yuv420p`, BT.709, **silent** | 5,871,629 bytes (5,734 KB) · sha256 `848024b718f0…` |
+| `cover-frame1.jpg` | frame 1 (t = 0.00 s) pulled from the encoded MP4 · 1080×1920 JPEG q95 (D-051 cover standard) | 427,461 bytes · sha256 `4e146fa5b5d9…` |
+| `first-frame-0.00s.png` | same frame as PNG, from the encoded MP4 | 1,102,460 bytes |
+| `preview-sheet.jpg` | 1872×664, 5 frames at 0.40 / 2.50 / 4.70 / 6.60 / 7.90 s | 207,281 bytes |
 | `art/01-cover.jpg` … `04-takeaway.jpg` | 1344×756 painterly paintings (original, Dec 2026) | ~390–440 KB each |
 | `caption-nolink.md` | caption verbatim · **1,023 characters** · 5 hashtags · `Sources:` | sha256 `0dd3e25b54eb…` |
 | `piece.json` | all copy + art paths (`label_emphasis: true`) | sha256 `aab077c6d680…` |
@@ -41,7 +41,7 @@
 | 5.80–7.75 s | SEND | beat-2 painting · banner · `DROWSY SUITCASE` · **Send this to the friend who needs a quieter room.** · Illustration / imaginary scene. |
 | 7.75–8.00 s | LOOP | fades back into the frame-1 hook (periodic pan: t = 8.00 and t = 0.00 are the same frame) |
 
-Beats dip to white for 0.15 s between them; the running head `CAVIN` / `DROWSY SUITCASE · 02` never blinks. All ink sits inside y ≈ 356–1364, inside the 4:5 profile-grid crop (y 285–1635) and clear of the top ≈ 250 px / bottom ≈ 450 px Instagram UI zones. Cover = `cover-frame1.jpg` (D-051). **The MP4 has no audio track on purpose** — Muse adds music from Meta Sound Collection only (`D-007`).
+Beats dip to white for 0.15 s between them; the running head `CAVIN` / `DROWSY SUITCASE · 02` never blinks. All ink sits inside y ≈ 356–1369, inside the 4:5 profile-grid crop (y 285–1635) and clear of the top ≈ 250 px / bottom ≈ 450 px Instagram UI zones. Cover = `cover-frame1.jpg` (D-051). **The MP4 has no audio track on purpose** — Muse adds music from Meta Sound Collection only (`D-007`).
 
 ## 4 · Caption (`caption-nolink.md`)
 
