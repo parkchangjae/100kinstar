@@ -4,7 +4,8 @@
   "reel_file": "reel-03-floating-train.mp4",
   "header_label": "DROWSY SUITCASE · 03",
   "accent": "#7A3226",
-  "label_emphasis": false,
+  "label_emphasis": true,
+  "label_sub": "FICTIONAL ARTWORK · NOT A REAL TRAIN",
   "art": {
     "cover": { "src": "art/01-cover.jpg", "focus_x": 0.5, "focus_y": 0.5 },
     "beat1": { "src": "art/02-menu.jpg", "focus_x": 0.45, "focus_y": 0.5 },
