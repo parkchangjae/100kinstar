@@ -7,8 +7,10 @@ Brand rules baked in here:
   · pure white #FFFFFF ground, Plus Jakarta Sans (SIL OFL, in fonts/) for every
     line — headlines, sublines, tracked labels, body and checklist cards
   · one oxblood accent, hairline rules, tracked labels
-  · every artwork plate carries a visible "ILLUSTRATION / IMAGINARY SCENE" chip
-    (piece.json "label_emphasis": true adds "FICTIONAL ARTWORK · NOT A REAL HOTEL")
+  · every artwork plate carries the accent-filled two-line fictional banner
+    "ILLUSTRATION / IMAGINARY SCENE" / "FICTIONAL ARTWORK · NOT A REAL HOTEL"
+    (template default — piece.json "label_emphasis" defaults to true; an optional
+    piece.json "label_sub" replaces the second line, e.g. NOT A REAL TRAIN on #03)
 """
 import json
 import os
@@ -166,19 +168,20 @@ def load_art(piece_dir, piece, key):
     return Image.open(path).convert("RGB"), spec.get("focus_x", 0.5), spec.get("focus_y", 0.5)
 
 
-def draw_label_chip(page_rgba, x, y, emphasis=False, accent=ACCENT, scale=1.0):
-    """Paint the visible 'ILLUSTRATION / IMAGINARY SCENE' chip on an RGBA page.
+def draw_label_chip(page_rgba, x, y, emphasis=True, accent=ACCENT, scale=1.0, label_sub=None):
+    """Paint the visible fictional-artwork banner on an RGBA page.
 
-    Standard: cream-white chip, ink tracked sans text, 1 px hairline border.
-    Emphasis (piece 02): accent-filled chip, white text, second line
-    'FICTIONAL ARTWORK · NOT A REAL HOTEL'.
+    Template standard (emphasis=True, the default on every piece): accent-filled
+    two-line banner, white text — 'ILLUSTRATION / IMAGINARY SCENE' and the second
+    line label_sub, or 'FICTIONAL ARTWORK · NOT A REAL HOTEL' when label_sub is
+    not set. emphasis=False keeps the older cream-white single-line chip.
     Returns the chip's bounding box (x0, y0, x1, y1).
     """
     s = scale
     if emphasis:
         f1 = sans(int(round(15 * s)), True)
         f2 = sans(int(round(12 * s)), True)
-        t1, t2 = LABEL, LABEL_WARN
+        t1, t2 = LABEL, label_sub or LABEL_WARN
         tr1, tr2 = 2.0, 1.7
         pad_x, pad_y, gap = int(round(16 * s)), int(round(11 * s)), int(round(5 * s))
         w1, w2 = tw(t1, f1, tr1), tw(t2, f2, tr2)

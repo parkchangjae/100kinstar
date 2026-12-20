@@ -10,12 +10,12 @@ Reads <piece>/piece.json, writes:
     <piece>/first-frame-0.00s.png  the same frame as PNG
 
 Beat sheet (8.00 s, loop):
-    0.00-1.50  HOOK       frame-1 meme contrast + visible "ILLUSTRATION / IMAGINARY SCENE" chip
+    0.00-1.50  HOOK       frame-1 meme contrast + visible "ILLUSTRATION / IMAGINARY SCENE" banner
     1.50-3.60  CHARACTER  calm, low-energy reaction beat
     3.60-5.80  TAKEAWAY   one slow-travel packing tip
     5.80-7.65  SEND       send-to-a-friend line over the second character beat
     7.65-8.00  LOOP       crossfade back into the frame-1 hook (identical pan phase at t=8.0 and t=0.0)
-All beats carry the painting plate, the fictional-artwork chip and the running head.
+All beats carry the painting plate, the fictional-artwork banner and the running head.
 The MP4 is silent on purpose: music is added from Meta Sound Collection only.
 """
 import os
@@ -86,7 +86,8 @@ def render_scene(piece, piece_dir, accent, key, texts, art_cache, zoom, cx, cy):
     d.rectangle([PLATE[0], PLATE[1], PLATE[0] + PLATE[2] - 1, PLATE[1] + PLATE[3] - 1],
                 outline=(12, 12, 12, 26), width=1)
     draw_label_chip(page, PLATE[0] + 20, PLATE[1] + 20,
-                    emphasis=piece.get("label_emphasis", False), accent=accent, scale=1.08)
+                    emphasis=piece.get("label_emphasis", True), accent=accent, scale=1.08,
+                    label_sub=piece.get("label_sub"))
     d = ImageDraw.Draw(page)
     draw_line(d, (TEXT_X, KICKER_Y), texts["kicker"].upper(), sans(16, True), accent,
               tracking=3.4, anchor="ma")

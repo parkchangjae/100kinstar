@@ -12,9 +12,9 @@ Reads <piece>/piece.json and <piece>/art/*.jpg, writes:
     <piece>/slides/05-close.png
 
 Template (v1, Dec 2026):
-    01 Cover      painting plate + visible "ILLUSTRATION / IMAGINARY SCENE" chip
+    01 Cover      painting plate + visible "ILLUSTRATION / IMAGINARY SCENE" banner
                   + place kicker + <=6-word meme line + <=6-word contrast line
-    02-03 Beats   painting plate (same chip) + kicker + calm low-energy reaction
+    02-03 Beats   painting plate (same banner) + kicker + calm low-energy reaction
     04 Takeaway   painting plate + one-line slow-travel packing tip + checklist card
     05 Close      vignette + send-to-a-friend line + fictional-illustration note
 """
@@ -69,9 +69,9 @@ def paste_plate(page, piece_dir, piece, art_key, box, accent, chip_scale=1.0):
     # hairline frame around the plate
     d = ImageDraw.Draw(page)
     d.rectangle([x, y, x + w - 1, y + h - 1], outline=(12, 12, 12, 26), width=1)
-    # visible fictional-artwork chip
-    return draw_label_chip(page, x + 20, y + 20, emphasis=piece.get("label_emphasis", False),
-                           accent=accent, scale=chip_scale)
+    # visible fictional-artwork banner (accent two-line banner by default)
+    return draw_label_chip(page, x + 20, y + 20, emphasis=piece.get("label_emphasis", True),
+                           accent=accent, scale=chip_scale, label_sub=piece.get("label_sub"))
 
 
 def print_metrics(tag, end_y):

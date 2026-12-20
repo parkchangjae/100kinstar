@@ -4,7 +4,7 @@
   "reel_file": "reel-01-moon-pillow.mp4",
   "header_label": "DROWSY SUITCASE · 01",
   "accent": "#7A3226",
-  "label_emphasis": false,
+  "label_emphasis": true,
   "art": {
     "cover": { "src": "art/01-cover.jpg", "focus_x": 0.5, "focus_y": 0.5 },
     "beat1": { "src": "art/02-room.jpg", "focus_x": 0.5, "focus_y": 0.5 },

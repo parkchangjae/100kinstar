@@ -11,7 +11,7 @@ Every slide and every reel frame is **100% original painterly artwork** (created
 | File | What it does |
 | --- | --- |
 | `character-sheet.png` | Drowsy Suitcase character reference (front, side, sleepy pose). Used as the `--edit` base for every painting so the character stays the same. |
-| `drowsy_common.py` | Shared drawing helpers: fonts, tracked display/label text, headline fitting, painting crop, the fictional-artwork chip. |
+| `drowsy_common.py` | Shared drawing helpers: fonts, tracked display/label text, headline fitting, painting crop, the fictional-artwork banner. |
 | `build_carousel.py` | Renders the 5-slide 4:5 carousel (`1080x1350` PNG, pure `#FFFFFF` ground) for one piece folder. |
 | `build_reel.py` | Renders the 8.00 s 9:16 seamless-loop pilot Reel (`1080x1920` MP4, 30 fps, silent) + extracts `cover-frame1.jpg` and `first-frame-0.00s.png` from the encoded MP4. |
 | `make_preview.py` | Review sheets: `slides/contact-sheet.jpg` (5 slides in a row) and `preview-sheet.jpg` (5 frames pulled back out of the MP4 at 0.40 / 2.50 / 4.70 / 6.60 / 7.90 s). |
@@ -48,7 +48,7 @@ drafts/batch-drowsy-NN-<slug>/
 
 | Slide | Content | Layout |
 | --- | --- | --- |
-| 01 Cover | place kicker + meme contrast headline (≤ 6 words) + contrast sub-line (≤ 6 words) | running head `CAVIN` / `DROWSY SUITCASE · NN`; painting plate `936×756` at `(72,126)`; **chip `ILLUSTRATION / IMAGINARY SCENE`** on the plate at `(92,146)`; kicker at `y=918`; headline from `y=958`; footer `CAVIN PRESS · DROWSY SUITCASE · NN` / `FICTIONAL ILLUSTRATION · DEC 2026` |
+| 01 Cover | place kicker + meme contrast headline (≤ 6 words) + contrast sub-line (≤ 6 words) | running head `CAVIN` / `DROWSY SUITCASE · NN`; painting plate `936×756` at `(72,126)`; **banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL`** on the plate at `(92,146)`; kicker at `y=918`; headline from `y=958`; footer `CAVIN PRESS · DROWSY SUITCASE · NN` / `FICTIONAL ILLUSTRATION · DEC 2026` |
 | 02 Beat 1 | calm, low-energy reaction (kicker / short headline / one explanatory line) | same as 01 |
 | 03 Beat 2 | second reaction beat | same as 01 |
 | 04 Takeaway | one save-worthy slow-travel packing tip | painting plate `936×560`; kicker `SLOW-TRAVEL CHECKLIST · NN`; headline; checklist card `840×112` with ticked box + item; one note line under it |
@@ -66,7 +66,7 @@ drafts/batch-drowsy-NN-<slug>/
 
 Beats dip to white for 0.15 s between them (no double-exposed text). The running head `CAVIN` / `DROWSY SUITCASE · NN` is drawn after the beat blend so it never blinks. All ink sits inside `y ≈ 356–1470`, inside the 4:5 profile-grid crop (`y 285–1635`); the top ≈ 250 px and bottom ≈ 450 px stay clear for the Instagram UI.
 
-**Visible fictional-artwork label (every piece):** a cream-white chip `ILLUSTRATION / IMAGINARY SCENE` sits on the top-left of every painting plate (slides 1–4 and every reel beat). Piece `label_emphasis: true` (used on #02 World-Edge Waterfall Suite, Gemini's rule #43) switches the chip to an accent-filled two-line banner: **`ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL`**. Slide 5 and the reel SEND beat repeat `Illustration / imaginary scene.` under the send line, and the caption closes with a fictional-illustration `Sources:` note.
+**Visible fictional-artwork banner (every piece):** the accent-filled two-line banner sits on the top-left of every painting plate (slides 1–4 and every reel beat): **`ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL`**. It is the template default — `label_emphasis` defaults to `true` in `build_carousel.py` and `build_reel.py` — and was standardized across #01–#03 on 2026-12-20 at Muse's request (D-053 label fix: the hook line must read as fiction at grid size). An optional `piece.json` `"label_sub"` replaces the second line when the scene is not a hotel (#03 uses `FICTIONAL ARTWORK · NOT A REAL TRAIN`); `label_emphasis: false` falls back to the old single-line cream-white chip. Slide 5 and the reel SEND beat repeat `Illustration / imaginary scene.` under the send line, and the caption closes with a fictional-illustration `Sources:` note.
 
 ## 4 · Rules baked in
 
@@ -94,7 +94,7 @@ Needs Python 3 with Pillow + NumPy, and `ffmpeg`/`ffprobe` on PATH. Measured ren
 2. Create four paintings with the character sheet as the edit base (same style suffix on every prompt so the look stays locked):
    `images '<scene prompt>. Using this exact character design (Drowsy Suitcase …) and the same loose painterly oil-on-canvas brush style … No text, no lettering, no watermark, no signature, no logos.' --edit downloads/drowsy-character-sheet.png --out <raw>.png`
    — one cover scene, two character beats, one takeaway still life. Convert to `art/*.jpg` (quality 93, 1344×756).
-3. Copy a `piece.json`, edit `number`, `slug`, `reel_file`, `header_label`, `art` paths, and the `slides` copy: `cover` (kicker + ≤ 6-word meme headline + ≤ 6-word contrast line), `beat1`, `beat2`, `takeaway` (kicker / main / item / note / reel_sub), `close` (send / reel_send / signature / disclaimer). Set `label_emphasis: true` only when the scene could be mistaken for a real place.
+3. Copy a `piece.json`, edit `number`, `slug`, `reel_file`, `header_label`, `art` paths, and the `slides` copy: `cover` (kicker + ≤ 6-word meme headline + ≤ 6-word contrast line), `beat1`, `beat2`, `takeaway` (kicker / main / item / note / reel_sub), `close` (send / reel_send / signature / disclaimer). `label_emphasis` defaults to `true` (the accent two-line banner is standard on every plate); add `"label_sub"` to change the second line when the scene is not a hotel (e.g. `FICTIONAL ARTWORK · NOT A REAL TRAIN` on #03).
 4. Run the three commands from §5. Read `slides/contact-sheet.jpg` and `preview-sheet.jpg` (and the cover PNG) to check: painterly quality, legible type, clean margins, no overlapping or clipped text, chip label visible on the plate.
 5. Write `caption-nolink.md` and `LOCK.md` from the previous piece's files; check the caption is ≤ 1,250 characters with ≤ 5 hashtags and the hook inside the first 125 characters.
 6. Verify 0 Korean characters, `git add`, commit, push to `origin main`.
