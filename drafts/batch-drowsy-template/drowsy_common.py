@@ -4,8 +4,9 @@
 Used by build_carousel.py, build_reel.py and make_preview.py.
 
 Brand rules baked in here:
-  · pure white #FFFFFF ground, EB Garamond (SIL OFL, in fonts/) + Liberation Sans
-  · one oxblood accent, hairline rules, tracked sans labels
+  · pure white #FFFFFF ground, Plus Jakarta Sans (SIL OFL, in fonts/) for every
+    line — headlines, sublines, tracked labels, body and checklist cards
+  · one oxblood accent, hairline rules, tracked labels
   · every artwork plate carries a visible "ILLUSTRATION / IMAGINARY SCENE" chip
     (piece.json "label_emphasis": true adds "FICTIONAL ARTWORK · NOT A REAL HOTEL")
 """
@@ -15,9 +16,9 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONT_SERIF = os.path.join(HERE, "fonts", "EBGaramond.ttf")
-FONT_SANS = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
-FONT_SANS_B = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+FONT_DISPLAY = os.path.join(HERE, "fonts", "PlusJakartaSans.ttf")
+FONT_WEIGHTS = ("ExtraLight", "Light", "Regular", "Medium", "SemiBold",
+                "Bold", "ExtraBold")
 
 WHITE = (255, 255, 255)
 INK = (12, 12, 12)
@@ -46,24 +47,24 @@ def accent_of(piece):
     return hex_to_rgb(piece.get("accent", "#7A3226"))
 
 
-def serif(size, style="Bold"):
-    key = ("s", size, style)
+def display(size, weight="Medium"):
+    """Plus Jakarta Sans (variable, SIL OFL) at the named weight."""
+    if weight not in FONT_WEIGHTS:
+        weight = "Regular"
+    key = ("d", size, weight)
     if key not in _fc:
-        f = ImageFont.truetype(FONT_SERIF, size)
-        if style:
-            try:
-                f.set_variation_by_name(style)
-            except Exception:
-                pass
+        f = ImageFont.truetype(FONT_DISPLAY, size)
+        try:
+            f.set_variation_by_name(weight)
+        except Exception:
+            pass
         _fc[key] = f
     return _fc[key]
 
 
 def sans(size, bold=False):
-    key = ("n", size, bold)
-    if key not in _fc:
-        _fc[key] = ImageFont.truetype(FONT_SANS_B if bold else FONT_SANS, size)
-    return _fc[key]
+    """Small tracked labels — same family, Bold / Regular."""
+    return display(size, "Bold" if bold else "Regular")
 
 
 def tw(text, font, tracking=0.0):
@@ -105,8 +106,8 @@ def wrap(text, font, maxw, tracking=0.0):
     return lines
 
 
-def fit_lines(text, style, start, floor, maxw, max_lines, tracking=0.0):
-    """Largest serif size whose wrapped text fits maxw in <= max_lines lines.
+def fit_lines(text, weight, start, floor, maxw, max_lines, tracking=0.0):
+    """Largest display size whose wrapped text fits maxw in <= max_lines lines.
 
     text may also be a list of lines: they are kept as written (manual line
     breaks for balanced headlines) and only the size is fitted.
@@ -115,19 +116,19 @@ def fit_lines(text, style, start, floor, maxw, max_lines, tracking=0.0):
         size = start
         while size > floor and (
             len(text) > max_lines
-            or any(tw(ln, serif(size, style), tracking) > maxw for ln in text)
+            or any(tw(ln, display(size, weight), tracking) > maxw for ln in text)
         ):
             size -= 2
         return size, list(text)
     size = start
     while size > floor:
-        lines = wrap(text, serif(size, style), maxw, tracking)
+        lines = wrap(text, display(size, weight), maxw, tracking)
         if len(lines) <= max_lines and all(
-            tw(ln, serif(size, style), tracking) <= maxw for ln in lines
+            tw(ln, display(size, weight), tracking) <= maxw for ln in lines
         ):
             return size, lines
         size -= 2
-    return floor, wrap(text, serif(floor, style), maxw, tracking)
+    return floor, wrap(text, display(floor, weight), maxw, tracking)
 
 
 def fit_sans_lines(text, start, floor, maxw, max_lines, bold=False, tracking=0.0):

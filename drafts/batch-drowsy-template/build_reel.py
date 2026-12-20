@@ -29,9 +29,11 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from drowsy_common import (  # noqa: E402
-    ACCENT, HAIR, INK, MUTED, SOFT, WHITE, accent_of, crop_art, draw_label_chip,
-    draw_line, fit_lines, load_art, load_piece, sans, serif,
+    ACCENT, HAIR, INK, MUTED, SOFT, WHITE, accent_of, crop_art, display, draw_label_chip,
+    draw_line, fit_lines, load_art, load_piece, sans,
 )
+
+HEAD_TRACK = -1.5
 
 W, H = 1080, 1920
 FPS = 30
@@ -52,7 +54,7 @@ FADE_LOOP_IN = 0.20
 
 def header(page, piece):
     d = ImageDraw.Draw(page)
-    draw_line(d, (HEADER_X0, HEADER_Y), "CAVIN", serif(27), INK, tracking=7.5)
+    draw_line(d, (HEADER_X0, HEADER_Y), "CAVIN", display(25, "ExtraBold"), INK, tracking=7.5)
     draw_line(d, (HEADER_X1, HEADER_Y + 8), piece["header_label"], sans(13, True), MUTED,
               tracking=2.4, anchor="ra")
     d.line([(HEADER_X0, RULE_Y), (HEADER_X1, RULE_Y)], fill=HAIR, width=1)
@@ -88,16 +90,17 @@ def render_scene(piece, piece_dir, accent, key, texts, art_cache, zoom, cx, cy):
     d = ImageDraw.Draw(page)
     draw_line(d, (TEXT_X, KICKER_Y), texts["kicker"].upper(), sans(16, True), accent,
               tracking=3.4, anchor="ma")
-    size, lines = fit_lines(texts["main"], "Medium", 76, 44, W - 2 * 72, 3, tracking=-1.0)
+    size, lines = fit_lines(texts["main"], "SemiBold", 76, 44, W - 2 * 72, 3, tracking=HEAD_TRACK)
     y = MAIN_Y
     for ln in lines:
-        draw_line(d, (TEXT_X, y), ln, serif(size, "Medium"), INK, anchor="ma")
-        y += size * 1.10
+        draw_line(d, (TEXT_X, y), ln, display(size, "SemiBold"), INK,
+                  tracking=HEAD_TRACK, anchor="ma")
+        y += size * 1.16
     y += 16
-    ssize, slines = fit_lines(texts["sub"], "Regular", 42, 30, W - 2 * 90, 2)
+    ssize, slines = fit_lines(texts["sub"], "Regular", 36, 28, W - 2 * 90, 2)
     for ln in slines:
-        draw_line(d, (TEXT_X, y), ln, serif(ssize, "Regular"), SOFT, anchor="ma")
-        y += ssize * 1.28
+        draw_line(d, (TEXT_X, y), ln, display(ssize, "Regular"), SOFT, anchor="ma")
+        y += ssize * 1.36
     return page.convert("RGB"), int(y)
 
 

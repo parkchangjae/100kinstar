@@ -25,8 +25,8 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from drowsy_common import (  # noqa: E402
-    ACCENT, HAIR, INK, MUTED, SOFT, WHITE, accent_of, crop_art, draw_label_chip,
-    draw_line, fit_lines, fit_sans_lines, load_art, load_piece, sans, serif, tw, wrap,
+    ACCENT, HAIR, INK, MUTED, SOFT, WHITE, accent_of, crop_art, display, draw_label_chip,
+    draw_line, fit_lines, fit_sans_lines, load_art, load_piece, sans, tw, wrap,
 )
 
 W, H = 1080, 1350
@@ -34,11 +34,12 @@ M = 72
 HEADER_Y = 50
 RULE_Y = 98
 FOOT_RULE_Y = 1280
+HEAD_TRACK = -1.2
 
 
 def header(img, piece, accent):
     d = ImageDraw.Draw(img)
-    draw_line(d, (M, HEADER_Y), "CAVIN", serif(26), INK, tracking=7.0)
+    draw_line(d, (M, HEADER_Y), "CAVIN", display(24, "ExtraBold"), INK, tracking=7.0)
     draw_line(d, (W - M, HEADER_Y + 10), piece["header_label"], sans(13.5, True), MUTED,
               tracking=2.2, anchor="ra")
     d.line([(M, RULE_Y), (W - M, RULE_Y)], fill=HAIR, width=1)
@@ -84,16 +85,17 @@ def story_slide(piece_dir, piece, accent, art_key, txt, out_path):
     maxw = W - 2 * M
     draw_line(d, (W / 2, 918), txt["kicker"].upper(), sans(16, True), accent,
               tracking=3.4, anchor="ma")
-    size, lines = fit_lines(txt["main"], "Medium", 68, 44, maxw, 2, tracking=-1.0)
+    size, lines = fit_lines(txt["main"], "SemiBold", 68, 44, maxw, 2, tracking=HEAD_TRACK)
     y = 958
     for ln in lines:
-        draw_line(d, (W / 2, y), ln, serif(size, "Medium"), INK, anchor="ma")
-        y += size * 1.10
-    y += 18
-    ssize, slines = fit_lines(txt["sub"], "Regular", 38, 28, maxw - 40, 2)
+        draw_line(d, (W / 2, y), ln, display(size, "SemiBold"), INK,
+                  tracking=HEAD_TRACK, anchor="ma")
+        y += size * 1.16
+    y += 16
+    ssize, slines = fit_lines(txt["sub"], "Regular", 34, 26, maxw - 40, 2)
     for ln in slines:
-        draw_line(d, (W / 2, y), ln, serif(ssize, "Regular"), SOFT, anchor="ma")
-        y += ssize * 1.28
+        draw_line(d, (W / 2, y), ln, display(ssize, "Regular"), SOFT, anchor="ma")
+        y += ssize * 1.36
     print_metrics(os.path.basename(out_path), y)
     page.convert("RGB").save(out_path, optimize=True)
     return out_path
@@ -106,11 +108,12 @@ def takeaway_slide(piece_dir, piece, accent, txt, out_path):
     maxw = W - 2 * M
     draw_line(d, (W / 2, 722), txt["kicker"].upper(), sans(16, True), accent,
               tracking=3.4, anchor="ma")
-    size, lines = fit_lines(txt["main"], "Medium", 66, 42, maxw, 2, tracking=-1.0)
+    size, lines = fit_lines(txt["main"], "SemiBold", 66, 42, maxw, 2, tracking=HEAD_TRACK)
     y = 762
     for ln in lines:
-        draw_line(d, (W / 2, y), ln, serif(size, "Medium"), INK, anchor="ma")
-        y += size * 1.10
+        draw_line(d, (W / 2, y), ln, display(size, "SemiBold"), INK,
+                  tracking=HEAD_TRACK, anchor="ma")
+        y += size * 1.16
     # checklist card
     y += 28
     card_w, card_h = 840, 112
@@ -122,10 +125,10 @@ def takeaway_slide(piece_dir, piece, accent, txt, out_path):
     # tick mark: one small check inside the box = "pack this"
     d.line([(bx + 10, by + 23), (bx + 19, by + 32), (bx + 35, by + 12)], fill=accent,
            width=4, joint="curve")
-    item_size = 46
-    while tw(txt["item"], serif(item_size, "SemiBold")) > card_w - 150 and item_size > 30:
+    item_size = 40
+    while tw(txt["item"], display(item_size, "SemiBold")) > card_w - 150 and item_size > 26:
         item_size -= 2
-    draw_line(d, (bx + bs + 30, y + card_h / 2), txt["item"], serif(item_size, "SemiBold"),
+    draw_line(d, (bx + bs + 30, y + card_h / 2), txt["item"], display(item_size, "SemiBold"),
               INK, anchor="lm")
     y += card_h + 24
     note_size, note_lines = fit_sans_lines(txt["note"], 24, 18, card_w - 20, 2)
@@ -150,16 +153,16 @@ def close_slide(piece_dir, piece, accent, txt, out_path):
 
     draw_line(d, (W / 2, 578), piece["header_label"], sans(16, True), accent,
               tracking=3.4, anchor="ma")
-    size, lines = fit_lines(txt["send"], "Medium", 60, 40, 900, 3, tracking=-0.8)
+    size, lines = fit_lines(txt["send"], "SemiBold", 52, 36, 900, 3, tracking=-1.0)
     y = 624
     for ln in lines:
-        draw_line(d, (W / 2, y), ln, serif(size, "Medium"), INK, anchor="ma")
-        y += size * 1.12
+        draw_line(d, (W / 2, y), ln, display(size, "SemiBold"), INK, tracking=-1.0, anchor="ma")
+        y += size * 1.16
     y += 24
     d.line([(W / 2 - 48, y), (W / 2 + 48, y)], fill=accent, width=2)
-    y += 30
-    draw_line(d, (W / 2, y), txt["signature"], serif(42, "Medium"), INK, anchor="ma")
-    y += 76
+    y += 28
+    draw_line(d, (W / 2, y), txt["signature"], display(38, "SemiBold"), INK, anchor="ma")
+    y += 70
     dsize, dlines = fit_sans_lines(txt["disclaimer"], 21, 16, 840, 2)
     for ln in dlines:
         draw_line(d, (W / 2, y), ln, sans(dsize), MUTED, anchor="ma")
