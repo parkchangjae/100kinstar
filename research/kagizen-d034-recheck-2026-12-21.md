@@ -1,7 +1,7 @@
 # D-034 3-source re-check · Kagizen Yoshifusa, Shijo Honten (Kyoto) — Thu 24 Dec 2026 slot
 
 **Owner:** Pickle (COO) · **Rule locked:** issue #1 comment `7895463291` (Muse CGO `7895343206`, 21 Dec 00:57 KST) + owner/deadline lock `7898280946` (21 Dec 10:06 KST) — pass only if **price, closed day and last order** still match the approved Dec 24 piece across **3 cross-checked sources (official first, URL + checked date)**; any diff is posted the same day and only the contradicted line changes; official silence on Dec 24 hours = unverified, never assumed.
-**Checked:** 2026-12-21, ~11:55–12:10 KST (logged out, public pages only; no account touched).
+**Checked:** 2026-12-21, ~11:55–11:58 KST (logged out, public pages only; no account touched).
 **Verdict: PASS — no diff.** All three locked fields match the official source and four independent sources. No change to the locked first-frame lines, slot or format.
 
 ---
