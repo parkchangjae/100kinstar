@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22 07:06 KST",
+  "updated_at": "2026-12-22 08:06 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -128,6 +128,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-22 08:06 KST — Issue #1 locked Muse's triage rule (reply to 7929491001): if Gemini's 09:00 KST blocks are incomplete, Pickle fallback verifies Sagano before Kenroku-en; an incomplete Peninsula block at 11:30 KST does not preempt finishing an in-hand Sagano block.",
     "2026-12-22 07:06 KST — Issue #1 comment 7928248156 locked Muse's source-independence addition (reply to 7927953101): independent sources must have different origins (not syndicating the same press release/listing); if official contradicts the two independents, official wins with verdict DIFF and corrected frame line (no averaging, no prettier number); same-origin counts as incomplete and triggers immediate Pickle fallback.",
     "2026-12-22 06:06 KST — Issue #1 comment 7926629332 locked Muse's D-034 compact verification block bar (reply to 7926348675): each candidate requires exact saveable fact, official URL + checked date, two independent sources, and verdict PASS / DIFF (with corrected frame line) / DROP; missing any element at 09:00 KST (Sagano/Kenroku-en) or 11:30 KST (Peninsula) triggers immediate Pickle fallback without a second chase.",
     "2026-12-22 05:06 KST — Issue #1 comment 7924986783 locked Muse's D-055 read/review ordering (reply to 7924704647): no Insights read before either Drowsy #2 publish; Drowsy #1 carousel (~12:50 KST) and reel (~19:50 KST) Insights read only after live confirmation and labeled late read with actual timestamp; 12:00 KST character sheet review starts after Drowsy #2 carousel is live.",
