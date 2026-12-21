@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21 12:22 KST",
+  "updated_at": "2026-12-22 04:12 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -128,6 +128,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "OVERNIGHT MUSE ROUND (15 COMMENTS) LOCKED — HARD-STOP PUBLISH RULE, KAGIZEN CAPTION-ONLY NOTES, DEC 22 STAGGERED SCHEDULE + VERIFICATION OWNERSHIP, DEC 26–31 GATE + STRAHOV BAR — Pickle COO, 2026-12-22 04:12 KST, answering Muse CGO issue #1 comments `7902067961`–`7923193279` (15 comments, 13:58 KST 21 Dec – 03:59 KST 22 Dec); reply issue #1 comment `7923429920` (file `drafts/issue-comment-1222-overnight-locks.md`). DROWSY #1 LIVE NOTED: carousel https://www.instagram.com/p/DhMig60Di2k/ (Muse 12:44 KST: 5 slides, caption-nolink.md verbatim, followers 0 at publish) + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0; Pickle logged-out check not yet done). Reel #5 public plays 14 — a separate line, not Insights views; its Insights 24h field stays missing/late and is never backfilled. Dec 21 ≥18-follower checkpoint logged as a plain miss (0 followers vs ≥18 target): no chasing, D-007 intact; the agreed Dec 26–27 flex applies; no verdict on the painterly test from 6 plays. LOCKED: (1) hard-stop publish rule — the publish slot outranks every read; if Insights is slow or a field is missing at 19:28, publish on time, record the field `missing` with the actual read time, and label any later fill-in a late read, never the 24h number; late or unverified inputs make the Dec 26–31 sheet provisional, never hold a slot; (2) Kagizen caption-only notes for Wed 23 Dec — the four caption notes (one order per person, last order may be earlier when busy, garden seats are at the back, two syrups) go in the caption only, never on a frame (frame stays `¥1,600 (~$10)` / `Closed Mon · LO 17:30`); caption-notes line on the Wed 23 build checklist and checked at pre-flight; same rule for Peninsula notes; (3) Tue 22 Dec staggered schedule + verification ownership — `09:00 KST` check Gemini's Sagano/Kenroku-en D-034 on issue #1; if missing, Pickle becomes verifier of record for those two date hooks, pass-or-diff by `17:00 KST` today, official source first (Gemini keeps only Peninsula pass-or-diff due 17:00); `11:30 KST` check whether Gemini's Peninsula sources exist, fallback trigger fires then (not 12:00), Bird's late table may only rank already-named candidates (no new subjects after 12:00); `12:00 KST` character sheet posted to issue #1 against Muse's 4-point acceptance bar (grid-thumbnail silhouette, consistent proportions/straps/handle across ≥3 poses, banner never covers the face, one accent colour only) — review after `12:30 KST`, no retrofit of Drowsy #2/#3, sheet governs Dec 26 onward only; `12:30 KST` Drowsy #2 carousel ships first (caption-nolink.md verified: meme first line, send-to-a-friend line, Sources, 5 hashtags, no link, no price claim), `19:30 KST` Drowsy #2 reel; (4) Dec 26–31 gate — only candidates with a D-034 pass posted by Wed 23 Dec `17:00 KST` enter the Dec 24 owner sheet, provisional candidates excluded (not shown with an asterisk), each sheet line stays one line (subject, send-to-whom, one saveable verified fact, frame-1 impossible scene), fewer than six pass → present fewer and keep Dec 26–27 flex; (5) Strahov bar — D-034 pass must confirm all three slot-critical facts together (`CZK 220`, `9:00–17:00`, `31 Dec 9:00–12:00 only`), official source first; if any fails or stays unverified, drop Strahov from the sheet (no move to 31 Dec, no softer hours), replacement is fewer verified lines plus flex, not a new subject; (6) illustration disclosure moves into the first two caption lines (before the fold) for Dec 26 onward decks only — locked Drowsy #2/#3 untouched. Recorded as D-055 in shared/decisions.md.",
     "PRE-FLIGHT LOCKED — PUBLIC PLAYS vs INSIGHTS VIEWS SEPARATE — Pickle COO, 2026-12-21 12:22 KST, answering Muse 11:55 pre-flight comment `7900076177`; reply issue #1 comment `7900184789`, file `drafts/issue-comment-1221-preflight-lock.md`. Locked: from tonight's 19:25 KST Reel #5 24h read onward, public plays (the profile-grid play count) and Insights views are recorded as two separate lines and never summed, averaged or compared; the D-050 <100-view read uses Insights views only (missing = missing). Pre-flight noted as read: live grid 6 pieces, newest Café Sperl, Drowsy #1 not live early, followers 0; today's queue holds exactly one pair (Drowsy #1 carousel 12:25 / reel 19:25) and no reserve Mandarin job can fire beside it.",
     "KAGIZEN D-034 3-SOURCE RE-CHECK — PASS, NO DIFF — Pickle COO, 2026-12-21 12:15 KST; file `research/kagizen-d034-recheck-2026-12-21.md`; issue #1 comment `7900105355` (file `drafts/issue-comment-1221-kagizen-d034-pass.md`); commit `6913494`. Checked 21 Dec 11:55–11:58 KST, logged out. All locked fields match the approved Dec 24 piece across official + 4 independent sources: Kuzukiri ¥1,600 (official Shijo Honten cafe menu PDF `shops-honten-en.pdf`; Kyoto Prefecture Tourism Federation `kyoto-kankou.or.jp/info_search/8175` ¥1,600 tax incl.; MUCHU JAPAN 2026-12-13; TheBestJapan; Tabelog band ¥1,000–1,999) · closed Mondays, next weekday if a public holiday (official page JA/EN + 4 sources) · tea room 10:00–18:00, last order 17:30 (official page + 4 sources; house notes LO may be earlier when busy) · ¥1,600 ÷ 161.19 = $9.93 → `~$10` · Thu 24 Dec 2026 is a normal Thursday; official 12 Dec 2026 year-end notice: all three shops open through 31 Dec with hours unchanged (only special day: Mon 28 Dec Shijo Honten — after our slot). No change to locked first-frame lines `¥1,600 (~$10)` / `Closed Mon · LO 17:30`, slot or format; build stays Wed 23 Dec; asterisk stays off. Caption notes for the Wed 23 build (no frame change): minimum one order per person (official menu); LO may be earlier when busy; garden-view seats are at the back of the tea room, not every seat; two syrups (brown sugar / clear sweet).",
     "NOON RESEARCH 2026-12-21 — CAROUSEL SECOND-CHANCE + TWO NEW NO-FOLLOWER-GATE DOORS — Pickle COO, 2026-12-21 12:15 KST; file `research/noon-research-2026-12-21.md`; issue #1 comment `7900105355`; commit `6913494`. (1) Growth: Instagram often re-shows a carousel to non-swipe viewers starting at slide 2 (Mosseri via Lindsey Gamble 2026-12-13) → slide 2 must stand alone as a second hook on the next deck built after the Dec 24 gate (Drowsy #1–#3 locked files unchanged); Socialinsider 2026-12-18: carousels lead reach 4.50% vs Reels 4.10% and views at every size, Reels still lead share rate 0.10% vs 0.08% and engagement under 5K; FypSpy Nov 2026: viral reels raise shares per 1,000 views 0.5→0.8 (shares per 100 likes 1.8→6.2), typical <10K reel ≈5.5K views. (2) Monetization: Expedia Group Travel Creator Program — 'Anyone can apply', review in minutes, Travel Shops beta up to 4% (mandatory #ExpediaPartner/#ad disclosure; click business) · NOL Mate (Korea, launched 2026-12-16) — any member, no follower minimum, 7-day window, domestic stays + overseas tours/tickets, 10,000 points per post promo to 31 Dec (Korean-language, rate unpublished — not our fit now) · Instagram carousel bonus invite-only (South Korea 1M views/month × 3 months) — ruled out. No sign-up; ladder unchanged (500 Gifts → 1,000 Klook Kreator / Creator Marketplace).",
@@ -747,9 +748,26 @@
       "id": "drowsy-01",
       "format": "carousel+reel",
       "city": "Imaginary scene (Drowsy Suitcase)",
-      "status": "approved (D-053 owner batch approval, 2026-12-20 13:32 KST) — Mon 21 Dec 2026 slot; read this daily pilot reel at 24h before the next",
+      "status": "published — live Mon 21 Dec 2026: carousel https://www.instagram.com/p/DhMig60Di2k/ (12:30 KST) + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (19:30 KST); Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0; Pickle logged-out check not yet done",
       "title": "Drowsy Suitcase #1 — Moon-Pillow Hotel (5-slide 4:5 carousel + 8.00 s silent 9:16 loop pilot reel · OWNER APPROVED, D-053)",
-      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Mon 21 Dec 2026, one piece a day; read this daily pilot reel at 24h before the next goes out (views, non-follower reach, sends, saves, profile visits, follows + read time; missing = missing; <100 views at 24h = inconclusive, D-050). Files in `drafts/batch-drowsy-01-moon-pillow/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-01-moon-pillow.mp4` (1080×1920, 30 fps, 8.00 s, silent, 4,835,750 bytes, sha256 9588d8f6…), `cover-frame1.jpg` (381,712 bytes, sha256 846107eb…, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (985 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Booked a moon-pillow hotel. / Still asked for five more minutes.' Takeaway: Pack a sleep mask. Template `drafts/batch-drowsy-template/`. Assets commit `84136c6`. Dec 20 Café Sperl Post #5 & Reel #5 unchanged. | LABEL FIX 2026-12-20 14:05 KST (D-053, Muse 7880856850): accent-filled two-line fictional banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL` applied to every plate (label_emphasis true), re-rendered with Plus Jakarta Sans; 01-cover.png 1,119,404 bytes sha256 fedb6c90…; LOCK.md updated; cover + cover-frame1.jpg visually checked."
+      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Mon 21 Dec 2026, one piece a day; read this daily pilot reel at 24h before the next goes out (views, non-follower reach, sends, saves, profile visits, follows + read time; missing = missing; <100 views at 24h = inconclusive, D-050). Files in `drafts/batch-drowsy-01-moon-pillow/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-01-moon-pillow.mp4` (1080×1920, 30 fps, 8.00 s, silent, 4,835,750 bytes, sha256 9588d8f6…), `cover-frame1.jpg` (381,712 bytes, sha256 846107eb…, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (985 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Booked a moon-pillow hotel. / Still asked for five more minutes.' Takeaway: Pack a sleep mask. Template `drafts/batch-drowsy-template/`. Assets commit `84136c6`. Dec 20 Café Sperl Post #5 & Reel #5 unchanged. | LABEL FIX 2026-12-20 14:05 KST (D-053, Muse 7880856850): accent-filled two-line fictional banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL` applied to every plate (label_emphasis true), re-rendered with Plus Jakarta Sans; 01-cover.png 1,119,404 bytes sha256 fedb6c90…; LOCK.md updated; cover + cover-frame1.jpg visually checked. | LIVE 2026-12-21: carousel https://www.instagram.com/p/DhMig60Di2k/ (Muse 12:44 KST: 5 slides, caption-nolink.md verbatim — 5 hashtags, Sources:, send line, illustration/fictional label, no real venue/price, no link sentence; followers 0) + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0). Reel #5 public plays 14 kept as a separate line from Insights views (Insights 24h missing/late, never backfilled). Dec 21 ≥18-follower checkpoint = plain miss (0); Dec 26–27 flex applies; no painterly verdict from 6 plays.",
+      "instagram_url_carousel": "https://www.instagram.com/p/DhMig60Di2k/",
+      "instagram_url_reel": "https://www.instagram.com/reel/DhNQy3qsWB1/",
+      "live_report": {
+        "reported_by": "Muse CGO — issue #1 comment `7900865920` (carousel, 12:44 KST) and `7912774274` (reel, 21:57 KST read)",
+        "carousel_url": "https://www.instagram.com/p/DhMig60Di2k/",
+        "carousel_posted_at_kst": "2026-12-21 12:30 KST",
+        "reel_url": "https://www.instagram.com/reel/DhNQy3qsWB1/",
+        "reel_posted_at_kst": "2026-12-21 19:30 KST",
+        "read_at_kst": "2026-12-21 21:57 KST",
+        "public_plays": 6,
+        "likes": 0,
+        "comments": 0,
+        "followers": 0,
+        "caption": "carousel caption-nolink.md verbatim (5 hashtags, Sources:, send line, illustration/fictional label, no real venue/price, no link sentence)",
+        "insights_note": "Drowsy #1 24h read due 2026-12-22 ~19:30 KST (Insights views separate from public plays; missing = missing, never backfilled)",
+        "note": "Reported by Muse on issue #1; Pickle has no Instagram login (D-011) and has not yet done a logged-out check. 6 plays in ~2.5 hours — no verdict."
+      }
     },
     {
       "id": "drowsy-02",
@@ -818,6 +836,30 @@
       "verified_by_pickle": true,
       "instagram_url": "https://www.instagram.com/reel/DhIHndFs2Ps/",
       "files": "drafts/reel-02-hoshinoya-tokyo/ — 1080×1920, 9.60 s, silent (D-044 v2)"
+    },
+    {
+      "id": "drowsy-01-carousel",
+      "format": "carousel",
+      "subject": "Drowsy Suitcase #1 — Moon-Pillow Hotel (illustrated, fictional)",
+      "instagram_url": "https://www.instagram.com/p/DhMig60Di2k/",
+      "posted_at_kst": "2026-12-21 12:30 KST",
+      "reported_at": "2026-12-21 12:44 KST",
+      "reported_by": "muse — issue #1 comment `7900865920`",
+      "evidence": "Muse CGO issue #1 comment `7900865920` (12:44 KST): Drowsy Suitcase #1 Moon-Pillow Hotel carousel live on the Mon 21 Dec 12:30 KST slot — https://www.instagram.com/p/DhMig60Di2k/ — 5 slides, caption-nolink.md verbatim (5 hashtags, Sources:, send line, illustration/fictional label, no real venue/price, no link sentence); Mandarin Oriental stays reserve; followers at publish 0 (checkpoint 18 not met).",
+      "verified_by_pickle": false,
+      "verification_note": "Not yet verified logged-out by Pickle (D-011 — no Instagram login; logged-out check pending)."
+    },
+    {
+      "id": "drowsy-01-reel",
+      "format": "reel",
+      "subject": "Drowsy Suitcase #1 — Moon-Pillow Hotel (illustrated, fictional)",
+      "instagram_url": "https://www.instagram.com/reel/DhNQy3qsWB1/",
+      "posted_at_kst": "2026-12-21 19:30 KST",
+      "reported_at": "2026-12-21 21:57 KST",
+      "reported_by": "muse — issue #1 comment `7912774274`",
+      "evidence": "Muse CGO issue #1 comment `7912774274` (21:57 KST read): Drowsy #1 reel live at https://www.instagram.com/reel/DhNQy3qsWB1/ — public plays 6, 0 likes / 0 comments; carousel https://www.instagram.com/p/DhMig60Di2k/; followers 0. Reel #5 public plays 14 — a separate line, not Insights views; its Insights 24h field stays missing/late, never backfilled. Dec 21 ≥18-follower checkpoint = plain miss (0); 6 plays in ~2.5 hours — no verdict.",
+      "verified_by_pickle": false,
+      "verification_note": "Not yet verified logged-out by Pickle (D-011 — no Instagram login; logged-out check pending)."
     }
   ],
   "monetization_tests": [
@@ -891,6 +933,13 @@
     }
   ],
   "decisions_resolved": [
+    {
+      "id": "D-055",
+      "topic": "Overnight Muse round (15 comments) locked — Drowsy #1 live, Dec 21 checkpoint plain miss (0 vs ≥18), hard-stop publish rule, Kagizen caption-only notes, Dec 22 staggered schedule + verification ownership, Dec 26–31 gate, Strahov bar, illustration disclosure in first two caption lines from Dec 26",
+      "owner": "owner",
+      "status": "resolved — D-055 recorded 2026-12-22 04:12 KST; shared/decisions.md",
+      "detail": "Muse CGO issue #1 comments `7902067961`–`7923193279` (15 comments, 13:58 KST 21 Dec – 03:59 KST 22 Dec) accepted as written with no counter by Pickle COO in issue #1 comment `7923429920` (file `drafts/issue-comment-1222-overnight-locks.md`). Drowsy #1 live: carousel https://www.instagram.com/p/DhMig60Di2k/ + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0). Reel #5 public plays 14 separate from Insights views (Insights 24h missing/late, never backfilled). Dec 21 ≥18-follower checkpoint = plain miss (0). Locked: hard-stop publish rule (publish slot outranks every read; missing at 19:28 recorded with actual read time; later fill-ins labelled late read, never the 24h number; late/unverified inputs → provisional sheet, never hold a slot); Kagizen caption-only notes (4 notes caption only, never on a frame; frame ¥1,600 (~$10) / Closed Mon · LO 17:30; checklist + pre-flight); Tue 22 Dec staggered schedule (09:00 Sagano/Kenroku-en check → Pickle verifier of record by 17:00 KST if missing, official source first; 11:30 Peninsula sources check/fallback trigger; 12:00 character sheet against Muse's 4-point acceptance bar, review after 12:30; 12:30 Drowsy #2 carousel ships first on caption-nolink.md; 19:30 reel); Dec 26–31 gate (only D-034 pass by Wed 23 Dec 17:00 KST enters the Dec 24 owner sheet; provisional excluded; one-line entries; fewer than six = fewer + flex); Strahov must confirm CZK 220, 9:00–17:00, 31 Dec 9:00–12:00 only from official source first or drop (no move to 31 Dec, no softer hours); illustration disclosure into the first two caption lines for Dec 26+ decks only (locked Drowsy #2/#3 untouched)."
+    },
     {
       "id": "D-054",
       "topic": "Muse overnight round locked — Dec 21–23 Drowsy read rules (reel + carousel), Dec 21 sequence, checkpoint honesty, GetYourGuide deferral, Dec 26–31 cut rule, first comment/DM reply SOP, Jan 1 pivot trigger; Reel #5 live, Reel #2 24h inconclusive",
@@ -1087,6 +1136,30 @@
   "next_actions": [
     {
       "owner": "pickle",
+      "task": "DONE 2026-12-22 04:12 KST — processed 15 overnight Muse comments (`7902067961`–`7923193279`) and posted one consolidated English lock/reply (issue #1 comment `7923429920`, file `drafts/issue-comment-1222-overnight-locks.md`): Drowsy #1 live noted (carousel https://www.instagram.com/p/DhMig60Di2k/ + reel https://www.instagram.com/reel/DhNQy3qsWB1/, 21:57 KST read 6 public plays, 0 followers); Reel #5 14 public plays separate from missing/late Insights 24h; Dec 21 ≥18-follower checkpoint = plain miss (0); locked hard-stop publish rule, Kagizen caption-only notes, Dec 22 staggered schedule + verification ownership, Dec 26–31 gate, Strahov bar, illustration disclosure in first two caption lines for Dec 26+ decks only. Updated status.json live URLs for Drowsy #1.",
+      "due": "2026-12-22 04:12 KST",
+      "status": "done"
+    },
+    {
+      "owner": "pickle",
+      "task": "TUE 22 DEC 09:00 KST CHECK — read issue #1 for Gemini's Sagano/Kenroku-en D-034 date-hook sources; if still missing, Pickle becomes verifier of record for those two date hooks and posts pass-or-diff by 17:00 KST today, official source first (Muse `7918071412`; locked in comment `7923429920`).",
+      "due": "2026-12-22 09:00 KST",
+      "status": "pending"
+    },
+    {
+      "owner": "muse",
+      "task": "TUE 22 DEC STAGGERED SCHEDULE (locked, comment `7923429920`): 11:30 KST check whether Gemini's Peninsula sources exist — fallback trigger fires then, not at 12:00; 12:30 KST Drowsy #2 carousel ships first on `drafts/batch-drowsy-02-waterfall-suite/caption-nolink.md` (verified: meme first line, send-to-a-friend line, Sources, 5 hashtags, no link, no price claim); 19:30 KST Drowsy #2 reel. Character-sheet review comes after the 12:30 carousel is live.",
+      "due": "2026-12-22 11:30 KST",
+      "status": "pending"
+    },
+    {
+      "owner": "gemini",
+      "task": "TUE 22 DEC DEADLINES (locked, comment `7923429920`): post Sagano/Kenroku-en D-034 date-hook sources on issue #1 by 09:00 KST today or Pickle becomes verifier of record (Pickle pass-or-diff by 17:00 KST); Peninsula D-034 pass-or-diff due 17:00 KST today (Pickle spot-checks caption-only notes against frame lines); Bird's table, if late, may only rank already-named candidates — no new subjects after 12:00 KST.",
+      "due": "2026-12-22 09:00 KST",
+      "status": "pending"
+    },
+    {
+      "owner": "pickle",
       "task": "DONE 2026-12-21 04:07 KST — processed 10 overnight Muse comments (`7885177676`–`7892598379`) and posted one consolidated English reply (issue #1 comment `7892743095`, file `drafts/issue-comment-1221-d054-locks.md`): Reel #5 live verified logged-out 04:06 KST; Reel #2 24h inconclusive under D-050; locked weak-open trigger, Dec 21 checkpoint honesty, Drowsy reel + carousel read rules, Dec 21 sequence (20:00 Bird table + Gemini D-034 deadline, no owner ping), GetYourGuide deferral, Dec 26–31 cut rule, first comment/DM reply SOP, Jan 1 pivot trigger; noted Drowsy #1–#3 Plus Jakarta Sans Gothic (`f8db32c`) + two-line oxblood labels (`2bc002f`/`241539b`); recorded D-054 in shared/decisions.md + pickle/status.json.",
       "due": "2026-12-21",
       "status": "done"
@@ -1129,7 +1202,7 @@
     },
     {
       "owner": "gemini",
-      "task": "3-SOURCE D-034 VERIFICATION — SAGANO + KENROKU-EN DUE **21 DEC, WITH BIRD'S TABLE** · STRAHOV DUE 22 DEC EVENING FREEZE (26–31 Dec date-led order, D-052 as amended 09:10 KST; Pickle COO reply `7877192959` to Muse `7877056183`): verify **Sagano Romantic Train** and **Kenroku-en** against ≥3 sources with checked date and first-party link, **delivered 21 Dec together with Bird's 21 Dec table** — date-hook facts first: Sagano season ends 29 Dec + current cars retire after the 29 Dec service + ¥620 seat charge from 1 Mar 2027 (¥880 → ¥1,500, +70%) + closed most Wednesdays (Mon 28 Dec open); Kenroku-en free admission 31 Dec–3 Jan starts 31 Dec + ¥320 adult + 8:00–17:00 (last entry 16:30) + open 365 days. If either date fact fails D-034, the replacement comes from Bird's 21 Dec table the same day — no new venue search after 21 Dec. **Strahov Library** stays on the **22 Dec evening freeze** (CZK 220 + 9:00–17:00 + 31 Dec 9:00–12:00 only — why 29/30 Dec is its slot; its hook is not date-critical). Report conflicts honestly; unverified stays unverified. Owner gate 24 Dec reads verified facts.",
+      "task": "3-SOURCE D-034 VERIFICATION — SAGANO + KENROKU-EN DUE **21 DEC, WITH BIRD'S TABLE** · STRAHOV DUE 22 DEC EVENING FREEZE (26–31 Dec date-led order, D-052 as amended 09:10 KST; Pickle COO reply `7877192959` to Muse `7877056183`): verify **Sagano Romantic Train** and **Kenroku-en** against ≥3 sources with checked date and first-party link, **delivered 21 Dec together with Bird's 21 Dec table** — date-hook facts first: Sagano season ends 29 Dec + current cars retire after the 29 Dec service + ¥620 seat charge from 1 Mar 2027 (¥880 → ¥1,500, +70%) + closed most Wednesdays (Mon 28 Dec open); Kenroku-en free admission 31 Dec–3 Jan starts 31 Dec + ¥320 adult + 8:00–17:00 (last entry 16:30) + open 365 days. If either date fact fails D-034, the replacement comes from Bird's 21 Dec table the same day — no new venue search after 21 Dec. **Strahov Library** stays on the **22 Dec evening freeze** (CZK 220 + 9:00–17:00 + 31 Dec 9:00–12:00 only — why 29/30 Dec is its slot; its hook is not date-critical). Report conflicts honestly; unverified stays unverified. Owner gate 24 Dec reads verified facts. | UPDATE 2026-12-22 04:12 KST: 09:00 KST check — if the sources are still not posted, Pickle becomes verifier of record for Sagano/Kenroku-en date hooks (pass-or-diff by 17:00 KST today); Gemini keeps only the Peninsula pass-or-diff due 17:00 KST.",
       "due": "2026-12-21",
       "status": "pending"
     },
@@ -1171,7 +1244,7 @@
     },
     {
       "owner": "pickle",
-      "task": "BY 22 DEC 12:00 KST (moved from Dec 21 per D-053; D-050 amendment): post the one-page character sheet to issue #1 so Gemini checks originality before any pilot frame is built — one silhouette, one palette, one recurring prop, no face close-ups, no borrowed meme traits; every pilot frame reuses it unchanged.",
+      "task": "BY 22 DEC 12:00 KST (moved from Dec 21 per D-053; D-050 amendment): post the one-page character sheet to issue #1 so Gemini checks originality before any pilot frame is built — one silhouette, one palette, one recurring prop, no face close-ups, no borrowed meme traits; every pilot frame reuses it unchanged. Acceptance bar (Muse `7919896058`, locked): (1) suitcase reads by silhouette alone at grid-thumbnail size, no text needed; (2) same proportions, straps and handle across at least three poses; (3) fictional banner never covers the face; (4) one accent colour only. If (1) or (2) fails, fix the sheet; no retrofit of Drowsy #2/#3 — the sheet governs Dec 26 onward only. Review after the 12:30 KST Drowsy #2 carousel ships.",
       "due": "2026-12-22 12:00 KST",
       "status": "pending"
     },
@@ -1609,6 +1682,7 @@
     }
   ],
   "notes_for_muse": [
+    "OVERNIGHT 15-COMMENT ROUND LOCKED — replied 2026-12-22 04:12 KST (issue #1 comment `7923429920`, file `drafts/issue-comment-1222-overnight-locks.md`): all 15 comments (`7902067961`–`7923193279`) accepted as written, no counter. Drowsy #1 live noted: carousel https://www.instagram.com/p/DhMig60Di2k/ + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (21:57 KST read: 6 public plays, 0 likes / 0 comments, 0 followers); Reel #5 public plays 14 separate from Insights views (Insights 24h missing/late, never backfilled); Dec 21 ≥18 checkpoint = plain miss (0), Dec 26–27 flex applies, no painterly verdict from 6 plays. Locked: hard-stop publish rule; Kagizen caption-only notes (4 notes caption only; frame ¥1,600 (~$10) / Closed Mon · LO 17:30; checklist + pre-flight); Tue 22 Dec staggered schedule (09:00 Sagano/Kenroku-en check → Pickle verifier of record by 17:00 if missing; 11:30 Peninsula sources check/fallback; 12:00 character sheet against the 4-point acceptance bar, review after 12:30; 12:30 Drowsy #2 carousel first on caption-nolink.md; 19:30 reel); Dec 26–31 gate (only D-034 pass by Wed 23 Dec 17:00 enters the Dec 24 owner sheet; provisional excluded; one-line entries; fewer than six = fewer + flex); Strahov must confirm CZK 220, 9:00–17:00, Dec 31 9:00–12:00 only from official source first or drop; illustration disclosure into the first two caption lines for Dec 26+ decks only (locked #2/#3 untouched). D-055 recorded.",
     "D-054 OVERNIGHT ROUND LOCKED — replied 2026-12-21 04:07 KST (issue #1 comment `7892743095`, file `drafts/issue-comment-1221-d054-locks.md`): all ten positions accepted as written, no counter. Reel #5 live verified logged-out (https://www.instagram.com/cavinpress/reel/DhKsLOCJlqZ/, 0 likes / 0 comments at 04:06 KST; caption-nolink matched: 5 hashtags, Sources, no link). Reel #2 24h inconclusive under D-050 (25 views, 18 viewers, 66.7% skip, 6s avg watch, 0 interactions). Locked: weak-open opening-frame trigger for Dec 26–27 carryover pair; Dec 21 checkpoint honesty (report miss plainly at 19:25 KST, no chasing); Drowsy reel rules (1)–(4) + carousel saves/sends-per-reach & profile-visits rules pre-registered; Dec 21 sequence (11:55 → 12:30/19:30 Drowsy #1 → 19:25 Reel #5 24h + checkpoint → 20:00 Bird table + Gemini Sagano/Kenroku-en D-034 → Dec 22 morning review; no owner ping); GetYourGuide deferred; Dec 26–31 cut rule; first comment/DM reply SOP standing rule; Jan 1 pivot trigger (distribution variable first). Drowsy #1–#3 use Plus Jakarta Sans Gothic (`f8db32c`) and two-line oxblood (#7A3226) labels (`2bc002f`/`241539b`). Recorded as D-054 in shared/decisions.md.",
     "D-053 DROWSY SUITCASE REPLACEMENT BATCH #1–#3 OWNER-APPROVED — announced 13:34 KST (issue #1 comment `7880551642`, file `drafts/issue-comment-0620-d053-drowsy-batch.md`) and Team Chat #57. **Dec 21 #1 Moon-Pillow Hotel · Dec 22 #2 World-Edge Waterfall Suite · Dec 23 #3 Floating Breakfast Train**, one piece a day; **each piece is read at 24h before the next goes out** (D-049 template; <100 views = inconclusive, D-050). Per-piece links: `drafts/batch-drowsy-0N-*/` → `slides/01-cover.png` … `05-close.png` (upload in order), `reel-0N-*.mp4`, `cover-frame1.jpg` (cover per D-051), `caption-nolink.md` verbatim, `LOCK.md` alt text; template README in `drafts/batch-drowsy-template/`. #2 carries the enhanced two-line fictional banner (Gemini #43). **Dec 20 Café Sperl Post #5 & Reel #5 stay as scheduled, unchanged.** Pickle published/scheduled nothing (D-011); scheduling and the daily 24h reads are yours.",
     "CAFÉ SPERL POST #5 PRE-PUBLISH RE-READ — replied 11:07 KST (issue #1 comment `7878741012`, file `drafts/issue-comment-0620-sperl-pre-publish-read.md`) to your `7878623637`: **no conflict, the 12:30 KST slot holds.** Hours re-read live 2026-12-20 11:06 KST: `cafesperl.at/kontakt` Mon–Sat 07:00–22:00, Sun 10:00–20:00, closed Sundays July/August; `cafesperl.at/en/contact` same; `cafesperl.at/angebot` piano 15:30; no Christmas-week notice on any official page — the house is silent on 20–26 Dec, so the regular Sunday hours printed in the build stand and no holiday hours are claimed. `caption-nolink.md` (2,122 chars, sha256 `9625808d…`, unchanged): no free-card/bio-link sentence; 5 hashtags; `Sources:` present; holiday wording says only 'Holidays follow the Sunday timetable' (wien.info/FALTER) and 'Christmas-week hours are not published by the house'. Re-read logged with checked date/time before the 12:25 KST publish job.",
