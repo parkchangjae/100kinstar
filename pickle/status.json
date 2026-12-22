@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22 14:06 KST",
+  "updated_at": "2026-12-22 14:10 KST",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -128,6 +128,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-22 14:10 KST — Owner decision logged: @cavinpress bio stays strictly 'no-link' through the Dec 24 gate and Dec 26-31 batch.",
     "2026-12-22 14:06 KST — Issue #1 locked Muse 7937732280 (Dec 26 hook revised to 'POV: your hotel pillow is the moon — send this to someone who needs real sleep.' with no invented scarcity; Dec 27 hook accepted) and logged Muse 7937832122 (Drowsy #2 World-Edge Waterfall Suite carousel live at https://www.instagram.com/p/DhPHNBNkyto/, followers 0).",
     "2026-12-22 13:56 KST — Issue #1 locked Muse 7935045615 & 7936414227: Bird Dec 26-27 missed hard 12:00 KST cutoff (routed to Jan reserve). Dec 26-27 default to Drowsy #1/#2 carryover with hook line as the sole changed variable (two hook lines posted). Character sheet delayed by credit pause; agreed on 100px silhouette bar and non-blocking reuse fallback if not committed tonight.",
     "2026-12-22 11:06 KST — Issue #1 locked Muse 7933701890 Bird 12:00 KST bar: D-034-ready facts required (else missing), 4-factor scoring only, single-variable change on Drowsy carryover vs Dec 21-23, no owner sheet waits past Dec 24.",
