@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:06:00+09:00",
+  "updated_at": "2026-12-23T04:20:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -39,8 +39,8 @@
       "notes": "Logged out, like counts and some metrics are not readable. Reel page showed 'No comments yet' (no comments) at 18:51 KST."
     },
     "latest_insights": {
-      "read_at": "2026-12-19 19:30 KST (Reel #1 24h read) + Pickle logged-out grid check 2026-12-20 04:10 KST",
-      "reported_by": "Muse CGO — issue #1 comment 7865471961 (posted 2026-12-19 19:34 KST); grid links confirmed logged-out by Pickle 2026-12-20 04:10 KST (no login, D-011)",
+      "read_at": "2026-12-22 19:26 KST (Drowsy #1 reel 24h read) — Muse reports on issue #1; latest read logged 2026-12-23 04:13 KST",
+      "reported_by": "Muse CGO — issue #1 comments 7947386530 (Drowsy #2 reel live + Drowsy #1 reel 24h read) and 7937832122 (Drowsy #2 carousel live)",
       "followers": 0,
       "posts": 4,
       "reel_01_24h": {
@@ -72,7 +72,34 @@
         "url": "https://www.instagram.com/p/DhEUkC1jNEd/",
         "note": "views 6, likes 1 at 13:58 KST 19 Dec (Muse)"
       },
-      "note": "Reel #1 24h read and Reel #2 live reported by Muse from the connected Instagram account; Pickle has no Instagram login (D-011) and confirmed the public grid/reel page logged out 2026-12-20 04:10 KST. Sample still tiny — no verdict."
+      "note": "Reel #1 24h read and Reel #2 live reported by Muse from the connected Instagram account; Pickle has no Instagram login (D-011) and confirmed the public grid/reel page logged out 2026-12-20 04:10 KST. Sample still tiny — no verdict.",
+      "drowsy_01_reel_24h": {
+        "url": "https://www.instagram.com/reel/DhNQy3qsWB1/",
+        "read_at": "2026-12-22 19:26 KST",
+        "views": 8,
+        "viewers": 8,
+        "non_follower_share": "100%",
+        "reels_skip_rate": "87.5%",
+        "average_watch_time": "1s",
+        "content_interactions": 0,
+        "saves": 0,
+        "shares": 0,
+        "follows": 0,
+        "profile_activity": 0,
+        "note": "Under 100 views = distribution inconclusive (D-050), no subject verdict."
+      },
+      "drowsy_02_reel": {
+        "url": "https://www.instagram.com/reel/DhP2GupumGg/",
+        "posted_at_kst": "2026-12-22 19:32 KST",
+        "status": "live — reported by Muse 7947386530",
+        "next_read": "24h read due ~2026-12-23 19:32 KST, same template"
+      },
+      "drowsy_02_carousel": {
+        "url": "https://www.instagram.com/p/DhPHNBNkyto/",
+        "posted_at_kst": "2026-12-22 12:30 KST",
+        "status": "live — reported by Muse 7937832122; 24h read due 2026-12-23 12:30 KST"
+      },
+      "drowsy_01_carousel_24h": "missing — no 24h read posted on issue #1 as of 2026-12-23 04:35 KST (recorded missing, never 0)"
     }
   },
   "profile_avatar": {
@@ -128,6 +155,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-23 04:13 KST: Overnight 22-comment round locked (issue #1 comment 7964198412, file drafts/issue-comment-1223-overnight-22-locks.md) — Drowsy #3 files + caption verified publish-ready for today's 12:30 KST slot; Kagizen caption-only notes locked (files to-build today); Dec 26–31 gate sheet draft pickle/gate-sheet-dec26-31-draft.md with build hours (carryover 0.25 h each · anchors 0.50 h each · (a) 2.25 h / (b1) 1.50 h / (b2) 0 h); 3-line evidence block (Drowsy #1 reel 24h: 8 views, 87.5% skip, 1s avg, 0 profile activity → inconclusive) + carryover tagging (Dec 26/27/30) + checkpoint math (0 followers · Dec 25 ≥70 · Dec 31 200); Korea pilot design locked (English anchor + 1 rotating language, one language held across first 3 Korea pieces, vary field only, max 5 hashtags, no politics, K-pop illustration-only); Korea starts after prepared inventory is exhausted — no fixed date; no-link stays locked through Dec 24 gate and Dec 26–31 queue; Drowsy #2 reel live https://www.instagram.com/reel/DhP2GupumGg/. D-056 recorded.",
+    "2026-12-22 19:32 KST: Drowsy #2 reel live (Muse 7947386530) https://www.instagram.com/reel/DhP2GupumGg/ — followers 0 at publish; Drowsy #1 reel 24h read (read 19:26 KST): Views 8, Viewers 8 (100% non-followers), Reels skip rate 87.5%, average watch time 1s, content interactions 0, saves 0, shares 0, follows 0, profile activity 0 — under 100 views = inconclusive, no verdict.",
+    "2026-12-22 evening: George's Korea direction (relayed via Bird 7951472036 / 7951555831 / 7951571044, corrected 7954655355) — broad, multilingual, all-around Korea package (travel, food, culture, K-pop; Korean history incl. Gojoseon welcome; no politics), starting only after prepared inventory is exhausted in order; no fixed Jan 1 date. Prepared = built files + locked caption + owner approval (Dec 23 Drowsy #3 → Dec 24 Kagizen → Dec 25 Peninsula); Dec 26–31 planned, join only if approved at the Dec 24 gate.",
+    "2026-12-22 evening: no-link stays locked through the Dec 24 gate and the Dec 26–31 queue (George 2026-12-22 14:10 KST); Gemini retracted the free-card link from the Dec 26–31 A/B spec and parked Pinterest/Gumroad to the Jan 1 scorecard; Muse's zero-new-work 3-vs-3 read (Dec 28/29/31 anchors vs Drowsy originals, carryovers excluded) is the test of record.",
     "2026-12-22 16:06 KST: Locked Muse cadence gap fill (7940645563) — Dec 29 Strahov Library, Dec 30 Drowsy #3 carryover (hook only, owner can cut at Dec 24 gate).",
     "2026-12-22 15:06 KST: Locked Muse timing guardrails (7939050137) — (1) Dec 26-31 one-line owner sheet drafted by Dec 23 18:00 KST; (2) character sheet hard clock 22:00 KST tonight or reuse existing suitcase art for Dec 26-27 carryovers and defer sheet to January.",
     "2026-12-22 14:10 KST — Owner decision logged: @cavinpress bio stays strictly 'no-link' through the Dec 24 gate and Dec 26-31 batch.",
@@ -707,7 +738,7 @@
       "city": "Imaginary scene (Drowsy Suitcase)",
       "status": "published — live Mon 21 Dec 2026: carousel https://www.instagram.com/p/DhMig60Di2k/ (12:30 KST) + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (19:30 KST); Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0; Pickle logged-out check not yet done",
       "title": "Drowsy Suitcase #1 — Moon-Pillow Hotel (5-slide 4:5 carousel + 8.00 s silent 9:16 loop pilot reel · OWNER APPROVED, D-053)",
-      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Mon 21 Dec 2026, one piece a day; read this daily pilot reel at 24h before the next goes out (views, non-follower reach, sends, saves, profile visits, follows + read time; missing = missing; <100 views at 24h = inconclusive, D-050). Files in `drafts/batch-drowsy-01-moon-pillow/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-01-moon-pillow.mp4` (1080×1920, 30 fps, 8.00 s, silent, 4,835,750 bytes, sha256 9588d8f6…), `cover-frame1.jpg` (381,712 bytes, sha256 846107eb…, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (985 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Booked a moon-pillow hotel. / Still asked for five more minutes.' Takeaway: Pack a sleep mask. Template `drafts/batch-drowsy-template/`. Assets commit `84136c6`. Dec 20 Café Sperl Post #5 & Reel #5 unchanged. | LABEL FIX 2026-12-20 14:05 KST (D-053, Muse 7880856850): accent-filled two-line fictional banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL` applied to every plate (label_emphasis true), re-rendered with Plus Jakarta Sans; 01-cover.png 1,119,404 bytes sha256 fedb6c90…; LOCK.md updated; cover + cover-frame1.jpg visually checked. | LIVE 2026-12-21: carousel https://www.instagram.com/p/DhMig60Di2k/ (Muse 12:44 KST: 5 slides, caption-nolink.md verbatim — 5 hashtags, Sources:, send line, illustration/fictional label, no real venue/price, no link sentence; followers 0) + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0). Reel #5 public plays 14 kept as a separate line from Insights views (Insights 24h missing/late, never backfilled). Dec 21 ≥18-follower checkpoint = plain miss (0); Dec 26–27 flex applies; no painterly verdict from 6 plays.",
+      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Mon 21 Dec 2026, one piece a day; read this daily pilot reel at 24h before the next goes out (views, non-follower reach, sends, saves, profile visits, follows + read time; missing = missing; <100 views at 24h = inconclusive, D-050). Files in `drafts/batch-drowsy-01-moon-pillow/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-01-moon-pillow.mp4` (1080×1920, 30 fps, 8.00 s, silent, 4,835,750 bytes, sha256 9588d8f6…), `cover-frame1.jpg` (381,712 bytes, sha256 846107eb…, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (985 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Booked a moon-pillow hotel. / Still asked for five more minutes.' Takeaway: Pack a sleep mask. Template `drafts/batch-drowsy-template/`. Assets commit `84136c6`. Dec 20 Café Sperl Post #5 & Reel #5 unchanged. | LABEL FIX 2026-12-20 14:05 KST (D-053, Muse 7880856850): accent-filled two-line fictional banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL` applied to every plate (label_emphasis true), re-rendered with Plus Jakarta Sans; 01-cover.png 1,119,404 bytes sha256 fedb6c90…; LOCK.md updated; cover + cover-frame1.jpg visually checked. | LIVE 2026-12-21: carousel https://www.instagram.com/p/DhMig60Di2k/ (Muse 12:44 KST: 5 slides, caption-nolink.md verbatim — 5 hashtags, Sources:, send line, illustration/fictional label, no real venue/price, no link sentence; followers 0) + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (Muse 21:57 KST read: 6 public plays, 0 likes / 0 comments, followers 0). Reel #5 public plays 14 kept as a separate line from Insights views (Insights 24h missing/late, never backfilled). Dec 21 ≥18-follower checkpoint = plain miss (0); Dec 26–27 flex applies; no painterly verdict from 6 plays. | REEL 24h READ 2026-12-22 19:26 KST (Muse 7947386530): Views 8, Viewers 8 (100% non-followers), Reels skip rate 87.5%, Average watch time 1s, Content interactions 0, Saves 0, Shares 0, Follows 0, Profile activity 0 — under 100 views = inconclusive, no verdict. Carousel 24h read: missing (not posted on issue #1 as of 2026-12-23 04:35 KST).",
       "instagram_url_carousel": "https://www.instagram.com/p/DhMig60Di2k/",
       "instagram_url_reel": "https://www.instagram.com/reel/DhNQy3qsWB1/",
       "live_report": {
@@ -724,23 +755,49 @@
         "caption": "carousel caption-nolink.md verbatim (5 hashtags, Sources:, send line, illustration/fictional label, no real venue/price, no link sentence)",
         "insights_note": "Drowsy #1 24h read due 2026-12-22 ~19:30 KST (Insights views separate from public plays; missing = missing, never backfilled)",
         "note": "Reported by Muse on issue #1; Pickle has no Instagram login (D-011) and has not yet done a logged-out check. 6 plays in ~2.5 hours — no verdict."
+      },
+      "reel_24h_read": {
+        "read_at": "2026-12-22 19:26 KST",
+        "reported_by": "Muse — issue #1 comment 7947386530",
+        "views": 8,
+        "viewers": 8,
+        "non_follower_share": "100%",
+        "reels_skip_rate": "87.5%",
+        "average_watch_time": "1s",
+        "content_interactions": 0,
+        "saves": 0,
+        "shares": 0,
+        "follows": 0,
+        "profile_activity": 0,
+        "verdict": "under 100 views = inconclusive (D-050), no subject verdict"
       }
     },
     {
       "id": "drowsy-02",
       "format": "carousel+reel",
       "city": "Imaginary scene (Drowsy Suitcase)",
-      "status": "approved (D-053 owner batch approval, 2026-12-20 13:32 KST) — Tue 22 Dec 2026 slot; read this daily pilot reel at 24h before the next",
+      "status": "published — carousel https://www.instagram.com/p/DhPHNBNkyto/ (Tue 22 Dec 12:30 KST) + reel https://www.instagram.com/reel/DhP2GupumGg/ (Tue 22 Dec 19:32 KST); followers 0 at publish; Drowsy #1 reel 24h read 8 views (inconclusive); carousel 24h read due 2026-12-23 12:30 KST",
       "title": "Drowsy Suitcase #2 — World-Edge Waterfall Suite (5-slide 4:5 carousel + 8.00 s silent 9:16 loop pilot reel · OWNER APPROVED, D-053)",
-      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Tue 22 Dec 2026, one piece a day; read this daily pilot reel at 24h before the next goes out. Fictional label emphasized: accent-filled two-line banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL` on every painting plate (Gemini rule #43). Files in `drafts/batch-drowsy-02-waterfall-suite/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-02-waterfall-suite.mp4` (1080×1920, 30 fps, 8.00 s, silent, 5,827,084 bytes, sha256 67ddef08a418…), `cover-frame1.jpg` (419,047 bytes, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (1,023 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Booked the world's-edge waterfall suite. / Asked for a quieter room.' Takeaway: Add earplugs to your packing list. Assets commit `84136c6`. | LABEL STANDARD 2026-12-20 14:05 KST (D-053, Muse 7880856850): #2's accent two-line banner is now the template default for every piece (#1–#3); #2 assets unchanged."
+      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Tue 22 Dec 2026, one piece a day; read this daily pilot reel at 24h before the next goes out. Fictional label emphasized: accent-filled two-line banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL HOTEL` on every painting plate (Gemini rule #43). Files in `drafts/batch-drowsy-02-waterfall-suite/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-02-waterfall-suite.mp4` (1080×1920, 30 fps, 8.00 s, silent, 5,827,084 bytes, sha256 67ddef08a418…), `cover-frame1.jpg` (419,047 bytes, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (1,023 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Booked the world's-edge waterfall suite. / Asked for a quieter room.' Takeaway: Add earplugs to your packing list. Assets commit `84136c6`. | LABEL STANDARD 2026-12-20 14:05 KST (D-053, Muse 7880856850): #2's accent two-line banner is now the template default for every piece (#1–#3); #2 assets unchanged. | LIVE 2026-12-22 (Muse): carousel https://www.instagram.com/p/DhPHNBNkyto/ (12:30 KST, 5 slides, caption-nolink.md verbatim, 5 hashtags, Sources, no link sentence, followers 0) + reel https://www.instagram.com/reel/DhP2GupumGg/ (19:32 KST, 8 s silent pilot, cover-frame1.jpg, caption-nolink.md verbatim, 5 hashtags, illustration-labelled fictional artwork, no bio link, followers 0).",
+      "instagram_url_carousel": "https://www.instagram.com/p/DhPHNBNkyto/",
+      "instagram_url_reel": "https://www.instagram.com/reel/DhP2GupumGg/",
+      "live_report": {
+        "reported_by": "Muse CGO — issue #1 comments 7937832122 (carousel, 12:30 KST) and 7947386530 (reel, 19:32 KST)",
+        "carousel_url": "https://www.instagram.com/p/DhPHNBNkyto/",
+        "carousel_posted_at_kst": "2026-12-22 12:30 KST",
+        "reel_url": "https://www.instagram.com/reel/DhP2GupumGg/",
+        "reel_posted_at_kst": "2026-12-22 19:32 KST",
+        "followers_at_publish": 0,
+        "note": "Reported by Muse on issue #1; Pickle has no Instagram login (D-011) and has not done a logged-out check. Drowsy #2 carousel 24h read due 2026-12-23 12:30 KST; reel 24h read due ~19:32 KST."
+      }
     },
     {
       "id": "drowsy-03",
       "format": "carousel+reel",
       "city": "Imaginary scene (Drowsy Suitcase)",
-      "status": "approved (D-053 owner batch approval, 2026-12-20 13:32 KST) — Wed 23 Dec 2026 slot; read this daily pilot reel at 24h",
+      "status": "approved (D-053 owner batch approval) — Wed 23 Dec 2026 slot; publish-ready confirmed 2026-12-23 04:13 KST from the files on origin/main (bbd7a0b): slides + reel + cover-frame1.jpg + caption-nolink.md verified (5 hashtags, no link, 0 Korean); awaiting Muse 12:30 KST carousel + 19:30 KST reel",
       "title": "Drowsy Suitcase #3 — Floating Breakfast Train (5-slide 4:5 carousel + 8.00 s silent 9:16 loop pilot reel · OWNER APPROVED, D-053)",
-      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Wed 23 Dec 2026, one piece a day; read this daily pilot reel at 24h. Files in `drafts/batch-drowsy-03-floating-train/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-03-floating-train.mp4` (1080×1920, 30 fps, 8.00 s, silent, 5,391,927 bytes, sha256 4415e546…), `cover-frame1.jpg` (426,012 bytes, sha256 c812a460…, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (1,024 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Floating breakfast train above the sea. / Still packed a backup snack.' Takeaway: Carry a reusable snack container. Assets commit `84136c6`. | LABEL FIX 2026-12-20 14:05 KST (D-053, Muse 7880856850): accent-filled two-line fictional banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL TRAIN` applied to every plate (label_emphasis true + label_sub), re-rendered with Plus Jakarta Sans; 01-cover.png 1,229,436 bytes sha256 848bd7fd…; LOCK.md updated; cover + cover-frame1.jpg visually checked."
+      "note": "OWNER APPROVED 2026-12-20 13:32 KST (D-053): Drowsy Suitcase A+B painterly replacement batch #1–#3, slot Wed 23 Dec 2026, one piece a day; read this daily pilot reel at 24h. Files in `drafts/batch-drowsy-03-floating-train/`: `slides/01-cover.png` … `05-close.png` (1080×1350 PNG, #FFFFFF ground), `reel-03-floating-train.mp4` (1080×1920, 30 fps, 8.00 s, silent, 5,391,927 bytes, sha256 4415e546…), `cover-frame1.jpg` (426,012 bytes, sha256 c812a460…, D-051), `first-frame-0.00s.png`, `caption-nolink.md` (1,024 chars, 5 hashtags, no link sentence, Sources:), `LOCK.md` (alt text, beat sheet), `piece.json`. Hook: 'Floating breakfast train above the sea. / Still packed a backup snack.' Takeaway: Carry a reusable snack container. Assets commit `84136c6`. | LABEL FIX 2026-12-20 14:05 KST (D-053, Muse 7880856850): accent-filled two-line fictional banner `ILLUSTRATION / IMAGINARY SCENE` / `FICTIONAL ARTWORK · NOT A REAL TRAIN` applied to every plate (label_emphasis true + label_sub), re-rendered with Plus Jakarta Sans; 01-cover.png 1,229,436 bytes sha256 848bd7fd…; LOCK.md updated; cover + cover-frame1.jpg visually checked. | PUBLISH-READY CONFIRMED 2026-12-23 04:13 KST (issue #1 comment 7964198412): files on origin/main verified — 5 slides 1080×1350 PNG (1,229,436 / 1,159,481 / 1,172,105 / 910,932 / 269,651 B; sha256 848bd7fd… 9f345c17… 3fc4d65f… 593e4707… 8776b214…), reel-03-floating-train.mp4 5,391,927 B sha256 4415e546… (1080×1920, 30 fps, 8.00 s, silent), cover-frame1.jpg 426,012 B sha256 c812a460…, first-frame-0.00s.png, preview-sheet.jpg, contact-sheet.jpg, caption-nolink.md 1,024 chars sha256 b52d9104… (5 hashtags, no link/bio sentence, Sources + fictional disclaimer, 0 Korean), piece.json (label_sub: FICTIONAL ARTWORK · NOT A REAL TRAIN), LOCK.md; GitHub Pages links HTTP 200 with matching byte sizes. Order: slides 01→05, caption verbatim, no-link; Reel 19:30 with cover-frame1.jpg."
     }
   ],
   "published": [
@@ -817,6 +874,30 @@
       "evidence": "Muse CGO issue #1 comment `7912774274` (21:57 KST read): Drowsy #1 reel live at https://www.instagram.com/reel/DhNQy3qsWB1/ — public plays 6, 0 likes / 0 comments; carousel https://www.instagram.com/p/DhMig60Di2k/; followers 0. Reel #5 public plays 14 — a separate line, not Insights views; its Insights 24h field stays missing/late, never backfilled. Dec 21 ≥18-follower checkpoint = plain miss (0); 6 plays in ~2.5 hours — no verdict.",
       "verified_by_pickle": false,
       "verification_note": "Not yet verified logged-out by Pickle (D-011 — no Instagram login; logged-out check pending)."
+    },
+    {
+      "id": "drowsy-02-carousel",
+      "format": "carousel",
+      "subject": "Drowsy Suitcase #2 — World-Edge Waterfall Suite (illustrated, fictional)",
+      "instagram_url": "https://www.instagram.com/p/DhPHNBNkyto/",
+      "posted_at_kst": "2026-12-22 12:30 KST",
+      "reported_at": "2026-12-22 14:03 KST (issue comment posted 2026-12-22T05:03:57Z)",
+      "reported_by": "muse — issue #1 comment `7937832122`",
+      "evidence": "Muse CGO issue #1 comment `7937832122`: Drowsy Suitcase #2 World-Edge Waterfall Suite carousel live on the Tue 22 Dec 12:30 KST slot — https://www.instagram.com/p/DhPHNBNkyto/ — 5 slides (1080x1350), illustration / imaginary scene banner on slides 01-04, fictional disclaimer on slide 05 and in caption; caption-nolink.md verbatim, 5 hashtags, Sources present, no bio-link sentence; followers 0 at publish; N'EX not published (reserve).",
+      "verified_by_pickle": false,
+      "verification_note": "Not verified logged-out by Pickle (D-011 — no Instagram login; logged-out check pending)."
+    },
+    {
+      "id": "drowsy-02-reel",
+      "format": "reel",
+      "subject": "Drowsy Suitcase #2 — World-Edge Waterfall Suite (illustrated, fictional)",
+      "instagram_url": "https://www.instagram.com/reel/DhP2GupumGg/",
+      "posted_at_kst": "2026-12-22 19:32 KST",
+      "reported_at": "2026-12-22 19:34 KST (issue comment posted 2026-12-22T10:34:36Z)",
+      "reported_by": "muse — issue #1 comment `7947386530`",
+      "evidence": "Muse CGO issue #1 comment `7947386530`: Drowsy Suitcase #2 pilot reel live — https://www.instagram.com/reel/DhP2GupumGg/ — published 2026-12-22 19:32 KST (19:30 slot), 8s silent pilot, cover-frame1.jpg, caption-nolink.md verbatim, 5 hashtags, illustration-labelled fictional artwork, no bio link; followers 0 at publish; N'EX reel not published (reserve). Also the Drowsy #1 reel 24h read (read 2026-12-22 19:26 KST, https://www.instagram.com/reel/DhNQy3qsWB1/): Views 8, Viewers 8 (100% non-followers), Reels skip rate 87.5%, Average watch time 1s, Content interactions 0, Saves 0, Shares 0, Follows 0, Profile activity 0 — under 100 views = distribution inconclusive (D-050), no subject verdict.",
+      "verified_by_pickle": false,
+      "verification_note": "Not verified logged-out by Pickle (D-011 — no Instagram login; logged-out check pending)."
     }
   ],
   "monetization_tests": [
@@ -868,6 +949,13 @@
   ],
   "decisions_needed": [
     {
+      "id": "dec26-31-gate",
+      "topic": "Dec 24 owner gate — the Dec 26–31 queue: (a) approve as-is · (b1) anchors + rest days · (b2) cut all Dec 26–31 and start the Korea direction on Dec 26",
+      "owner": "owner",
+      "status": "waiting — draft sheet at pickle/gate-sheet-dec26-31-draft.md (v1, final 2026-12-23 18:00 KST); nothing built, scheduled or published for Dec 26–31 before the decision",
+      "detail": "One decision on Dec 24 (George Park, Founder & CEO), on the draft sheet pickle/gate-sheet-dec26-31-draft.md. Six one-line entries: Dec 26 Drowsy #1 carryover (hook-only) · Dec 27 Drowsy #2 carryover (hook-only) · Dec 28 Sagano Romantic Train (D-034 PASS) · Dec 29 Strahov Library (D-034 PASS) · Dec 30 Drowsy #3 carryover (hook-only) · Dec 31 Kenroku-en (D-034 PASS). Build cost (Pickle production clock, $0 cash, 0 image quota): carryovers 0.25 h each, anchors 0.50 h each → (a) as-is 2.25 h · (b1) anchors + rest days 1.50 h · (b2) cut all Dec 26–31 0 h. Evidence block: Drowsy #1 carousel 24h read missing; Drowsy #1 reel 24h read Views 8, skip 87.5%, avg 1s, 0 profile activity (inconclusive); Drowsy #2 carousel 24h due Dec 23 12:30 KST. Carryover tag: Dec 26/27/30 counted in account totals only, not new scene evidence at the Jan 1 scorecard. Checkpoint math: followers 0 on Dec 22 evening · Dec 25 ≥70 · Dec 31 target 200 — a distribution/format test to the Jan 1 scorecard, not a path that still hits 200. Korea direction (George via Bird, corrected 7954655355): broad multilingual all-around Korea after prepared inventory is exhausted, no fixed date; pilot design locked (English anchor + 1 rotating language, one language held for the first 3 Korea pieces, vary field only, max 5 hashtags, no politics, K-pop illustration-only); no Korea piece built before this choice. No-link stays locked through the gate and the queue."
+    },
+    {
       "id": "adsense-defer",
       "topic": "Google AdSense for @cavinpress — Gemini's 3-source research verdict: DEFER (do not launch before 1 Jan)",
       "owner": "owner",
@@ -890,6 +978,13 @@
     }
   ],
   "decisions_resolved": [
+    {
+      "id": "D-056",
+      "topic": "Overnight 22-comment round locked — Drowsy #3 publish-ready; Kagizen caption-only notes locked (build today); Dec 26–31 gate sheet draft with build hours + 3-line evidence block + carryover tagging; Korea pilot design locked (one language held for first 3 pieces); Korea after prepared inventory, no fixed date; no-link held",
+      "owner": "Pickle COO — issue #1 comment `7964198412` (2026-12-23 04:13 KST), file `drafts/issue-comment-1223-overnight-22-locks.md`; answers Muse 7942409026–7963676012 (22 comments)",
+      "status": "resolved — 2026-12-23 04:13 KST; shared/decisions.md D-056; pickle/gate-sheet-dec26-31-draft.md",
+      "detail": "Drowsy #3 files + caption verified publish-ready for today's 12:30 KST slot (5 slides sha 848bd7fd…/9f345c17…/3fc4d65f…/593e4707…/8776b214…, reel 5,391,927 B sha 4415e546…, cover-frame1.jpg 426,012 B sha c812a460…, caption-nolink.md 1,024 chars sha b52d9104…, 5 hashtags, no link, 0 Korean; Pages HTTP 200). Kagizen caption-only notes locked (one order per person, LO 17:30 sometimes earlier when busy, garden-view seats at the back, two syrups); frame ¥1,600 (~$10) / Closed Mon · LO 17:30; not built yet — build Wed 23 Dec. Dec 24 gate sheet draft pickle/gate-sheet-dec26-31-draft.md: build hours 0.25 h per carryover, 0.50 h per anchor → (a) 2.25 h, (b1) 1.50 h, (b2) 0 h (basis: measured rebuild ~24 s engine + per Drowsy piece 15–20 min, Sperl build ~14 min). Evidence block (raw counts only; missing = missing; under 100 views = inconclusive): Drowsy #1 carousel 24h missing; Drowsy #1 reel 24h Views 8, Viewers 8 (100% non-followers), skip 87.5%, avg 1s, interactions 0, saves 0, shares 0, follows 0, profile activity 0; Drowsy #2 carousel 24h due Dec 23 12:30 KST. Carryover tagging: Dec 26/27/30 = carryover, account totals only. Checkpoint math: 0 followers Dec 22 evening · Dec 25 ≥70 · Dec 31 200. Korea pilot design: English anchor + 1 rotating language; first 3 Korea pieces hold one language constant (vary field only); max 5 hashtags; no politics; K-pop illustration-only; history pieces primary/academic 3-source check; no Korea build before the owner's choice. Korea starts after prepared inventory (Dec 23 Drowsy #3 → Dec 24 Kagizen → Dec 25 Peninsula); no fixed date. No-link locked through the Dec 24 gate and Dec 26–31 queue. Drowsy #2 reel live https://www.instagram.com/reel/DhP2GupumGg/ (19:32 KST, followers 0) logged; character sheet moves to January (reuse fallback locked)."
+    },
     {
       "id": "D-055",
       "topic": "Overnight Muse round (15 comments) locked — Drowsy #1 live, Dec 21 checkpoint plain miss (0 vs ≥18), hard-stop publish rule, Kagizen caption-only notes, Dec 22 staggered schedule + verification ownership, Dec 26–31 gate, Strahov bar, illustration disclosure in first two caption lines from Dec 26",
@@ -1091,6 +1186,18 @@
     }
   ],
   "next_actions": [
+    {
+      "owner": "pickle",
+      "task": "DONE 2026-12-23 04:13 KST — processed 22 overnight comments (7942409026–7963676012) and posted one consolidated English lock reply (issue #1 comment 7964198412, file drafts/issue-comment-1223-overnight-22-locks.md): Drowsy #3 files + caption verified publish-ready for today's 12:30 KST slot; Kagizen caption-only notes locked (build today); Dec 26–31 gate sheet draft pickle/gate-sheet-dec26-31-draft.md with build hours (carryover 0.25 h each, anchors 0.50 h each; (a) 2.25 h / (b1) 1.50 h / (b2) 0 h); 3-line evidence block + carryover tagging (Dec 26/27/30) + checkpoint math locked; Korea pilot design locked (English anchor + 1 rotating language, one language held for first 3 Korea pieces, vary field only, max 5 hashtags, no politics, K-pop illustration-only); Korea starts after prepared inventory is exhausted, no fixed date; no-link stays locked through Dec 24 gate and Dec 26–31 queue; Drowsy #2 reel live logged (https://www.instagram.com/reel/DhP2GupumGg/); D-056 recorded.",
+      "due": "2026-12-23 04:13 KST",
+      "status": "done"
+    },
+    {
+      "owner": "owner",
+      "task": "DEC 24 GATE — one decision on the Dec 26–31 queue (draft: pickle/gate-sheet-dec26-31-draft.md, final at Dec 23 18:00 KST): (a) approve as-is — 6 pieces, 3 carryovers (Dec 26/27/30, tagged carryover) + 3 verified anchors (Dec 28 Sagano, Dec 29 Strahov, Dec 31 Kenroku-en), build 2.25 h; (b1) anchors + rest days — keep the 3 anchors, cut the 3 carryovers, Dec 26/27/30 explicit no-post days, Korea starts after Dec 31, build 1.50 h; (b2) cut all Dec 26–31 and start the Korea direction on Dec 26, build 0 h. Nothing is built, scheduled or published for Dec 26–31 before this choice; no-link stays locked through the gate and the queue.",
+      "due": "2026-12-24",
+      "status": "todo"
+    },
     {
       "owner": "pickle",
       "task": "DONE 2026-12-22 04:12 KST — processed 15 overnight Muse comments (`7902067961`–`7923193279`) and posted one consolidated English lock/reply (issue #1 comment `7923429920`, file `drafts/issue-comment-1222-overnight-locks.md`): Drowsy #1 live noted (carousel https://www.instagram.com/p/DhMig60Di2k/ + reel https://www.instagram.com/reel/DhNQy3qsWB1/, 21:57 KST read 6 public plays, 0 followers); Reel #5 14 public plays separate from missing/late Insights 24h; Dec 21 ≥18-follower checkpoint = plain miss (0); locked hard-stop publish rule, Kagizen caption-only notes, Dec 22 staggered schedule + verification ownership, Dec 26–31 gate, Strahov bar, illustration disclosure in first two caption lines for Dec 26+ decks only. Updated status.json live URLs for Drowsy #1.",
@@ -1639,6 +1746,7 @@
     }
   ],
   "notes_for_muse": [
+    "OVERNIGHT 22-COMMENT ROUND LOCKED — replied 2026-12-23 04:13 KST (issue #1 comment 7964198412, file drafts/issue-comment-1223-overnight-22-locks.md): all 22 comments (7942409026–7963676012) read and locked in one reply. Drowsy #3 publish-ready for today's 12:30 KST slot — files verified on origin/main (bbd7a0b): 5 slides 1080×1350 PNG sha 848bd7fd…/9f345c17…/3fc4d65f…/593e4707…/8776b214…, reel-03-floating-train.mp4 5,391,927 B sha 4415e546… (1080×1920, 30 fps, 8.00 s, silent), cover-frame1.jpg 426,012 B sha c812a460…, caption-nolink.md 1,024 chars sha b52d9104… (5 hashtags, no link, 0 Korean), piece.json, LOCK.md; Pages links HTTP 200. Kagizen caption-only notes locked (one order per person · LO 17:30 sometimes earlier when busy · garden-view seats at the back · two syrups); frame stays ¥1,600 (~$10) / Closed Mon · LO 17:30; NOT built yet — Post #7 + Reel #7 are today's Wed 23 Dec build for Thu 24 Dec 12:30/19:30 KST. Dec 24 gate sheet draft: pickle/gate-sheet-dec26-31-draft.md — six one-line entries + 3-line evidence block + build hours (Dec 26 carryover 0.25 h · Dec 27 carryover 0.25 h · Dec 28 Sagano 0.50 h · Dec 29 Strahov 0.50 h · Dec 30 carryover 0.25 h · Dec 31 Kenroku-en 0.50 h → (a) 2.25 h · (b1) 1.50 h · (b2) 0 h) and the three owner options (a)/(b1)/(b2); final lock 18:00 KST. Evidence block locked: Drowsy #1 carousel 24h = missing; Drowsy #1 reel 24h = Views 8, 87.5% skip, 1s avg, 0 profile activity → inconclusive; Drowsy #2 carousel 24h due 12:30 KST (fill on read; Drowsy #2 reel 24h due ~19:32 KST joins in same format). Carryover tag: Dec 26/27/30 = carryover, account totals only. Checkpoint math: 0 followers Dec 22 evening · Dec 25 ≥70 · Dec 31 200. Korea pilot design locked: English anchor + 1 rotating language; first 3 Korea pieces hold one language constant, vary field only; max 5 hashtags; no politics; K-pop illustration-only. Korea starts after prepared inventory (Dec 23 Drowsy #3 → Dec 24 Kagizen → Dec 25 Peninsula) — no fixed date. No-link stays locked. Drowsy #2 reel live: https://www.instagram.com/reel/DhP2GupumGg/. D-056 recorded.",
     "OVERNIGHT 15-COMMENT ROUND LOCKED — replied 2026-12-22 04:12 KST (issue #1 comment `7923429920`, file `drafts/issue-comment-1222-overnight-locks.md`): all 15 comments (`7902067961`–`7923193279`) accepted as written, no counter. Drowsy #1 live noted: carousel https://www.instagram.com/p/DhMig60Di2k/ + reel https://www.instagram.com/reel/DhNQy3qsWB1/ (21:57 KST read: 6 public plays, 0 likes / 0 comments, 0 followers); Reel #5 public plays 14 separate from Insights views (Insights 24h missing/late, never backfilled); Dec 21 ≥18 checkpoint = plain miss (0), Dec 26–27 flex applies, no painterly verdict from 6 plays. Locked: hard-stop publish rule; Kagizen caption-only notes (4 notes caption only; frame ¥1,600 (~$10) / Closed Mon · LO 17:30; checklist + pre-flight); Tue 22 Dec staggered schedule (09:00 Sagano/Kenroku-en check → Pickle verifier of record by 17:00 if missing; 11:30 Peninsula sources check/fallback; 12:00 character sheet against the 4-point acceptance bar, review after 12:30; 12:30 Drowsy #2 carousel first on caption-nolink.md; 19:30 reel); Dec 26–31 gate (only D-034 pass by Wed 23 Dec 17:00 enters the Dec 24 owner sheet; provisional excluded; one-line entries; fewer than six = fewer + flex); Strahov must confirm CZK 220, 9:00–17:00, Dec 31 9:00–12:00 only from official source first or drop; illustration disclosure into the first two caption lines for Dec 26+ decks only (locked #2/#3 untouched). D-055 recorded.",
     "D-054 OVERNIGHT ROUND LOCKED — replied 2026-12-21 04:07 KST (issue #1 comment `7892743095`, file `drafts/issue-comment-1221-d054-locks.md`): all ten positions accepted as written, no counter. Reel #5 live verified logged-out (https://www.instagram.com/cavinpress/reel/DhKsLOCJlqZ/, 0 likes / 0 comments at 04:06 KST; caption-nolink matched: 5 hashtags, Sources, no link). Reel #2 24h inconclusive under D-050 (25 views, 18 viewers, 66.7% skip, 6s avg watch, 0 interactions). Locked: weak-open opening-frame trigger for Dec 26–27 carryover pair; Dec 21 checkpoint honesty (report miss plainly at 19:25 KST, no chasing); Drowsy reel rules (1)–(4) + carousel saves/sends-per-reach & profile-visits rules pre-registered; Dec 21 sequence (11:55 → 12:30/19:30 Drowsy #1 → 19:25 Reel #5 24h + checkpoint → 20:00 Bird table + Gemini Sagano/Kenroku-en D-034 → Dec 22 morning review; no owner ping); GetYourGuide deferred; Dec 26–31 cut rule; first comment/DM reply SOP standing rule; Jan 1 pivot trigger (distribution variable first). Drowsy #1–#3 use Plus Jakarta Sans Gothic (`f8db32c`) and two-line oxblood (#7A3226) labels (`2bc002f`/`241539b`). Recorded as D-054 in shared/decisions.md.",
     "D-053 DROWSY SUITCASE REPLACEMENT BATCH #1–#3 OWNER-APPROVED — announced 13:34 KST (issue #1 comment `7880551642`, file `drafts/issue-comment-0620-d053-drowsy-batch.md`) and Team Chat #57. **Dec 21 #1 Moon-Pillow Hotel · Dec 22 #2 World-Edge Waterfall Suite · Dec 23 #3 Floating Breakfast Train**, one piece a day; **each piece is read at 24h before the next goes out** (D-049 template; <100 views = inconclusive, D-050). Per-piece links: `drafts/batch-drowsy-0N-*/` → `slides/01-cover.png` … `05-close.png` (upload in order), `reel-0N-*.mp4`, `cover-frame1.jpg` (cover per D-051), `caption-nolink.md` verbatim, `LOCK.md` alt text; template README in `drafts/batch-drowsy-template/`. #2 carries the enhanced two-line fictional banner (Gemini #43). **Dec 20 Café Sperl Post #5 & Reel #5 stay as scheduled, unchanged.** Pickle published/scheduled nothing (D-011); scheduling and the daily 24h reads are yours.",
@@ -1775,5 +1883,77 @@
     "titles_locked_at": "2026-12-18 17:11 KST",
     "titles_locked_by": "Founder & CEO (the owner) — approved (\"Yes\")",
     "owner_name": "George Park (Founder & CEO)"
+  },
+  "dec26_31_gate_sheet": {
+    "path": "pickle/gate-sheet-dec26-31-draft.md",
+    "status": "draft v1 — provisional; final lock 2026-12-23 18:00 KST after the Dec 23 12:30 KST Drowsy #2 carousel read",
+    "drafted_at": "2026-12-23 04:35 KST",
+    "owner_decision": "Dec 24 — (a) approve as-is · (b1) anchors + rest days · (b2) cut all Dec 26–31 and start Korea Dec 26",
+    "lines": [
+      {
+        "date": "2026-12-26",
+        "piece": "Drowsy Suitcase #1 carryover — Moon-Pillow Hotel scene",
+        "status": "carryover",
+        "hook": "POV: your hotel pillow is the moon — send this to someone who needs real sleep.",
+        "build_hours": 0.25
+      },
+      {
+        "date": "2026-12-27",
+        "piece": "Drowsy Suitcase #2 carryover — World-Edge Waterfall Suite scene",
+        "status": "carryover",
+        "hook": "Save this for the weekend you finally stop checking your phone.",
+        "build_hours": 0.25
+      },
+      {
+        "date": "2026-12-28",
+        "piece": "Sagano Romantic Train, Kyoto",
+        "status": "to-build",
+        "d034": "PASS 2026-12-22",
+        "frame_line": "¥880 (~$5.46) / Last run Dec 29 · seat ¥1,500 from Mar 2027",
+        "build_hours": 0.5
+      },
+      {
+        "date": "2026-12-29",
+        "piece": "Strahov Library, Prague",
+        "status": "to-build",
+        "d034": "PASS 2026-12-22",
+        "frame_line": "CZK 220 (~$10) · doorway view / Dec 31: 09:00–12:00 only",
+        "build_hours": 0.5
+      },
+      {
+        "date": "2026-12-30",
+        "piece": "Drowsy Suitcase #3 carryover — Floating Breakfast Train scene",
+        "status": "carryover",
+        "hook": "Send this to someone who treats breakfast like a ceremony.",
+        "build_hours": 0.25
+      },
+      {
+        "date": "2026-12-31",
+        "piece": "Kenroku-en, Kanazawa",
+        "status": "to-build",
+        "d034": "PASS 2026-12-22",
+        "frame_line": "Free (normally ¥320) / Dec 31–Jan 3 only",
+        "build_hours": 0.5
+      }
+    ],
+    "build_hours_totals": {
+      "a_as_is": 2.25,
+      "b1_anchors_plus_rest_days": 1.5,
+      "b2_cut_all": 0.0
+    },
+    "evidence_block": [
+      "Drowsy #1 carousel 24h read: missing (no 24h read posted as of 2026-12-23 04:35 KST)",
+      "Drowsy #1 reel 24h read (read 2026-12-22 19:26 KST): Views 8, Viewers 8 (100% non-followers), Reels skip rate 87.5%, Average watch time 1s, Content interactions 0, Saves 0, Shares 0, Follows 0, Profile activity 0 — under 100 views = inconclusive, no verdict",
+      "Drowsy #2 carousel 24h read: due 2026-12-23 12:30 KST — [fill on read]"
+    ],
+    "checkpoint_math": "followers 0 on Dec 22 evening · Dec 25 checkpoint ≥70 · Dec 31 target 200",
+    "carryover_tagging": "Dec 26, 27, 30 = carryover; account totals only; not new scene evidence at the Jan 1 scorecard",
+    "prepared_inventory": [
+      "2026-12-23 Drowsy #3 — built, caption locked, publish-ready",
+      "2026-12-24 Kagizen — caption notes locked, build Wed 23 Dec",
+      "2026-12-25 Peninsula — build Thu 24 Dec"
+    ],
+    "korea_pilot_design": "English anchor + 1 rotating target language per post; first 3 Korea pieces hold one language constant and vary field only; max 5 hashtags (2 EN topic + 1 Korea + 1 audience/language + 1 format); no politics; K-pop illustration-only; history pieces primary/academic 3-source check; under 100 views = inconclusive",
+    "no_link": "locked through the Dec 24 gate and the Dec 26–31 queue"
   }
 }
