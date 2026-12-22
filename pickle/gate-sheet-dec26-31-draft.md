@@ -17,9 +17,11 @@
 | Thu 31 Dec | Kenroku-en, Kanazawa | to-build — D-034 PASS (2026-12-22) | `Free (normally ¥320)` / `Dec 31–Jan 3 only` | Free admission Dec 31 2026–Jan 3 2027, 08:00–17:00; regular adult ¥320; official-PDF-only wording — no overnight claim until reconciled | 0.50 h (30 min) |
 
 **Build-cost totals (Pickle production clock, $0 cash, 0 image quota):**
-- **(a) as-is** — 3 carryovers 0.75 h + 3 anchors 1.50 h = **2.25 h**
-- **(b1) anchors + rest days** — 3 anchors = **1.50 h**
-- **(b2) cut all Dec 26–31** — **0 h** for this queue (no Korea piece is built before the owner's choice)
+- **(a) as-is** — 3 carryovers 0.75 h + 3 anchors 1.50 h = **2.25 h** (Dec 26–31 legacy queue; Korea first-3 build/verification still follows later when inventory ends)
+- **(b1) anchors + rest days** — 3 anchors = **1.50 h** (Dec 26–31 legacy queue; 3 silent days)
+- **(b2) cut all Dec 26–31** — **0 h legacy queue + est. 2.25–3.00 h** for the first 3 Korea pieces starting Dec 26 (`~0.75–1.00 h/piece`: D-034 3-source/primary verification `0.25–0.50 h` + carousel/reel build & caption `0.50 h`, estimated — not yet measured). No false zero.
+
+**Today's sequencing (locked 2026-12-23 05:06 KST):** Kagizen build/delivery comes **first**; the 18:00 KST gate-sheet lock comes **second**. If Kagizen slips, this sheet stays `DRAFT` rather than taking priority over Dec 24 publish inventory.
 
 **Basis (measured, not guessed):** today's measured engine runtime for a Drowsy rebuild — carousel 2.2 s + 8.00 s reel 18.8 s + preview 2.5 s ≈ 24 s; Pickle's stated production times (Team Chat #54, 2026-12-20): template ~25 min, per Drowsy piece 15–20 min, first batch #1–#3 = 17 min; Café Sperl Post #5 + Reel #5 (11-slide carousel + 9.60 s reel + caption + LOCK) built in ~14 min on 2026-12-19. The anchor estimate includes the day-of official hours re-read and a fresh caption; the carryover estimate = hook-line edit + re-render + cover/first-frame extract + caption line + LOCK update.
 
@@ -39,7 +41,7 @@
 
 - **(a) Approve Dec 26–31 as-is — 6 pieces, daily cadence unbroken** (3 carryovers + 3 verified anchors). Build 2.25 h. 3 of 6 are repeated scenes, tagged carryover and excluded from the scene evidence.
 - **(b1) Anchors + rest days — keep Dec 28 Sagano, Dec 29 Strahov, Dec 31 Kenroku-en; cut the 3 carryovers.** Build 1.50 h. Dec 26, 27 and 30 become explicit no-post days (3 silent days); the Korea direction starts after Dec 31, because the approved queue ends on Dec 31.
-- **(b2) Cut all Dec 26–31 and start the Korea direction on Dec 26.** Build 0 h for this queue. Drops the three already-verified anchors (1.50 h of preparation not built); Korea starts right after Dec 25. No Korea piece is built before this choice.
+- **(b2) Cut all Dec 26–31 and start the Korea direction on Dec 26.** 0 h for the legacy queue **+ est. 2.25–3.00 h** to verify & build the first 3 Korea pieces (`~0.75–1.00 h/piece`, not yet measured). Drops the three already-verified anchors (1.50 h of preparation not built); Korea starts right after Dec 25. No Korea piece is built before this choice.
 
 Under George's direction (relayed via Bird `7951472036` / `7951555831` / `7951571044`, corrected `7954655355`): broad, multilingual, all-around Korea (travel, food, culture, K-pop; Korean history incl. Gojoseon welcome; no politics), starting only after the **prepared inventory** is exhausted in order — **no fixed date**.
 
