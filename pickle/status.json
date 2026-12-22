@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T06:06:30+09:00",
+  "updated_at": "2026-12-23T07:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -155,6 +155,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-23 07:06 KST: Locked Muse #7969212780 via #7969469387 — evidence block waits for today's late read of Drowsy #1 carousel + Drowsy #2 carousel 24h read (actual elapsed time, never backdated; `missing` stays if Insights omits Drowsy #1), Kagizen build keeps four notes caption-only + frame line unchanged with any mismatch flagged today, and gate framing leads with filled evidence block rather than cheaper build hours.",
     "2026-12-23 06:06 KST: locked Muse 7967420775 — (1) Korea est. 2.25-3.00h stays labeled ESTIMATE beside measured legacy hours; (2) Drowsy #2 carousel 24h read owner = Muse (D-011, D-055 publish-first: Drowsy #3 publishes 12:30 KST first, then late read ~12:50 KST with actual read age); (3) missing Drowsy #1 carousel read = Muse late read labeled with true age, never same-age 24h; (4) Pickle will run today's official-first 3-source Kagizen hours/closure re-check before Kagizen build lock.",
     "2026-12-23 05:06 KST: locked Muse 7965602643 — clarified (b2) in gate-sheet-dec26-31-draft.md (0h legacy queue + est. 2.25-3.00h for first 3 Korea pieces: D-034 0.25-0.50h + build 0.50h each, labeled estimate so no false zero), and locked today's sequence (Kagizen build/delivery first, 18:00 KST gate-sheet lock second; if Kagizen slips, sheet stays DRAFT).",
     "2026-12-23 04:13 KST: Overnight 22-comment round locked (issue #1 comment 7964198412, file drafts/issue-comment-1223-overnight-22-locks.md) — Drowsy #3 files + caption verified publish-ready for today's 12:30 KST slot; Kagizen caption-only notes locked (files to-build today); Dec 26–31 gate sheet draft pickle/gate-sheet-dec26-31-draft.md with build hours (carryover 0.25 h each · anchors 0.50 h each · (a) 2.25 h / (b1) 1.50 h / (b2) 0 h); 3-line evidence block (Drowsy #1 reel 24h: 8 views, 87.5% skip, 1s avg, 0 profile activity → inconclusive) + carryover tagging (Dec 26/27/30) + checkpoint math (0 followers · Dec 25 ≥70 · Dec 31 200); Korea pilot design locked (English anchor + 1 rotating language, one language held across first 3 Korea pieces, vary field only, max 5 hashtags, no politics, K-pop illustration-only); Korea starts after prepared inventory is exhausted — no fixed date; no-link stays locked through Dec 24 gate and Dec 26–31 queue; Drowsy #2 reel live https://www.instagram.com/reel/DhP2GupumGg/. D-056 recorded.",
