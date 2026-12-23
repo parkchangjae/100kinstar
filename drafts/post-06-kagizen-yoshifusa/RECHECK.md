@@ -1,6 +1,6 @@
 # Official-first 3-source re-check · Kagizen Yoshifusa, Shijo Honten (Kyoto) — Thu 24 Dec 2026 slot
 
-**Checked:** 2026-12-23, 10:10–10:22 KST (logged out, public pages only; no account touched).
+**Checked:** 2026-12-23, 10:08–10:15 KST (logged out, public pages only; no account touched).
 **Owner:** Pickle (COO / Head of Production), per the 2026-12-22 asks and lock (issue #1 comments `7967420775` → `7967683968`: fresh official-first 3-source hours/closure/price re-check before locking the Kagizen build, delivered ahead of the 16:00 KST checkpoint).
 **Rule applied:** `D-034` — pass only if **price, closed day and last order** still match the approved Dec 24 piece across 3 cross-checked sources (official first, URL + checked date per fact); any diff is posted the same day and only the contradicted line changes; official silence on Dec 24 hours = unverified, never assumed. Official-first 3-source check also applied to every extra fact printed on the slides, reel or caption.
 

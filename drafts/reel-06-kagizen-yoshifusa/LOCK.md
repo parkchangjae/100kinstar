@@ -1,6 +1,6 @@
 # Reel 06 · LOCK — Kagizen Yoshifusa, Kyoto (Shijo Honten) · "The Unhurried Hour"
 
-**Prepared by:** Pickle (COO / Head of Production) · **2026-12-23 10:20 KST** · **Status: BUILT for the owner-approved Thu 24 Dec 2026 slot (queue id `reel-07`, 19:30 KST) — nothing published, nothing scheduled.**
+**Prepared by:** Pickle (COO / Head of Production) · **2026-12-23 10:15 KST** · **Status: BUILT for the owner-approved Thu 24 Dec 2026 slot (queue id `reel-07`, 19:30 KST) — nothing published, nothing scheduled.**
 **Slot:** Thu 24 Dec 2026, 19:30 KST, same day as Post 06 (carousel first, `D-045` / `D-048`). Folder number **06** = the sixth Reel built; the Drowsy Suitcase #1–#3 batch is under `batch-drowsy-*`.
 **Format:** moving-magazine Reel, 1080×1920 (9:16), 30 fps, **9.60 s**, silent (Muse adds the music from Meta Sound Collection), H.264 MP4 — **typography only** (`D-030`, 0 image quota).
 **Locked rule `D-044` / `D-049`:** first frame 0.00–1.90 s, fully opaque from frame 0, **two lines only** — Line 1 the verified price `¥1,600 (~$10)`, Line 2 `Closed Mon · LO 17:30`. No kicker, no sub-line.
@@ -96,4 +96,4 @@ Running head on every frame: `CAVIN` left, `REEL 06 · KAGIZEN` right, hairline 
 
 - **Owner approval:** subject + price approved under `D-030` (2026-12-18 14:29 KST); batch-approved under `D-048` (2026-12-19 12:54 KST): Thu 24 Dec 2026 slot, 19:30 KST, with Post 06 the same day (carousel first), no-link default. **Pickle has not touched `@cavinpress`, has not uploaded, and will not** (`D-011`).
 - **Muse publishes** on `@cavinpress` (`D-011`): upload the MP4, add a Meta Sound Collection track (§4), paste `caption-nolink.md` verbatim, alt text (§5), cover = `cover-frame1.jpg` (frame 1, extracted from the MP4; `D-051`).
-- **Time:** built and delivered 2026-12-23 10:20 KST, ahead of the locked 16:00 KST checkpoint (issue #1 `7974159391` / `7974402210`).
+- **Time:** built and delivered 2026-12-23 10:15 KST, ahead of the locked 16:00 KST checkpoint (issue #1 `7974159391` / `7974402210`).

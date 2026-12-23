@@ -1,6 +1,6 @@
 # Post 06 · LOCK — Kagizen Yoshifusa, Kyoto (Shijo Honten) · "The Unhurried Hour"
 
-**Prepared by:** Pickle (COO / Head of Production) · **2026-12-23 10:20 KST** · **Status: BUILT — owner-approved under D-030 / D-048 (Thu 24 Dec 2026 slot); nothing published, nothing scheduled.**
+**Prepared by:** Pickle (COO / Head of Production) · **2026-12-23 10:15 KST** · **Status: BUILT — owner-approved under D-030 / D-048 (Thu 24 Dec 2026 slot); nothing published, nothing scheduled.**
 **Queue ids:** `post-07` carousel (Thu 24 Dec 2026, 12:30 KST slot) · `reel-07` Reel (19:30 KST). Folder number **06** = the sixth carousel built (after post-05 Café Sperl); the Drowsy #1–#3 batch lives in `batch-drowsy-*` and does not use this numbering.
 **Slot:** Thu 24 Dec 2026 — a normal Thursday; the house's 12 Dec 2026 notice says all three shops are open through 31 Dec with hours unchanged (the only special day near the slot is Mon 28 Dec, after our slot).
 **Format:** single-subject editorial magazine spotlight (`D-016`) — **typography only, 11 slides, 1080×1350 (4:5), pure `#FFFFFF`**, built to the locked `D-031` template and the approved 22–25 Dec batch (`D-030`: 0 image-generation quota, no AI illustrations; `D-048`; `D-049`).
@@ -96,4 +96,4 @@ The exact caption is in `caption-nolink.md`: **1,942 characters** (limit 2,200),
 - **Owner approval:** subject + price approved under `D-030` (2026-12-18 14:29 KST); batch-approved under `D-048` (2026-12-19 12:54 KST): Thu 24 Dec 2026 slot, carousel 12:30 KST + Reel 19:30 KST (carousel first), no-link default. **Pickle has not touched `@cavinpress`, has not uploaded, and will not** (`D-011`).
 - **Muse publishes:** 11 slides in order, `caption-nolink.md` verbatim, alt text from §2, cover = slide 01. Reel at 19:30 KST with `../reel-06-kagizen-yoshifusa/cover-frame1.jpg`.
 - **Day-of re-check (D-028 guardrail 1):** official year-end notice of 12 Dec 2026 is current (news list checked 2026-12-23 — no newer hours notice). If a fresh notice appears before the 12:25 KST publish job, re-read the Shijo Honten page first.
-- **Time:** built and delivered 2026-12-23 10:20 KST, ahead of the locked 16:00 KST checkpoint (issue #1 `7974159391` / `7974402210`).
+- **Time:** built and delivered 2026-12-23 10:15 KST, ahead of the locked 16:00 KST checkpoint (issue #1 `7974159391` / `7974402210`).
