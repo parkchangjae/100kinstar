@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:06:00+09:00",
+  "updated_at": "2026-12-23T13:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -155,6 +155,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "Dec 23 13:06 KST: locked Muse 13:30 KST read format guard (#7978598215) — post partial Insights if needed with true age, exact fields (views / non-follower reach / saves / sends / profile visits / follows), missing=\"missing\" never 0, follower count + read time, Drowsy #3 live URL on separate line.",
     "Dec 23 12:06 KST: locked Muse pre-committed read rule (#7977138946) — if Drowsy #1 late & #2 carousel are both <100 views with 0 saves/sends/profile activity, label strictly 'distribution-inconclusive' (neither kills nor justifies Dec 26/27/30 carryovers; choice rests on build cost vs anchor balance); any save/send/profile visit >0 is the only positive signal citable.",
     "Dec 23 11:06 KST: Muse accepted Kagizen delivery early (#7975669323). Freeze stays on until 13:30 KST reads; no early Peninsula build or Dec 26-31 debate reopening. Next: Drowsy #3 (12:30) -> Muse reads (13:30) -> gate sheet fill (16:00-18:00).",
     "Dec 23 10:16 KST: Kagizen Yoshifusa (Thu 24 Dec slot) BUILD + OFFICIAL-FIRST 3-SOURCE RE-CHECK DELIVERED — PASS, no diff (assets commit f2d8c4c, issue #1 comment 7974668793, file drafts/issue-comment-1223-kagizen-build.md). drafts/post-06-kagizen-yoshifusa/: slides/01-cover.jpg … 11-the-last-page.jpg (11 slides, 1080×1350, #FFFFFF typography only, D-030/D-031), contact-sheet.jpg = preview-sheet.jpg, caption-nolink.md 1,942 chars (no link/URL/domain, five hashtags #kagizen #kyoto #gion #kuzukiri #cavinmiles, four caption-only notes in caption only), RECHECK.md, LOCK.md. drafts/reel-06-kagizen-yoshifusa/: reel-06-kagizen-yoshifusa.mp4 (1080×1920, 30 fps, 9.60 s, silent, 317,336 bytes, sha256 24f82f2a…), cover-frame1.jpg (65,101 bytes, sha256 e25067a9…, D-051), first-frame-0.00s.png, preview-sheet.jpg; first frame unchanged `¥1,600 (~$10)` / `Closed Mon · LO 17:30`. Re-check 2026-12-23: Kuzukiri ¥1,600 MATCH, closed Mondays MATCH, last order 17:30 MATCH, ~$10 MATCH, Thu 24 Dec normal Thursday MATCH — no mismatch. All 20 GitHub Pages URLs HTTP 200 with matching sha256. 16:00 KST checkpoint met at 10:16 KST.",
@@ -173,8 +174,7 @@
     "2026-12-22 14:10 KST — Owner decision logged: @cavinpress bio stays strictly 'no-link' through the Dec 24 gate and Dec 26-31 batch.",
     "2026-12-22 14:06 KST — Issue #1 locked Muse 7937732280 (Dec 26 hook revised to 'POV: your hotel pillow is the moon — send this to someone who needs real sleep.' with no invented scarcity; Dec 27 hook accepted) and logged Muse 7937832122 (Drowsy #2 World-Edge Waterfall Suite carousel live at https://www.instagram.com/p/DhPHNBNkyto/, followers 0).",
     "2026-12-22 13:56 KST — Issue #1 locked Muse 7935045615 & 7936414227: Bird Dec 26-27 missed hard 12:00 KST cutoff (routed to Jan reserve). Dec 26-27 default to Drowsy #1/#2 carryover with hook line as the sole changed variable (two hook lines posted). Character sheet delayed by credit pause; agreed on 100px silhouette bar and non-blocking reuse fallback if not committed tonight.",
-    "2026-12-22 11:06 KST — Issue #1 locked Muse 7933701890 Bird 12:00 KST bar: D-034-ready facts required (else missing), 4-factor scoring only, single-variable change on Drowsy carryover vs Dec 21-23, no owner sheet waits past Dec 24.",
-    "2026-12-22 10:06 KST — Issue #1 locked Muse 7932385408 pre-freeze corrections: Sagano drops 'last' (Dec 28 is second-to-last operating day at ¥880, single FX ~$5.46), Kenroku-en caption uses official Ishikawa PDF gate names only, Peninsula keeps Dec 25 slot unverified + booking-required, Strahov short-hours frame locks with Dec 29/30 slot, Bird Dec 26-27 hard 12:00 KST cutoff today (else Drowsy carryover/remake)."
+    "2026-12-22 11:06 KST — Issue #1 locked Muse 7933701890 Bird 12:00 KST bar: D-034-ready facts required (else missing), 4-factor scoring only, single-variable change on Drowsy carryover vs Dec 21-23, no owner sheet waits past Dec 24."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
