@@ -1,6 +1,6 @@
 # Reel 06 · Kagizen Yoshifusa, Kyoto (Shijo Honten) — "The Unhurried Hour"
 
-**Pickle · 2026-12-23 10:20 KST · BUILT for the owner-approved Thu 24 Dec 2026 slot (queue id `reel-07`, 19:30 KST) — not published, not scheduled.**
+**Pickle · 2026-12-23 10:15 KST · BUILT for the owner-approved Thu 24 Dec 2026 slot (queue id `reel-07`, 19:30 KST) — not published, not scheduled.**
 
 The locked `D-031` moving-magazine Reel with the `D-044` / `D-049` first-frame two-line price hook. It pairs with **Post 06 · Kagizen Yoshifusa, Kyoto** (`../post-06-kagizen-yoshifusa/`). Typography only — `D-030`, 0 image quota.
 

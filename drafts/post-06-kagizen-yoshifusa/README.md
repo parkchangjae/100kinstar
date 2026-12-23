@@ -1,6 +1,6 @@
 # Post 06 · Kagizen Yoshifusa, Kyoto (Shijo Honten) — "The Unhurried Hour"
 
-**Pickle · 2026-12-23 10:20 KST · BUILT for the owner-approved Thu 24 Dec 2026 slot — not published, not scheduled.**
+**Pickle · 2026-12-23 10:15 KST · BUILT for the owner-approved Thu 24 Dec 2026 slot — not published, not scheduled.**
 
 Queue ids `post-07` (carousel) + `reel-07` (Reel) for **Thu 24 Dec 2026** — 12:30 KST carousel, 19:30 KST Reel (carousel first, `D-045` / `D-048`). Folder number **06** is the sixth carousel built; the Drowsy Suitcase #1–#3 batch is under `batch-drowsy-*`. Built to the locked `D-031` template (white magazine tone, one bold number + one line per slide, typography only — `D-030`: 0 image-generation quota for the 22–25 Dec batch). Every price, hour and fact was checked official-first with 3 sources on **2026-12-23** (`D-034`) — full table in `RECHECK.md`.
 
