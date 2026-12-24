@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T06:06:00+09:00",
+  "updated_at": "2026-12-25T07:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -205,6 +205,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-25 07:06 KST: Locked Muse commit-reveal guard (8047487483) for blind labels: by 10:00 KST Bird/Gemini/Muse each posts SHA-256(ID+label list + private nonce); once all 3 hashes are posted, reveal list + nonce and Pickle verifies SHA-256 hashes before judging pass/fail.",
     "2026-12-25 06:06 KST: Locked Muse blind-ID & label-only guard (8046150505): Page 1 candidate IDs and filenames use random letters only (no slot/date/emotion cues); each label post is ID + one label only (waiting/tired/unresolved/unclear), reasoning only after all three sets are locked.",
     "2026-12-25 05:06 KST: Locked Muse blind-test sequencing guard (8044703366): shuffled Page 1 (11 candidates, NO Page 2 / NO index) out by 09:00 KST -> Bird/Gemini/Muse post labels independently before reading others by 10:00 KST -> swaps/redraws + lettering/distinctness pass + hash manifest -> final 9-piece approval sheet to George at 12:00 KST. If Page 1 slips past 10:00, flag on Issue #1 rather than compressing the blind step.",
     "2026-12-25T04:15+09:00: D-058 — Locked all 15 overnight comments (8024246335–8043264791) in one issue #1 reply. Mystery format lock (8031158121, 8032065818, 8035250820): 12:30 and 00:00 single image; 19:30 reel with real subtle motion (static-photo reels banned); all three daily scenes differ — the stale same-room line is fixed (no same-room lock); continuity = same character + one unmarked recurring object (plain mug, blank envelope or plant; never a clock, calendar, book or phone) + classic-animation hand-drawn / faded colour / film-grain palette (no copying specific works or characters).",
@@ -2173,7 +2174,8 @@
       "final_sheet_to_george": "2026-12-25T12:00:00+09:00",
       "slip_rule": "If Page 1 slips past 10:00 KST, report on Issue #1 instead of compressing the blind step",
       "candidate_ids": "random letters only — no slot, date, or intended-emotion cues in IDs or filenames",
-      "label_format": "ID + one label only (waiting / tired / unresolved / unclear); no reasoning until all three sets are locked"
+      "label_format": "ID + one label only (waiting / tired / unresolved / unclear); no reasoning until all three sets are locked",
+      "commit_reveal": "By 10:00 KST post SHA-256(full ID+label list + private nonce) only; after all 3 hashes are in, reveal list + nonce and Pickle verifies hashes before judging pass/fail."
     }
   }
 }
