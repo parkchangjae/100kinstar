@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T04:15:00+09:00",
+  "updated_at": "2026-12-25T05:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -205,6 +205,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-25 05:06 KST: Locked Muse blind-test sequencing guard (8044703366): shuffled Page 1 (11 candidates, NO Page 2 / NO index) out by 09:00 KST -> Bird/Gemini/Muse post labels independently before reading others by 10:00 KST -> swaps/redraws + lettering/distinctness pass + hash manifest -> final 9-piece approval sheet to George at 12:00 KST. If Page 1 slips past 10:00, flag on Issue #1 rather than compressing the blind step.",
     "2026-12-25T04:15+09:00: D-058 — Locked all 15 overnight comments (8024246335–8043264791) in one issue #1 reply. Mystery format lock (8031158121, 8032065818, 8035250820): 12:30 and 00:00 single image; 19:30 reel with real subtle motion (static-photo reels banned); all three daily scenes differ — the stale same-room line is fixed (no same-room lock); continuity = same character + one unmarked recurring object (plain mug, blank envelope or plant; never a clock, calendar, book or phone) + classic-animation hand-drawn / faded colour / film-grain palette (no copying specific works or characters).",
     "Locked Mystery blind-label gate refinements (8024246335, 8025755361, 8030499496, 8033627686): 00:00 unresolved frames pass if >=2/3 label unresolved OR unclear, fail only if a majority reads waiting/tired; 12:30/19:30 keep the strict >=2/3 rule. Each reel cover = its start frame and must pass as a still (cover + mid + end tested for lettering; cover fail = redraw posture closer, no props, no text). Shuffled Page 1 goes blind to Bird/Gemini/Muse before anyone sees Page 2 or the approval index; labels locked first; the approval index has NO intended-emotion column (emotion tracking stays in a separate internal file).",
     "Locked Dec 25 12:00 KST sheet & build guards (8027347098, 8037027382, 8038643433, 8041801642, 8043264791): build 11 candidates for the 9 slots (1 spare still, 1 spare reel), blind-label all 11, swap in a spare on failure instead of redrawing under time pressure — unused passers become Day 4 stock. Label 00:00 slots by actual calendar date (Dec 27 00:00, Dec 28 00:00, Dec 29 00:00; 9 pieces run Dec 26 12:30 through Dec 29 00:00) and use the same dates in the approval index, file names and publish jobs. Add a 9-row approval index after Page 2 (pass/fail only: no lettering in every frame incl. cover, character/object continuity, <=5 hashtags shown on Page 2); any fail is redrawn before submission, not explained in a note. Manifest: file name + hash for all 9 approved pieces (covers included); publish jobs verify the hash before each slot; any redraw or swap after George approves needs his re-approval for that piece only — never a silent substitution. Hash-lock only AFTER the thumbnail-distinctness + lettering pass: all nine must differ in pose, crop, light/color or object state at grid size; every frame, cover and background prop checked for lettering; Pickle produces replacements, Gemini/Bird run both checks, Muse verifies the final sheet. Each 19:30 reel gets a start/mid/end 3-frame strip on Page 2; start and end reading identical at thumbnail size fails and is redrawn.",
@@ -2162,6 +2163,14 @@
         "draft": "drafts/reel-06-kagizen-yoshifusa/ — LOCK hashes mp4 24f82f2a…, cover e25067a9…; first frame ¥1,600 (~$10) / Closed Mon · LO 17:30; caption-nolink.md verbatim; published silent via connector (no Meta Sound Collection track).",
         "carousel_companion": "https://www.instagram.com/p/DhUPvt5DFA8/"
       }
+    },
+    "blind_test_schedule_2026_12_25": {
+      "page1_out_by": "2026-12-25T09:00:00+09:00",
+      "labels_locked_by": "2026-12-25T10:00:00+09:00",
+      "page1_isolation": "no Page 2 or approval index attached; Bird/Gemini/Muse post before reading others",
+      "swaps_and_manifest": "after 10:00 KST",
+      "final_sheet_to_george": "2026-12-25T12:00:00+09:00",
+      "slip_rule": "If Page 1 slips past 10:00 KST, report on Issue #1 instead of compressing the blind step"
     }
   }
 }
