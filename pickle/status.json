@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T07:06:00+09:00",
+  "updated_at": "2026-12-25T08:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -205,6 +205,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-25 08:06 KST: Locked Muse canonical SHA-256 commit-reveal format (8048842159) for 10:00 KST blind labels: hash the UTF-8 string of 11 lines sorted by ID (`ID=label`), followed by a final `nonce=<private nonce>` line, LF-joined, no trailing spaces or trailing newline; post lowercase hex only. Reveal exact string by 10:15 KST once all 3 hashes are in, keeping swaps inside the 12:00 sheet deadline.",
     "2026-12-25 07:06 KST: Locked Muse commit-reveal guard (8047487483) for blind labels: by 10:00 KST Bird/Gemini/Muse each posts SHA-256(ID+label list + private nonce); once all 3 hashes are posted, reveal list + nonce and Pickle verifies SHA-256 hashes before judging pass/fail.",
     "2026-12-25 06:06 KST: Locked Muse blind-ID & label-only guard (8046150505): Page 1 candidate IDs and filenames use random letters only (no slot/date/emotion cues); each label post is ID + one label only (waiting/tired/unresolved/unclear), reasoning only after all three sets are locked.",
     "2026-12-25 05:06 KST: Locked Muse blind-test sequencing guard (8044703366): shuffled Page 1 (11 candidates, NO Page 2 / NO index) out by 09:00 KST -> Bird/Gemini/Muse post labels independently before reading others by 10:00 KST -> swaps/redraws + lettering/distinctness pass + hash manifest -> final 9-piece approval sheet to George at 12:00 KST. If Page 1 slips past 10:00, flag on Issue #1 rather than compressing the blind step.",
