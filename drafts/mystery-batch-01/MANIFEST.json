@@ -1,0 +1,490 @@
+{
+  "batch": "mystery-batch-01",
+  "title": "100K Mystery Batch #1 — Final 9-Piece Approval Sheet",
+  "generated_at_kst": "2026-12-25T10:29:43+09:00",
+  "repo": "parkchangjae/100kinstar",
+  "directory": "drafts/mystery-batch-01",
+  "spec": {
+    "still": "1080x1350 JPEG, 4:5, sRGB",
+    "reel": "1080x1350 H.264 High, yuv420p, 30 fps, 180 frames, 6.0 s, silent (no audio stream)"
+  },
+  "publish_rule": "Before each slot, verify the file's sha256 against this manifest. Any redraw or swap after George's approval needs his re-approval for that piece only — never a silent substitution.",
+  "blind_label": {
+    "labelers_with_hash_at_lock": [
+      "Muse"
+    ],
+    "single_labeler_pass_noted_for_owner": true,
+    "commit_reveal_sha256": "9443c09689c8ba89f38aa83dbac22a7994931c8bdd1e6ad1ce9977b4fc98f7ca",
+    "sha256_match": true,
+    "primary_slots_passed": "9/9"
+  },
+  "copyright_lookalike_screen": "PASS (Muse) — keep the tuft shape and proportions consistent as the distinguishing mark; no ears, tail or pointed ghost hem.",
+  "slots": [
+    {
+      "slot": "Dec 26 12:30",
+      "date": "2026-12-26",
+      "time_kst": "12:30",
+      "format": "STILL",
+      "blind_id": "bjq",
+      "shot_scale": "wide",
+      "files": {
+        "still": "dec26-1230-still.jpg"
+      },
+      "hashtags": [
+        "#drawing",
+        "#illustration",
+        "#characterart",
+        "#stillimage",
+        "#sketchbook"
+      ],
+      "hashtag_count": 5,
+      "caption": "#drawing #illustration #characterart #stillimage #sketchbook"
+    },
+    {
+      "slot": "Dec 26 19:30",
+      "date": "2026-12-26",
+      "time_kst": "19:30",
+      "format": "REEL",
+      "blind_id": "nnk",
+      "shot_scale": "wide",
+      "files": {
+        "video": "dec26-1930-reel.mp4",
+        "cover": "dec26-1930-reel-cover.jpg",
+        "strip": "dec26-1930-reel-strip.jpg"
+      },
+      "hashtags": [
+        "#drawing",
+        "#illustration",
+        "#characterart",
+        "#reels",
+        "#animation"
+      ],
+      "hashtag_count": 5,
+      "caption": "#drawing #illustration #characterart #reels #animation",
+      "reel": {
+        "duration_s": 6.0,
+        "frames": 180,
+        "fps": "30/1",
+        "width": 1080,
+        "height": 1350,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio": false,
+        "start_vs_cover_psnr_db": 43.3,
+        "start_vs_cover_mae": 1.403,
+        "end_vs_start_thumb_changed_pct": 7.09,
+        "max_consecutive_frame_mae": 0.149
+      }
+    },
+    {
+      "slot": "Dec 27 00:00",
+      "date": "2026-12-27",
+      "time_kst": "00:00",
+      "format": "STILL",
+      "blind_id": "wsg",
+      "shot_scale": "wide",
+      "files": {
+        "still": "dec27-0000-still.jpg"
+      },
+      "hashtags": [
+        "#illustration",
+        "#characterart",
+        "#watercolor",
+        "#stillimage",
+        "#quietmoments"
+      ],
+      "hashtag_count": 5,
+      "caption": "#illustration #characterart #watercolor #stillimage #quietmoments"
+    },
+    {
+      "slot": "Dec 27 12:30",
+      "date": "2026-12-27",
+      "time_kst": "12:30",
+      "format": "STILL",
+      "blind_id": "bpl",
+      "shot_scale": "medium",
+      "files": {
+        "still": "dec27-1230-still.jpg"
+      },
+      "hashtags": [
+        "#drawing",
+        "#illustration",
+        "#storybookart",
+        "#stillimage",
+        "#quietmoments"
+      ],
+      "hashtag_count": 5,
+      "caption": "#drawing #illustration #storybookart #stillimage #quietmoments"
+    },
+    {
+      "slot": "Dec 27 19:30",
+      "date": "2026-12-27",
+      "time_kst": "19:30",
+      "format": "REEL",
+      "blind_id": "rnc",
+      "shot_scale": "medium",
+      "files": {
+        "video": "dec27-1930-reel.mp4",
+        "cover": "dec27-1930-reel-cover.jpg",
+        "strip": "dec27-1930-reel-strip.jpg"
+      },
+      "hashtags": [
+        "#illustration",
+        "#characterart",
+        "#drawing",
+        "#reels",
+        "#artreel"
+      ],
+      "hashtag_count": 5,
+      "caption": "#illustration #characterart #drawing #reels #artreel",
+      "reel": {
+        "duration_s": 6.0,
+        "frames": 180,
+        "fps": "30/1",
+        "width": 1080,
+        "height": 1350,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio": false,
+        "start_vs_cover_psnr_db": 43.13,
+        "start_vs_cover_mae": 1.426,
+        "end_vs_start_thumb_changed_pct": 15.87,
+        "max_consecutive_frame_mae": 0.341
+      }
+    },
+    {
+      "slot": "Dec 28 00:00",
+      "date": "2026-12-28",
+      "time_kst": "00:00",
+      "format": "STILL",
+      "blind_id": "xfp",
+      "shot_scale": "close",
+      "files": {
+        "still": "dec28-0000-still.jpg"
+      },
+      "hashtags": [
+        "#drawing",
+        "#illustration",
+        "#characterart",
+        "#stillimage",
+        "#visualstorytelling"
+      ],
+      "hashtag_count": 5,
+      "caption": "#drawing #illustration #characterart #stillimage #visualstorytelling"
+    },
+    {
+      "slot": "Dec 28 12:30",
+      "date": "2026-12-28",
+      "time_kst": "12:30",
+      "format": "STILL",
+      "blind_id": "kfz",
+      "shot_scale": "close",
+      "files": {
+        "still": "dec28-1230-still.jpg"
+      },
+      "hashtags": [
+        "#drawing",
+        "#illustration",
+        "#watercolor",
+        "#stillimage",
+        "#storybookart"
+      ],
+      "hashtag_count": 5,
+      "caption": "#drawing #illustration #watercolor #stillimage #storybookart"
+    },
+    {
+      "slot": "Dec 28 19:30",
+      "date": "2026-12-28",
+      "time_kst": "19:30",
+      "format": "REEL",
+      "blind_id": "ssx",
+      "shot_scale": "close",
+      "files": {
+        "video": "dec28-1930-reel.mp4",
+        "cover": "dec28-1930-reel-cover.jpg",
+        "strip": "dec28-1930-reel-strip.jpg"
+      },
+      "hashtags": [
+        "#drawing",
+        "#illustration",
+        "#characterart",
+        "#reels",
+        "#animatedillustration"
+      ],
+      "hashtag_count": 5,
+      "caption": "#drawing #illustration #characterart #reels #animatedillustration",
+      "reel": {
+        "duration_s": 6.0,
+        "frames": 180,
+        "fps": "30/1",
+        "width": 1080,
+        "height": 1350,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "audio": false,
+        "start_vs_cover_psnr_db": 43.4,
+        "start_vs_cover_mae": 1.389,
+        "end_vs_start_thumb_changed_pct": 11.47,
+        "max_consecutive_frame_mae": 0.308
+      }
+    },
+    {
+      "slot": "Dec 29 00:00",
+      "date": "2026-12-29",
+      "time_kst": "00:00",
+      "format": "STILL",
+      "blind_id": "xjq",
+      "shot_scale": "medium",
+      "files": {
+        "still": "dec29-0000-still.jpg"
+      },
+      "hashtags": [
+        "#illustration",
+        "#characterart",
+        "#drawing",
+        "#stillimage",
+        "#quietmoments"
+      ],
+      "hashtag_count": 5,
+      "caption": "#illustration #characterart #drawing #stillimage #quietmoments"
+    }
+  ],
+  "files": [
+    {
+      "path": "dec26-1230-still.jpg",
+      "sha256": "af50d8ea64a959af1bf8bf2974855c9301c141a247fe38c8390a53b1df6f8ad5",
+      "bytes": 489357,
+      "dimensions": "1080x1350",
+      "slot": "Dec 26 12:30",
+      "role": "still",
+      "blind_id": "bjq"
+    },
+    {
+      "path": "dec26-1930-reel-cover.jpg",
+      "sha256": "1f08d747cc2fed4f3dd4515437f534c2cdc4f1f55feaef4fb2d70a77aa631399",
+      "bytes": 431580,
+      "dimensions": "1080x1350",
+      "slot": "Dec 26 19:30",
+      "role": "cover",
+      "blind_id": "nnk"
+    },
+    {
+      "path": "dec26-1930-reel.mp4",
+      "sha256": "9e35760392777316172cc604cdb51873774ff6c0776c9d29bd6db1dd975519de",
+      "bytes": 1331384,
+      "slot": "Dec 26 19:30",
+      "role": "video",
+      "blind_id": "nnk"
+    },
+    {
+      "path": "dec26-1930-reel-strip.jpg",
+      "sha256": "10aa775194599d070b39fe2717f258f722b1750386b295afec14e76a959b86b0",
+      "bytes": 430637,
+      "dimensions": "1720x835",
+      "slot": "Dec 26 19:30",
+      "role": "strip",
+      "blind_id": "nnk"
+    },
+    {
+      "path": "reel-frames/dec26-1930-start.jpg",
+      "sha256": "06f064f080aaea3275a38efb2472036e098715993022a0b1823cac76b01762fd",
+      "bytes": 428151,
+      "dimensions": "1080x1350",
+      "slot": "Dec 26 19:30",
+      "role": "reel-start-frame",
+      "blind_id": "nnk"
+    },
+    {
+      "path": "reel-frames/dec26-1930-mid.jpg",
+      "sha256": "e0a281c7acc4ffdac9d95e34de775e58d6c5df244efbc7d1521eb1035ceb31b5",
+      "bytes": 429995,
+      "dimensions": "1080x1350",
+      "slot": "Dec 26 19:30",
+      "role": "reel-mid-frame",
+      "blind_id": "nnk"
+    },
+    {
+      "path": "reel-frames/dec26-1930-end.jpg",
+      "sha256": "bc69c12a933e6f3408e45166630c297ca7289a505288bba569db2896abc08615",
+      "bytes": 430246,
+      "dimensions": "1080x1350",
+      "slot": "Dec 26 19:30",
+      "role": "reel-end-frame",
+      "blind_id": "nnk"
+    },
+    {
+      "path": "dec27-0000-still.jpg",
+      "sha256": "af93cbe3ff544504f9622167a08475ac1b5118c0dfcc7683caf15fb60ef42ea6",
+      "bytes": 412790,
+      "dimensions": "1080x1350",
+      "slot": "Dec 27 00:00",
+      "role": "still",
+      "blind_id": "wsg"
+    },
+    {
+      "path": "dec27-1230-still.jpg",
+      "sha256": "b37c362c45f7c705aec02fb86d47f51d650ee40c2ddb6038ba53872a0be9b4c3",
+      "bytes": 471291,
+      "dimensions": "1080x1350",
+      "slot": "Dec 27 12:30",
+      "role": "still",
+      "blind_id": "bpl"
+    },
+    {
+      "path": "dec27-1930-reel-cover.jpg",
+      "sha256": "0a56e4faf1f5f2a2c9d2b2fe8475fd3768c5c6999f6d9a2d67020365576dfb93",
+      "bytes": 447925,
+      "dimensions": "1080x1350",
+      "slot": "Dec 27 19:30",
+      "role": "cover",
+      "blind_id": "rnc"
+    },
+    {
+      "path": "dec27-1930-reel.mp4",
+      "sha256": "ee1800ff09170881b1b0fbf6170143fb8ba0b5ab9be0d591aa50d6112e466c38",
+      "bytes": 1767295,
+      "slot": "Dec 27 19:30",
+      "role": "video",
+      "blind_id": "rnc"
+    },
+    {
+      "path": "dec27-1930-reel-strip.jpg",
+      "sha256": "c66a8bb1732f140d0325626f042b60a32eecde496be67f94b692f0c80a7009df",
+      "bytes": 454863,
+      "dimensions": "1720x835",
+      "slot": "Dec 27 19:30",
+      "role": "strip",
+      "blind_id": "rnc"
+    },
+    {
+      "path": "reel-frames/dec27-1930-start.jpg",
+      "sha256": "1c22ae1e01a921170398a3a3e145717b9ea6aaf7dab252d483d0fcff83896a5f",
+      "bytes": 441805,
+      "dimensions": "1080x1350",
+      "slot": "Dec 27 19:30",
+      "role": "reel-start-frame",
+      "blind_id": "rnc"
+    },
+    {
+      "path": "reel-frames/dec27-1930-mid.jpg",
+      "sha256": "720f5a5296d5922c0a190a32b066609cd4857ed611bdd71fcd165bbf58704644",
+      "bytes": 446030,
+      "dimensions": "1080x1350",
+      "slot": "Dec 27 19:30",
+      "role": "reel-mid-frame",
+      "blind_id": "rnc"
+    },
+    {
+      "path": "reel-frames/dec27-1930-end.jpg",
+      "sha256": "8c95160815e204f8f3116ca255407f925fae68b6929308a12581ee689e47410d",
+      "bytes": 446792,
+      "dimensions": "1080x1350",
+      "slot": "Dec 27 19:30",
+      "role": "reel-end-frame",
+      "blind_id": "rnc"
+    },
+    {
+      "path": "dec28-0000-still.jpg",
+      "sha256": "3365ac272faa976c9b9111a1d488efff0caa098fed93c15e1076f9f2c66dca50",
+      "bytes": 354256,
+      "dimensions": "1080x1350",
+      "slot": "Dec 28 00:00",
+      "role": "still",
+      "blind_id": "xfp"
+    },
+    {
+      "path": "dec28-1230-still.jpg",
+      "sha256": "d55eab20ab7e35ce012f8204462d498123026a3cad5887035edebb0b15b726f3",
+      "bytes": 366266,
+      "dimensions": "1080x1350",
+      "slot": "Dec 28 12:30",
+      "role": "still",
+      "blind_id": "kfz"
+    },
+    {
+      "path": "dec28-1930-reel-cover.jpg",
+      "sha256": "3e4b2fd4b7e53fe742f822aab6ceecd26008286a155ba4ab1a427a80de9f91ee",
+      "bytes": 405081,
+      "dimensions": "1080x1350",
+      "slot": "Dec 28 19:30",
+      "role": "cover",
+      "blind_id": "ssx"
+    },
+    {
+      "path": "dec28-1930-reel.mp4",
+      "sha256": "de1d80766282edf08d7b61406869e2fd7648f44fece77a6ccce851341535bd89",
+      "bytes": 2350025,
+      "slot": "Dec 28 19:30",
+      "role": "video",
+      "blind_id": "ssx"
+    },
+    {
+      "path": "dec28-1930-reel-strip.jpg",
+      "sha256": "d8e99b989cb9b13e56a45397fd3cb209421b9400e2ca893996d2332c411a091d",
+      "bytes": 393933,
+      "dimensions": "1720x835",
+      "slot": "Dec 28 19:30",
+      "role": "strip",
+      "blind_id": "ssx"
+    },
+    {
+      "path": "reel-frames/dec28-1930-start.jpg",
+      "sha256": "86b2dc4ea23f84b7e8074789ce2b9e3c256c1fc2b1ed0ed2759154b2aa827d8b",
+      "bytes": 400372,
+      "dimensions": "1080x1350",
+      "slot": "Dec 28 19:30",
+      "role": "reel-start-frame",
+      "blind_id": "ssx"
+    },
+    {
+      "path": "reel-frames/dec28-1930-mid.jpg",
+      "sha256": "323ab04ab714c1ce17d700227392c45214bb641b5cf824a9a26c620ea13d6a48",
+      "bytes": 402386,
+      "dimensions": "1080x1350",
+      "slot": "Dec 28 19:30",
+      "role": "reel-mid-frame",
+      "blind_id": "ssx"
+    },
+    {
+      "path": "reel-frames/dec28-1930-end.jpg",
+      "sha256": "a7fe7eda9550fddf66e77ad7fa0848d4ccd089569c8937562f3b80919518e719",
+      "bytes": 402720,
+      "dimensions": "1080x1350",
+      "slot": "Dec 28 19:30",
+      "role": "reel-end-frame",
+      "blind_id": "ssx"
+    },
+    {
+      "path": "dec29-0000-still.jpg",
+      "sha256": "9dfae76ca38a38261e86ccfbb07dd3033de5ef2e0702f70b1011ab0f3bc1a0cc",
+      "bytes": 411291,
+      "dimensions": "1080x1350",
+      "slot": "Dec 29 00:00",
+      "role": "still",
+      "blind_id": "xjq"
+    },
+    {
+      "path": "page1-9piece-and-grid.jpg",
+      "sha256": "28b82a5db83ec222552df03d806c8ccc268ff6597d00ba4ff47ec64f57e0eb6c",
+      "bytes": 2216872,
+      "dimensions": "1900x4852",
+      "slot": null,
+      "role": "contact-sheet-page-1"
+    },
+    {
+      "path": "page2-hashtags-and-reel-strips.jpg",
+      "sha256": "7f45e2f882e3227f42c226d895d64e946fc53634b001c2a37b881fc62a3c02ca",
+      "bytes": 1932114,
+      "dimensions": "1900x4825",
+      "slot": null,
+      "role": "contact-sheet-page-2"
+    },
+    {
+      "path": "APPROVAL-INDEX.md",
+      "sha256": "8ac88261dcb33a1565f509f64c5cd75eed44e3d3a6ed34ca2920dd64f654bf71",
+      "bytes": 4595,
+      "slot": null,
+      "role": "approval-index"
+    }
+  ]
+}
