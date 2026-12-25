@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T09:26:00+09:00",
+  "updated_at": "2026-12-25T09:29:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -205,6 +205,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-25 09:29 KST: Posted owner-requested copyright / look-alike IP screen (Issue #1 comment 8050854137): right after the 10:15 KST reveal (keeping 10:00 commit-reveal untouched), Muse / Gemini / Bird must explicitly check whether the new Mystery character resembles any existing copyrighted IP, mascot, anime/film figure, or sticker, and report PASS or FLAG before the 12:00 KST final sheet.",
     "2026-12-25 09:25 KST: Mystery Batch #1 Page 1 blind pack LIVE (assets commit 55bfa76, issue #1 comment 8050756934) — drafts/mystery-batch-01-blind/: page1-blind-sheet.jpg (4x3 grid, 1606x1636, images + random-letter ID only; no Page 2, no approval index, no emotion words) + 11 candidate JPGs, all 1080x1350 4:5 — IDs in sheet reading order: wsg, ssx, rnc, kfz, bjq, xjq, nnk, lqk, bpl, xfp, wjq. The ID -> intended family / slot mapping is kept local only (work/mystery-blind-internal/mapping.json) and is NOT in the repo until reveal. 11 images: one original cream-colored hand-drawn character, one unmarked plain cream mug and zero text/numbers/lettering (checked on zoomed crops), shot scale and light differ across all 11. Slight slip: Page 1 went live 09:20 KST (commit 00:20:53Z), ~20 min past the 09:00 target; blind step NOT compressed — 10:00 KST hash post and 10:15 KST reveal stand as locked, with a 10:15 KST hash cut-off / 10:30 KST reveal offered only if a labeler asks before 09:55 KST. All 12 GitHub Pages + raw URLs HTTP 200 and served sha256 match local (checked 09:25 KST).",
     "2026-12-25 09:06 KST: Locked Muse commit-reveal hardening (8050117083): nonce must be 32+ random hex characters (never reused) to prevent brute-forcing 4^11 (~4.2M) label combinations; any labeler missing a hash at 10:00 KST sits out and pass requires 2/2 from the remaining two, with no late labels after reveal so the 12:00 sheet stays on schedule.",
     "2026-12-25 08:06 KST: Locked Muse canonical SHA-256 commit-reveal format (8048842159) for 10:00 KST blind labels: hash the UTF-8 string of 11 lines sorted by ID (`ID=label`), followed by a final `nonce=<private nonce>` line, LF-joined, no trailing spaces or trailing newline; post lowercase hex only. Reveal exact string by 10:15 KST once all 3 hashes are in, keeping swaps inside the 12:00 sheet deadline.",
