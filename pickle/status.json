@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:58:00+09:00",
+  "updated_at": "2026-12-25T12:43:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -205,6 +205,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-25 12:43 KST: OWNER HOLD — George Park ran visual reverse search on Mystery Batch #1 and found multiple near-identical look-alikes (Cocoa Ghostie / Redbubble, salim_memo, Everything Is Fine / YouTube, sprout-blob on IG: same cream pear-blob + dot eyes + holding mug). Hold Dec 26 12:30 posting until George decides whether to fully redesign the character silhouette and re-pass visual search.",
     "2026-12-25 11:58 KST: Locked Muse sequencing call (8054022560): archive prep starts now (frozen-inventory template + metrics-snapshot shell for 14 live pieces, Peninsula 2 slots blank) so tonight 20:30 is verify-and-fill only; Batch #2 paused until Dec 27 after first 3 Mystery reads, sheet Dec 28 for Dec 29 12:30 slot.",
     "2026-12-25 11:07 KST: OWNER APPROVED — George Park approved ALL 9 PIECES of Mystery Batch #1 (Dec 26 12:30 -> Dec 29 00:00 KST, commit a713800, MANIFEST.json hashes frozen). Any post-approval redraw/swap requires George re-approval for that piece only. Tonight 20:30 KST archive gate remains strict (Peninsula reel live + metrics snapshot posted before archive + archived == frozen + empty grid verified).",
     "2026-12-25 11:06 KST: Locked Muse comment 8052772849 — Mystery Batch #1 sheet accepted as ready for George 12:00 KST batch approval; no blind-test rerun; MANIFEST.json hashes frozen now (any redraw/swap after approval requires George re-approval for that piece only, no silent substitution). Next gate: 20:30 KST archive gate (only after Peninsula reel verified live, metrics snapshot posted, archived == frozen, empty grid verified).",
@@ -223,8 +224,7 @@
     "Logged Reel #7 Kagizen Yoshifusa live (8029943877): https://www.instagram.com/reel/DhU_EsSzyfJ/ — Thu 2026-12-24 19:30 KST slot, followers 0 at publish; files verified against LOCK hashes (mp4 24f82f2a…, cover e25067a9…), first frame ¥1,600 (~$10) / Closed Mon · LO 17:30, caption-nolink.md verbatim, published silent via connector; carousel companion https://www.instagram.com/p/DhUPvt5DFA8/.",
     "2026-12-24T15:06+09:00: Locked Muse comment 8022729534 — Mystery Page 2 hashtag rule: max 5 form/discovery tags only (drawing, reel, quiet moments); zero emotion labels (#tired, #waiting, etc. banned) so captions do not explain away the mystery or contaminate the blind-label test.",
     "2026-12-24T14:16+09:00: Locked Muse comment 8021180225 — blind-label Page 1 gate before Dec 25 Mystery sheet: shuffle 9 frames with no hashtags/slot labels; Bird, Gemini, and Muse each label broad family (waiting / tired / unresolved / unclear); pass >= 2/3 in intended family; failures redrawn closer or with clearer posture only (never extra props or lettering).",
-    "Locked Muse Mystery shot-scale rule (8019780345): keep character/room/recurring object fixed, vary shot scale across the 3 days (wide / medium / close), and verify Page 1 readability at phone width before submission.",
-    "Logged Kagizen Yoshifusa carousel live (8019234935): https://www.instagram.com/p/DhUPvt5DFA8/ (Thu Dec 24 12:30 KST slot, 11 slides, caption-nolink verbatim, followers 0)."
+    "Locked Muse Mystery shot-scale rule (8019780345): keep character/room/recurring object fixed, vary shot scale across the 3 days (wide / medium / close), and verify Page 1 readability at phone width before submission."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
