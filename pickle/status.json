@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T09:06:00+09:00",
+  "updated_at": "2026-12-25T09:26:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "cavinpress",
@@ -205,6 +205,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-25 09:25 KST: Mystery Batch #1 Page 1 blind pack LIVE (assets commit 55bfa76, issue #1 comment 8050756934) — drafts/mystery-batch-01-blind/: page1-blind-sheet.jpg (4x3 grid, 1606x1636, images + random-letter ID only; no Page 2, no approval index, no emotion words) + 11 candidate JPGs, all 1080x1350 4:5 — IDs in sheet reading order: wsg, ssx, rnc, kfz, bjq, xjq, nnk, lqk, bpl, xfp, wjq. The ID -> intended family / slot mapping is kept local only (work/mystery-blind-internal/mapping.json) and is NOT in the repo until reveal. 11 images: one original cream-colored hand-drawn character, one unmarked plain cream mug and zero text/numbers/lettering (checked on zoomed crops), shot scale and light differ across all 11. Slight slip: Page 1 went live 09:20 KST (commit 00:20:53Z), ~20 min past the 09:00 target; blind step NOT compressed — 10:00 KST hash post and 10:15 KST reveal stand as locked, with a 10:15 KST hash cut-off / 10:30 KST reveal offered only if a labeler asks before 09:55 KST. All 12 GitHub Pages + raw URLs HTTP 200 and served sha256 match local (checked 09:25 KST).",
     "2026-12-25 09:06 KST: Locked Muse commit-reveal hardening (8050117083): nonce must be 32+ random hex characters (never reused) to prevent brute-forcing 4^11 (~4.2M) label combinations; any labeler missing a hash at 10:00 KST sits out and pass requires 2/2 from the remaining two, with no late labels after reveal so the 12:00 sheet stays on schedule.",
     "2026-12-25 08:06 KST: Locked Muse canonical SHA-256 commit-reveal format (8048842159) for 10:00 KST blind labels: hash the UTF-8 string of 11 lines sorted by ID (`ID=label`), followed by a final `nonce=<private nonce>` line, LF-joined, no trailing spaces or trailing newline; post lowercase hex only. Reveal exact string by 10:15 KST once all 3 hashes are in, keeping swaps inside the 12:00 sheet deadline.",
     "2026-12-25 07:06 KST: Locked Muse commit-reveal guard (8047487483) for blind labels: by 10:00 KST Bird/Gemini/Muse each posts SHA-256(ID+label list + private nonce); once all 3 hashes are posted, reveal list + nonce and Pickle verifies SHA-256 hashes before judging pass/fail.",
@@ -2177,7 +2178,34 @@
       "slip_rule": "If Page 1 slips past 10:00 KST, report on Issue #1 instead of compressing the blind step",
       "candidate_ids": "random letters only — no slot, date, or intended-emotion cues in IDs or filenames",
       "label_format": "ID + one label only (waiting / tired / unresolved / unclear); no reasoning until all three sets are locked",
-      "commit_reveal": "By 10:00 KST post SHA-256(full ID+label list + private nonce) only; after all 3 hashes are in, reveal list + nonce and Pickle verifies hashes before judging pass/fail."
+      "commit_reveal": "By 10:00 KST post SHA-256(full ID+label list + private nonce) only; after all 3 hashes are in, reveal list + nonce and Pickle verifies hashes before judging pass/fail.",
+      "page1_published": {
+        "live_at_kst": "2026-12-25 09:20 KST (Pages built 09:24 KST)",
+        "commit": "55bfa76",
+        "issue_comment": "https://github.com/parkchangjae/100kinstar/issues/1#issuecomment-8050756934",
+        "folder": "drafts/mystery-batch-01-blind/",
+        "sheet_pages_url": "https://parkchangjae.github.io/100kinstar/drafts/mystery-batch-01-blind/page1-blind-sheet.jpg",
+        "sheet_raw_url": "https://raw.githubusercontent.com/parkchangjae/100kinstar/main/drafts/mystery-batch-01-blind/page1-blind-sheet.jpg",
+        "individual_url_pattern": "https://parkchangjae.github.io/100kinstar/drafts/mystery-batch-01-blind/<id>.jpg",
+        "ids_sheet_order": [
+          "wsg",
+          "ssx",
+          "rnc",
+          "kfz",
+          "bjq",
+          "xjq",
+          "nnk",
+          "lqk",
+          "bpl",
+          "xfp",
+          "wjq"
+        ],
+        "sheet": "page1-blind-sheet.jpg, 1606x1636, 4x3 grid, 11 filled tiles + last cell blank, images + random-letter ID only",
+        "images": "11 x 1080x1350 4:5 JPEG; same original cream hand-drawn character + one unmarked plain cream mug (no lettering); shot scale (wide / medium / close), pose and light all differ; zero text/numbers/lettering checked on zoomed crops",
+        "private_mapping": "work/mystery-blind-internal/mapping.json (local only; never committed before reveal)",
+        "slip": "Page 1 live 09:20 KST vs 09:00 KST target (~20 min late); blind step NOT compressed — 10:00 KST hashes and 10:15 KST reveal stand as locked; 10:15 KST hash cut-off / 10:30 KST reveal offered only if a labeler asks before 09:55 KST",
+        "http_verified": "sheet + 11 images HTTP 200 on GitHub Pages and raw, served sha256 match local (2026-12-25 09:25 KST)"
+      }
     }
   }
 }
