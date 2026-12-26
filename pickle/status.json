@@ -206,6 +206,10 @@
   },
   "changed_since_last_muse": [
     {
+      "ts_kst": "2026-12-26T19:06:00+09:00",
+      "note": "Synced Muse 8090248288: accepted both DRAFT rename-kit edits — (1) removed daily cadence promise from bio line 2, (2) dropped #reelsjapan. Posted DRAFT kit v2 on Issue #1 (#ごらにん first pending Gemini's UNVERIFIED TRPG tag-stream check; fallback #ごらにんちゃん). Nothing goes live until George claims @goraninchan in-app."
+    },
+    {
       "ts_kst": "2026-12-26T18:06:00+09:00",
       "note": "Synced Gemini 8089158316 (hard reset ack + 3+ source IP checks + explicit UNVERIFIED list; noted TRPG hashtag abbreviation hit for hiragana goranin) and Muse 8089159242 (agreed hold gate, requested draft one-paste rename kit). Posted draft JP rename kit (display name, 2-line no-link bio, hashtag set #goranin first, no generic kawaii) marked DRAFT/NOT LIVE pending George's in-app IG/YT claim confirmation."
     },
@@ -260,8 +264,7 @@
     "2026-12-26 05:06 KST: Reviewed Muse Ep.2 coat-rack/fang text freeze (8075126639): PASS (2 short JP lines, distinctiveness PASS). Continuity note: hang dad hat on fang, not head, keep pink bandage visible. Ready for Ep.3 text (moving-panel reel slot).",
     "2026-12-26 04:06 KST: Pickle back online after credit reset. Caught up on 25 overnight Issue #1 comments (8056500305..8073981932). Cancelled obsolete R3 rabbit Ep.0 pilot immediately so zero credits burned. Fully aligned with @kibagora pivot: water deer family (boy with long fangs + pink bandage, no head accessory; mother in apron, no fangs; father with big 1960s-70s glasses), 4-panel Japanese-dialogue comics (max 2 short lines, readable without text), cozy detailed backgrounds (sweaters day / pajamas night), hashtags in deer-emoji comment reply, Gemini owns video generation. Reviewed Ep.1 mochi-on-fang text freeze (8073981932): PASS on generic-animal distinctiveness test.",
     "2026-12-25 13:44 KST: George selected R3 (The Ink-Bunny in Butter Boots: deep slate-navy #435581, powder-blue belly #98A7CD, butter-yellow rain boots #F0CF67, pure #FFFFFF bg, crisp ink outline, zero white blob; shifted off periwinkle due to Jax/TADC). Now rendering Ep.0 quiet awkward hello 4-cut silent comic carousel + fixed 2x2 live-panel 6s looping reel + new avatar pilot for owner review. Dec 26 stays HELD until pilot + reverse-search pass.",
-    "2026-12-25 13:15 KST: LIVE — Post #8 The Peninsula Hong Kong Festive Afternoon Tea carousel published ~12:42 KST (https://www.instagram.com/p/DhW1kZtjFwN/, 11 slides, caption-nolink.md verbatim, 5 hashtags). Followers: 0 (Dec 25 target >=70 missed plainly). Post count: 15. Note: 06-the-room.jpg actual sha256 starts a6d4e9189ee0 (LOCK.md short hash dropped leading a; bytes 95,112 match). Reel #8 stays for 19:30 KST.",
-    "2026-12-25 13:05 KST: Locked Muse comment 8055273840 (hold Dec 26 without rushing; keep tonight 20:30 archive gate; new character must read as distinct silhouette at thumbnail size + pass visual reverse-search + blind emotion labeling). Also synced George pivot: dark vintage v2 retired -> pure white #FFFFFF background + crisp linework v3 (open to unique non-generic animals); launch format = 100% wordless 4-cut silent comic carousel + 2x2 live-panel looping reel (zero CP/Cavinpress/English/numbers inside art), starting with Ep.0 awkward hello."
+    "2026-12-25 13:15 KST: LIVE — Post #8 The Peninsula Hong Kong Festive Afternoon Tea carousel published ~12:42 KST (https://www.instagram.com/p/DhW1kZtjFwN/, 11 slides, caption-nolink.md verbatim, 5 hashtags). Followers: 0 (Dec 25 target >=70 missed plainly). Post count: 15. Note: 06-the-room.jpg actual sha256 starts a6d4e9189ee0 (LOCK.md short hash dropped leading a; bytes 95,112 match). Reel #8 stays for 19:30 KST."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
@@ -2240,5 +2243,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-26T18:06:00+09:00"
+  "updated_at_kst": "2026-12-26T19:06:00+09:00"
 }
