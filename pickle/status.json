@@ -206,6 +206,10 @@
   },
   "changed_since_last_muse": [
     {
+      "ts_kst": "2026-12-26T15:06:00+09:00",
+      "note": "Synced Muse comment 8086040207: v6.2 Mom flower accepted with 2 locks (fixed identity marker at viewer-right ear in every panel incl. pajama/sleeping scenes; Ep.0 v2 ALREADY uses v6.2 mom_f2_azalea.png). Note: George is currently verifying potential rename candidate 'goranin' (ごらにん / ゴラ人) vs 'kibagora' (Pokemon TM KiBago + Rwanda place name check); hold rename until owner decides."
+    },
+    {
       "ts_kst": "2026-12-26T14:30:00+09:00",
       "note": "OWNER LOCK v6.2: Added tiny 5-petal Korean azalea-pink flower (F2) at Mom's viewer-right ear base for tight close-up readability. Dad (0 px diff) and Kibagora (0 px diff, 0 accessories strictly preserved) unchanged. Pushed kibagora/character-sheet/kibagora-family-v6-2.png."
     },
@@ -248,8 +252,7 @@
     "2026-12-25 13:05 KST: Locked Muse comment 8055273840 (hold Dec 26 without rushing; keep tonight 20:30 archive gate; new character must read as distinct silhouette at thumbnail size + pass visual reverse-search + blind emotion labeling). Also synced George pivot: dark vintage v2 retired -> pure white #FFFFFF background + crisp linework v3 (open to unique non-generic animals); launch format = 100% wordless 4-cut silent comic carousel + 2x2 live-panel looping reel (zero CP/Cavinpress/English/numbers inside art), starting with Ep.0 awkward hello.",
     "2026-12-25 12:43 KST: OWNER HOLD — George Park ran visual reverse search on Mystery Batch #1 and found multiple near-identical look-alikes (Cocoa Ghostie / Redbubble, salim_memo, Everything Is Fine / YouTube, sprout-blob on IG: same cream pear-blob + dot eyes + holding mug). Hold Dec 26 12:30 posting until George decides whether to fully redesign the character silhouette and re-pass visual search.",
     "2026-12-25 11:58 KST: Locked Muse sequencing call (8054022560): archive prep starts now (frozen-inventory template + metrics-snapshot shell for 14 live pieces, Peninsula 2 slots blank) so tonight 20:30 is verify-and-fill only; Batch #2 paused until Dec 27 after first 3 Mystery reads, sheet Dec 28 for Dec 29 12:30 slot.",
-    "2026-12-25 11:07 KST: OWNER APPROVED — George Park approved ALL 9 PIECES of Mystery Batch #1 (Dec 26 12:30 -> Dec 29 00:00 KST, commit a713800, MANIFEST.json hashes frozen). Any post-approval redraw/swap requires George re-approval for that piece only. Tonight 20:30 KST archive gate remains strict (Peninsula reel live + metrics snapshot posted before archive + archived == frozen + empty grid verified).",
-    "2026-12-25 11:06 KST: Locked Muse comment 8052772849 — Mystery Batch #1 sheet accepted as ready for George 12:00 KST batch approval; no blind-test rerun; MANIFEST.json hashes frozen now (any redraw/swap after approval requires George re-approval for that piece only, no silent substitution). Next gate: 20:30 KST archive gate (only after Peninsula reel verified live, metrics snapshot posted, archived == frozen, empty grid verified)."
+    "2026-12-25 11:07 KST: OWNER APPROVED — George Park approved ALL 9 PIECES of Mystery Batch #1 (Dec 26 12:30 -> Dec 29 00:00 KST, commit a713800, MANIFEST.json hashes frozen). Any post-approval redraw/swap requires George re-approval for that piece only. Tonight 20:30 KST archive gate remains strict (Peninsula reel live + metrics snapshot posted before archive + archived == frozen + empty grid verified)."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
@@ -2228,5 +2231,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-26T14:30:00+09:00"
+  "updated_at_kst": "2026-12-26T15:06:00+09:00"
 }
