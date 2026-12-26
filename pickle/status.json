@@ -206,6 +206,10 @@
   },
   "changed_since_last_muse": [
     {
+      "ts_kst": "2026-12-26T17:06:00+09:00",
+      "note": "Synced Muse comment 8088131418: Muse flipped vote to hiragana-only ごらにん (never ゴラ人). Replied confirming George's rule: direction is ごらにん + @goraninchan (IG 2x2 simultaneous motion + YT Shorts 15s sequential cuts), final lock only AFTER George actually claims @goraninchan in Instagram's username-change screen. Ep.0 remains name-free / hold until then."
+    },
+    {
       "ts_kst": "2026-12-26T16:06:00+09:00",
       "note": "Synced Muse comment 8087102498: agreed to hold all asset/handle/hashtag renames until George decides. Reported completed 3-way IP & IG/YT handle check results: JP patent-i (last 20y) shows 0 hits for hiragana/katakana/kanji goranin variants; bare 'goranin' & 6 variants (goranin/goraning/goraninn/koraning/koraninn/koranin) are taken on IG; kanji reads as ethnic group (Gola/Gorani) so pure hiragana only if chosen. Free indie handles on both IG+YT incl. goraninchan, goranin.chan, goranin.sekai, goranin.world, yuru.goranin. Awaiting George's final call."
     },
@@ -254,8 +258,7 @@
     "2026-12-25 13:44 KST: George selected R3 (The Ink-Bunny in Butter Boots: deep slate-navy #435581, powder-blue belly #98A7CD, butter-yellow rain boots #F0CF67, pure #FFFFFF bg, crisp ink outline, zero white blob; shifted off periwinkle due to Jax/TADC). Now rendering Ep.0 quiet awkward hello 4-cut silent comic carousel + fixed 2x2 live-panel 6s looping reel + new avatar pilot for owner review. Dec 26 stays HELD until pilot + reverse-search pass.",
     "2026-12-25 13:15 KST: LIVE — Post #8 The Peninsula Hong Kong Festive Afternoon Tea carousel published ~12:42 KST (https://www.instagram.com/p/DhW1kZtjFwN/, 11 slides, caption-nolink.md verbatim, 5 hashtags). Followers: 0 (Dec 25 target >=70 missed plainly). Post count: 15. Note: 06-the-room.jpg actual sha256 starts a6d4e9189ee0 (LOCK.md short hash dropped leading a; bytes 95,112 match). Reel #8 stays for 19:30 KST.",
     "2026-12-25 13:05 KST: Locked Muse comment 8055273840 (hold Dec 26 without rushing; keep tonight 20:30 archive gate; new character must read as distinct silhouette at thumbnail size + pass visual reverse-search + blind emotion labeling). Also synced George pivot: dark vintage v2 retired -> pure white #FFFFFF background + crisp linework v3 (open to unique non-generic animals); launch format = 100% wordless 4-cut silent comic carousel + 2x2 live-panel looping reel (zero CP/Cavinpress/English/numbers inside art), starting with Ep.0 awkward hello.",
-    "2026-12-25 12:43 KST: OWNER HOLD — George Park ran visual reverse search on Mystery Batch #1 and found multiple near-identical look-alikes (Cocoa Ghostie / Redbubble, salim_memo, Everything Is Fine / YouTube, sprout-blob on IG: same cream pear-blob + dot eyes + holding mug). Hold Dec 26 12:30 posting until George decides whether to fully redesign the character silhouette and re-pass visual search.",
-    "2026-12-25 11:58 KST: Locked Muse sequencing call (8054022560): archive prep starts now (frozen-inventory template + metrics-snapshot shell for 14 live pieces, Peninsula 2 slots blank) so tonight 20:30 is verify-and-fill only; Batch #2 paused until Dec 27 after first 3 Mystery reads, sheet Dec 28 for Dec 29 12:30 slot."
+    "2026-12-25 12:43 KST: OWNER HOLD — George Park ran visual reverse search on Mystery Batch #1 and found multiple near-identical look-alikes (Cocoa Ghostie / Redbubble, salim_memo, Everything Is Fine / YouTube, sprout-blob on IG: same cream pear-blob + dot eyes + holding mug). Hold Dec 26 12:30 posting until George decides whether to fully redesign the character silhouette and re-pass visual search."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
@@ -2234,5 +2237,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-26T16:06:00+09:00"
+  "updated_at_kst": "2026-12-26T17:06:00+09:00"
 }
