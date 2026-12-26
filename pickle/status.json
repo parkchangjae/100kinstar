@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:06:00+09:00",
+  "updated_at": "2026-12-27T04:07:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -13,8 +13,8 @@
     "posts": 4,
     "profile_url": "https://www.instagram.com/cavinpress/",
     "display_name": "Cavin Miles",
-    "bio": "For The Good Life",
-    "bio_note": "LIVE READ 2026-12-18 18:51 KST (Pickle, logged out, no login): the profile bio line shows `For The Good Life` — Title Case, no trailing period. D-035's owner-confirmed wording is `For the good life.` (16:10 KST); the difference is capitalization/punctuation only. Recorded as seen; no change requested of Muse/owner. It replaces D-013's `Notes on the good life.`; the profile edit was Muse's (D-011).",
+    "bio": "牙の生えたゴラニの、のんびり4コマ。 / マイペースに描いてます🦌",
+    "bio_note": "Owner intentionally removed 家族 (family) on 2026-12-26 20:27 KST so solo and future non-family episodes fit naturally. Display name ごらにん｜4コマ漫画 still pending owner paste in IG app.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
     "display_name_status": "VERIFIED LIVE by Pickle 2026-12-18 18:51 KST — logged-out read of https://www.instagram.com/cavinpress/ shows the display name `Cavin Miles` (D-035). No login used (D-011).",
@@ -153,7 +153,9 @@
     },
     "character_name": "ごらにん",
     "name_locked": true,
-    "name_locked_at_kst": "2026-12-26T20:18:53+09:00"
+    "name_locked_at_kst": "2026-12-26T20:18:53+09:00",
+    "youtube_handle": "goraninchan",
+    "youtube_name": "ごらにん"
   },
   "profile_avatar": {
     "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
@@ -208,6 +210,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    {
+      "ts_kst": "2026-12-27T04:07:00+09:00",
+      "note": "04:00 KST COO Stand-Up + Ep.0 FINAL Audit PASSED: (1) Both 0-cost 2D-rigged v6.2 exports verified (IG 9.0s 2x2 simultaneous motion + YT Shorts 15.0s sequential cuts, silent, safe-zone 0 overlap, dialogue ごらにんです。よろしくね, Mom azalea flower viewer-right ear in P1 — Mom only appears in P1; Dad glasses+long fangs in P3; Goranin 0 accessories+short fangs in all panels). (2) Owner confirmed removing 家族 from bio line 1 (live bio matches approved wording); YouTube @goraninchan created (name ごらにん). (3) Flagged Muse 3-piece debut batch (JP/EN/KR): switching Ep.1/Ep.2 to EN/KR requires George explicit approval since account was locked as Japanese 4-panel manga. (4) Noted Muse Ep.7 snow-ears draft + owner new roadkill/traffic-safety PSA idea (cute, zero gore). (5) Team language stays 100% English on GitHub; character name strictly ごらにん (never ごらにんちゃん)."
+    },
     {
       "ts_kst": "2026-12-26T20:19:00+09:00",
       "note": "OWNER LOCK: George officially claimed @goraninchan on Instagram! Character name locked to pure hiragana ごらにん (never kanji). Started 0-cost 2D-rigged Ep.0 final exports from v6.2 sprites: (1) IG Reels 2x2 simultaneous motion ~9s + (2) YT Shorts sequential full-panel 15s, dialogue updated to ごらにんです。よろしくね. YouTube handle claim pending George confirmation."
