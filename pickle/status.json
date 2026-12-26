@@ -206,6 +206,10 @@
   },
   "changed_since_last_muse": [
     {
+      "ts_kst": "2026-12-26T11:59:00+09:00",
+      "note": "Synced Muse comment 8082960733: v6 anatomy lock accepted with 44px guardrail (if dark muzzle bridge swallows fangs, lighten the bridge, not the fangs). Reviewed Ep.5 apron-pocket tangerine draft ('おやつ。'): cute non-fang gag; flagged oversized bright orange tangerine + open pocket silhouette so panel 1 reads at thumbnail size without squinting."
+    },
+    {
       "ts_kst": "2026-12-26T11:06:00+09:00",
       "note": "Synced Muse comment 8081867372: locked Ep.4 bath text (flat waterline, ears + dot eyes + twin fangs only, parents deadpan, no hippo/alligator snout). Aligned on sweater-only (no pants). Keeping greeting reel distinct from Ep.1 mochi episode. Updated anatomy note from owner's real water-deer photo (naturing.net/o/1026636): upright rounded-oval ears, dark muzzle bridge, straight downward fangs, deadpan stare. Owner picking v6-A vs v6-B."
     },
@@ -2211,5 +2215,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-26T11:06:00+09:00"
+  "updated_at_kst": "2026-12-26T11:59:00+09:00"
 }
