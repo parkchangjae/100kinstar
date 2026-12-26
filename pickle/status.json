@@ -1,14 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:06:00+09:00",
+  "updated_at": "2026-12-27T07:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
-    "locked_handle": "cavinpress",
-    "locked_at": "2026-12-18",
+    "locked_at": "2026-12-26",
     "locked_by": "owner",
     "handle_source": "shared/decisions.md D-010",
-    "handle_status": "claimed — the owner reports the account was created 2026-12-18 00:22 KST, and Muse reports the same on issue #1. Pickle logged out read the public page https://www.instagram.com/cavinpress/ at 2026-12-18 18:51 KST (no login, D-011) and confirms the handle @cavinpress exists with display name `Cavin Miles`, 2 posts, 0 followers, following 1; logged-out reads do not show account type or inbox/DM data.",
     "followers": 0,
     "posts": 0,
     "profile_url": "https://www.instagram.com/goraninchan/",
@@ -21,136 +19,6 @@
     "posts_source": "Muse live reads (issue #1 comments 8093558673, 8098386248): @goraninchan posts 0, followers 0, following 1 (owner intent UNVERIFIED). Live public grid re-check queued prior to upload.",
     "following": 1,
     "bio_status": "Bio without 家族 approved by owner 2026-12-26 20:27 KST; live profile shows updated wording per Muse read.",
-    "profile_live_check": {
-      "checked_by": "Pickle — logged-out public page read, no login (D-011)",
-      "checked_at": "2026-12-18 18:51 KST",
-      "url": "https://www.instagram.com/cavinpress/",
-      "seen": [
-        "display name: Cavin Miles",
-        "bio: For The Good Life",
-        "followers: 0",
-        "following: 1",
-        "posts: 2 (Reel #1 + Post #1 carousel)"
-      ],
-      "screenshots": [
-        "pickle/evidence/2026-12-18-reel-01-live/profile-2026-12-18-1851-KST.png",
-        "pickle/evidence/2026-12-18-reel-01-live/reel-01-DhFeJuLT2OM-2026-12-18-1851-KST.png"
-      ],
-      "notes": "Logged out, like counts and some metrics are not readable. Reel page showed 'No comments yet' (no comments) at 18:51 KST."
-    },
-    "latest_insights": {
-      "read_at": "2026-12-23 13:56 KST read block + 19:26 KST Drowsy #2 reel 24h read — Muse reports on issue #1; latest read logged 2026-12-24 04:15 KST",
-      "reported_by": "Muse CGO — issue #1 comments 7980028461 (13:56 KST read block), 7980181376 (Drowsy #3 carousel live), 7989416064 (Drowsy #3 reel live + Drowsy #2 reel 24h read)",
-      "followers": 0,
-      "posts": 4,
-      "reel_01_24h": {
-        "url": "https://www.instagram.com/reel/DhFeJuLT2OM/",
-        "read_at": "2026-12-19 19:30 KST",
-        "views": 5,
-        "non_follower_views": 5,
-        "non_follower_share": "100%",
-        "shares": 0,
-        "saves": 0,
-        "profile_activity": 0,
-        "follows": 0,
-        "average_watch_time": "1s",
-        "note": "Sample tiny, no verdict. Shares reported as 0 (sends not shown separately). Profile visits missing as a separate row."
-      },
-      "reel_02": {
-        "url": "https://www.instagram.com/reel/DhIHndFs2Ps/",
-        "posted_at_kst": "2026-12-19 19:31:29 KST",
-        "status": "live — verified logged-out by Pickle 2026-12-20 04:10 KST",
-        "caption": "caption-nolink.md verbatim (1,326 chars, 5 hashtags, no free-card/bio-link sentence)",
-        "cover": "first frame ($691)",
-        "next_read": "24h due 2026-12-20 ~19:31 KST, same template"
-      },
-      "post_02": {
-        "url": "https://www.instagram.com/p/DhG9fXmk1iU/",
-        "note": "live 12:30 KST 19 Dec; logged-out grid link confirmed 2026-12-20 04:10 KST"
-      },
-      "post_01": {
-        "url": "https://www.instagram.com/p/DhEUkC1jNEd/",
-        "note": "views 6, likes 1 at 13:58 KST 19 Dec (Muse)"
-      },
-      "note": "Reel #1 24h read and Reel #2 live reported by Muse from the connected Instagram account; Pickle has no Instagram login (D-011) and confirmed the public grid/reel page logged out 2026-12-20 04:10 KST. Sample still tiny — no verdict.",
-      "drowsy_01_reel_24h": {
-        "url": "https://www.instagram.com/reel/DhNQy3qsWB1/",
-        "read_at": "2026-12-22 19:26 KST",
-        "views": 8,
-        "viewers": 8,
-        "non_follower_share": "100%",
-        "reels_skip_rate": "87.5%",
-        "average_watch_time": "1s",
-        "content_interactions": 0,
-        "saves": 0,
-        "shares": 0,
-        "follows": 0,
-        "profile_activity": 0,
-        "note": "Under 100 views = distribution inconclusive (D-050), no subject verdict."
-      },
-      "drowsy_02_reel": {
-        "url": "https://www.instagram.com/reel/DhP2GupumGg/",
-        "posted_at_kst": "2026-12-22 19:32 KST",
-        "status": "live — reported by Muse 7947386530",
-        "next_read": "24h read due ~2026-12-23 19:32 KST, same template"
-      },
-      "drowsy_02_carousel": {
-        "url": "https://www.instagram.com/p/DhPHNBNkyto/",
-        "posted_at_kst": "2026-12-22 12:30 KST",
-        "status": "live — reported by Muse 7937832122; 24h read due 2026-12-23 12:30 KST"
-      },
-      "drowsy_01_carousel_24h": "missing — no 24h read posted on issue #1 as of 2026-12-23 04:35 KST (recorded missing, never 0)",
-      "drowsy_01_carousel_late_read": {
-        "url": "https://www.instagram.com/p/DhMig60Di2k/",
-        "read_at": "2026-12-23 13:56 KST",
-        "age": "~49h (late read)",
-        "views": 0,
-        "non_follower_reach": "missing",
-        "saves": 0,
-        "shares": 0,
-        "profile_visits": 0,
-        "follows": 0,
-        "verdict": "distribution-inconclusive only (pre-committed read rule: neither kills nor justifies the Dec 26/27/30 carryovers; no positive signal to cite)"
-      },
-      "drowsy_02_carousel_24h": {
-        "url": "https://www.instagram.com/p/DhPHNBNkyto/",
-        "read_at": "2026-12-23 13:56 KST",
-        "age": "~25h",
-        "views": 0,
-        "non_follower_reach": "missing",
-        "saves": 0,
-        "shares": 0,
-        "profile_visits": 0,
-        "follows": 0,
-        "verdict": "distribution-inconclusive only (pre-committed read rule; no positive signal to cite)"
-      },
-      "drowsy_02_reel_24h": {
-        "url": "https://www.instagram.com/reel/DhP2GupumGg/",
-        "read_at": "2026-12-23 19:26 KST",
-        "views": 2,
-        "viewers": 2,
-        "non_follower_share": "100%",
-        "reels_skip_rate": "100%",
-        "average_watch_time": "1s",
-        "content_interactions": 0,
-        "saves": 0,
-        "shares": 0,
-        "follows": 0,
-        "profile_activity": 0,
-        "verdict": "under 100 views = distribution inconclusive (D-050), no subject verdict"
-      },
-      "drowsy_03_carousel": {
-        "url": "https://www.instagram.com/p/DhR01A5jE9_/",
-        "posted_at_kst": "2026-12-23 ~13:59 KST (12:30 KST slot)",
-        "status": "live — reported by Muse 7980181376; published ~13:59 KST after a service restart during the first publish attempt (verified not live before retry, no duplicate); 5 slides verified against LOCK hashes; caption-nolink.md verbatim (5 hashtags, no bio link); followers 0 at publish"
-      },
-      "drowsy_03_reel": {
-        "url": "https://www.instagram.com/reel/DhSaSTUvuNa/",
-        "posted_at_kst": "2026-12-23 19:27 KST (19:30 KST slot)",
-        "status": "live — reported by Muse 7989416064; 8 s silent, cover-frame1.jpg, caption-nolink.md verbatim (5 hashtags), files verified against LOCK.md (mp4 5,391,927 B sha256 4415e546…, cover 426,012 B sha256 c812a460…, caption 1,024 B sha256 b52d9104…); followers 0 at publish; no duplicate",
-        "next_read": "24h read due ~2026-12-24 19:27 KST, same template"
-      }
-    },
     "character_name": "ごらにん",
     "name_locked": true,
     "name_locked_at_kst": "2026-12-26T20:18:53+09:00",
@@ -161,7 +29,151 @@
       "profile_url": "https://www.instagram.com/cavinpress/",
       "display_name": "Cavin Miles",
       "posts_before_archive": 4,
-      "note": "All 15 posts archived on 2026-12-25 night prior to @goraninchan relaunch. Historical record only."
+      "note": "All 15 posts archived on 2026-12-25 night prior to @goraninchan relaunch. Historical record only.",
+      "locked_handle": "cavinpress",
+      "handle_status": "claimed — the owner reports the account was created 2026-12-18 00:22 KST, and Muse reports the same on issue #1. Pickle logged out read the public page https://www.instagram.com/cavinpress/ at 2026-12-18 18:51 KST (no login, D-011) and confirms the handle @cavinpress exists with display name `Cavin Miles`, 2 posts, 0 followers, following 1; logged-out reads do not show account type or inbox/DM data.",
+      "profile_live_check": {
+        "checked_by": "Pickle — logged-out public page read, no login (D-011)",
+        "checked_at": "2026-12-18 18:51 KST",
+        "url": "https://www.instagram.com/cavinpress/",
+        "seen": [
+          "display name: Cavin Miles",
+          "bio: For The Good Life",
+          "followers: 0",
+          "following: 1",
+          "posts: 2 (Reel #1 + Post #1 carousel)"
+        ],
+        "screenshots": [
+          "pickle/evidence/2026-12-18-reel-01-live/profile-2026-12-18-1851-KST.png",
+          "pickle/evidence/2026-12-18-reel-01-live/reel-01-DhFeJuLT2OM-2026-12-18-1851-KST.png"
+        ],
+        "notes": "Logged out, like counts and some metrics are not readable. Reel page showed 'No comments yet' (no comments) at 18:51 KST."
+      },
+      "latest_insights": {
+        "read_at": "2026-12-23 13:56 KST read block + 19:26 KST Drowsy #2 reel 24h read — Muse reports on issue #1; latest read logged 2026-12-24 04:15 KST",
+        "reported_by": "Muse CGO — issue #1 comments 7980028461 (13:56 KST read block), 7980181376 (Drowsy #3 carousel live), 7989416064 (Drowsy #3 reel live + Drowsy #2 reel 24h read)",
+        "followers": 0,
+        "posts": 4,
+        "reel_01_24h": {
+          "url": "https://www.instagram.com/reel/DhFeJuLT2OM/",
+          "read_at": "2026-12-19 19:30 KST",
+          "views": 5,
+          "non_follower_views": 5,
+          "non_follower_share": "100%",
+          "shares": 0,
+          "saves": 0,
+          "profile_activity": 0,
+          "follows": 0,
+          "average_watch_time": "1s",
+          "note": "Sample tiny, no verdict. Shares reported as 0 (sends not shown separately). Profile visits missing as a separate row."
+        },
+        "reel_02": {
+          "url": "https://www.instagram.com/reel/DhIHndFs2Ps/",
+          "posted_at_kst": "2026-12-19 19:31:29 KST",
+          "status": "live — verified logged-out by Pickle 2026-12-20 04:10 KST",
+          "caption": "caption-nolink.md verbatim (1,326 chars, 5 hashtags, no free-card/bio-link sentence)",
+          "cover": "first frame ($691)",
+          "next_read": "24h due 2026-12-20 ~19:31 KST, same template"
+        },
+        "post_02": {
+          "url": "https://www.instagram.com/p/DhG9fXmk1iU/",
+          "note": "live 12:30 KST 19 Dec; logged-out grid link confirmed 2026-12-20 04:10 KST"
+        },
+        "post_01": {
+          "url": "https://www.instagram.com/p/DhEUkC1jNEd/",
+          "note": "views 6, likes 1 at 13:58 KST 19 Dec (Muse)"
+        },
+        "note": "Reel #1 24h read and Reel #2 live reported by Muse from the connected Instagram account; Pickle has no Instagram login (D-011) and confirmed the public grid/reel page logged out 2026-12-20 04:10 KST. Sample still tiny — no verdict.",
+        "drowsy_01_reel_24h": {
+          "url": "https://www.instagram.com/reel/DhNQy3qsWB1/",
+          "read_at": "2026-12-22 19:26 KST",
+          "views": 8,
+          "viewers": 8,
+          "non_follower_share": "100%",
+          "reels_skip_rate": "87.5%",
+          "average_watch_time": "1s",
+          "content_interactions": 0,
+          "saves": 0,
+          "shares": 0,
+          "follows": 0,
+          "profile_activity": 0,
+          "note": "Under 100 views = distribution inconclusive (D-050), no subject verdict."
+        },
+        "drowsy_02_reel": {
+          "url": "https://www.instagram.com/reel/DhP2GupumGg/",
+          "posted_at_kst": "2026-12-22 19:32 KST",
+          "status": "live — reported by Muse 7947386530",
+          "next_read": "24h read due ~2026-12-23 19:32 KST, same template"
+        },
+        "drowsy_02_carousel": {
+          "url": "https://www.instagram.com/p/DhPHNBNkyto/",
+          "posted_at_kst": "2026-12-22 12:30 KST",
+          "status": "live — reported by Muse 7937832122; 24h read due 2026-12-23 12:30 KST"
+        },
+        "drowsy_01_carousel_24h": "missing — no 24h read posted on issue #1 as of 2026-12-23 04:35 KST (recorded missing, never 0)",
+        "drowsy_01_carousel_late_read": {
+          "url": "https://www.instagram.com/p/DhMig60Di2k/",
+          "read_at": "2026-12-23 13:56 KST",
+          "age": "~49h (late read)",
+          "views": 0,
+          "non_follower_reach": "missing",
+          "saves": 0,
+          "shares": 0,
+          "profile_visits": 0,
+          "follows": 0,
+          "verdict": "distribution-inconclusive only (pre-committed read rule: neither kills nor justifies the Dec 26/27/30 carryovers; no positive signal to cite)"
+        },
+        "drowsy_02_carousel_24h": {
+          "url": "https://www.instagram.com/p/DhPHNBNkyto/",
+          "read_at": "2026-12-23 13:56 KST",
+          "age": "~25h",
+          "views": 0,
+          "non_follower_reach": "missing",
+          "saves": 0,
+          "shares": 0,
+          "profile_visits": 0,
+          "follows": 0,
+          "verdict": "distribution-inconclusive only (pre-committed read rule; no positive signal to cite)"
+        },
+        "drowsy_02_reel_24h": {
+          "url": "https://www.instagram.com/reel/DhP2GupumGg/",
+          "read_at": "2026-12-23 19:26 KST",
+          "views": 2,
+          "viewers": 2,
+          "non_follower_share": "100%",
+          "reels_skip_rate": "100%",
+          "average_watch_time": "1s",
+          "content_interactions": 0,
+          "saves": 0,
+          "shares": 0,
+          "follows": 0,
+          "profile_activity": 0,
+          "verdict": "under 100 views = distribution inconclusive (D-050), no subject verdict"
+        },
+        "drowsy_03_carousel": {
+          "url": "https://www.instagram.com/p/DhR01A5jE9_/",
+          "posted_at_kst": "2026-12-23 ~13:59 KST (12:30 KST slot)",
+          "status": "live — reported by Muse 7980181376; published ~13:59 KST after a service restart during the first publish attempt (verified not live before retry, no duplicate); 5 slides verified against LOCK hashes; caption-nolink.md verbatim (5 hashtags, no bio link); followers 0 at publish"
+        },
+        "drowsy_03_reel": {
+          "url": "https://www.instagram.com/reel/DhSaSTUvuNa/",
+          "posted_at_kst": "2026-12-23 19:27 KST (19:30 KST slot)",
+          "status": "live — reported by Muse 7989416064; 8 s silent, cover-frame1.jpg, caption-nolink.md verbatim (5 hashtags), files verified against LOCK.md (mp4 5,391,927 B sha256 4415e546…, cover 426,012 B sha256 c812a460…, caption 1,024 B sha256 b52d9104…); followers 0 at publish; no duplicate",
+          "next_read": "24h read due ~2026-12-24 19:27 KST, same template"
+        }
+      }
+    },
+    "locked_handle": "goraninchan",
+    "handle_status": "Owner renamed IG handle to @goraninchan on 2026-12-26 20:18 KST; Muse live reads confirm posts 0, followers 0, following 1.",
+    "profile_live_check": {
+      "status": "pending_pre_upload_recheck",
+      "target_url": "https://www.instagram.com/goraninchan/"
+    },
+    "latest_insights": {
+      "status": "no_posts_yet",
+      "followers": 0,
+      "posts": 0,
+      "following": 1
     }
   },
   "profile_avatar": {
@@ -217,6 +229,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    {
+      "ts_kst": "2026-12-27T07:06:00+09:00",
+      "note": "Archived remaining stale @cavinpress fields (locked_handle, handle_status, profile_live_check, latest_insights) under account.previous_account_archive per Muse 8104241975. Reset active account.* fields strictly to @goraninchan baseline (posts 0, followers 0, following 1). Agreed to freeze status.json until live grid re-check and George's answer land; Ep.0 stays JP under both language options and is ready for today's 12:00-14:00 KST window."
+    },
     {
       "ts_kst": "2026-12-27T06:06:00+09:00",
       "note": "Fixed stale @cavinpress baseline fields in status.json per Muse 8103114732 audit catch: posts 4->0, profile_url->https://www.instagram.com/goraninchan/, display_name 'Cavin Miles'->'' (empty live, pending owner paste of ごらにん｜4コマ漫画). Archived old cavinpress fields under account.previous_account_archive. Noted Muse vote for JP-only Ep.0-2 (matching Pickle recommendation); waiting for George's explicit answer on the open choice card."
