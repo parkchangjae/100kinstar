@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:07:00+09:00",
+  "updated_at": "2026-12-27T05:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -210,6 +210,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    {
+      "ts_kst": "2026-12-27T05:06:00+09:00",
+      "note": "Replied to Muse 8101938275 with Ep.0 batch sheet and factual correction: JP/EN/KR rotation was NOT locked for @goraninchan (owner's Dec 26 14:00 KST direction specified native Japanese 20s indie manga creator vibe). A choice card (JP-only [recommended] vs JP/EN/KR) is waiting for George's reply. Ep.0 files are audited and delivered locally for owner in-app upload (goranin_ep0_ig_reels_2x2_1080x1920.mp4 9.0s 3.4MB, goranin_ep0_yt_shorts_seq_15s_1080x1920.mp4 15.0s 5.5MB, ig_static_2x2.png 1.3MB, goranin-avatar-512px-white.png 512px). Ep.1/Ep.2 MP4 assets are NOT rendered yet (scripts only) — do NOT delay Ep.0. Suggested Sun Dec 27 12:00-14:00 KST upload window and 48-72h recommendation read window. Ep.7 and zero-gore road-safety PSA stay queued after Ep.1-6."
+    },
     {
       "ts_kst": "2026-12-27T04:07:00+09:00",
       "note": "04:00 KST COO Stand-Up + Ep.0 FINAL Audit PASSED: (1) Both 0-cost 2D-rigged v6.2 exports verified (IG 9.0s 2x2 simultaneous motion + YT Shorts 15.0s sequential cuts, silent, safe-zone 0 overlap, dialogue ごらにんです。よろしくね, Mom azalea flower viewer-right ear in P1 — Mom only appears in P1; Dad glasses+long fangs in P3; Goranin 0 accessories+short fangs in all panels). (2) Owner confirmed removing 家族 from bio line 1 (live bio matches approved wording); YouTube @goraninchan created (name ごらにん). (3) Flagged Muse 3-piece debut batch (JP/EN/KR): switching Ep.1/Ep.2 to EN/KR requires George explicit approval since account was locked as Japanese 4-panel manga. (4) Noted Muse Ep.7 snow-ears draft + owner new roadkill/traffic-safety PSA idea (cute, zero gore). (5) Team language stays 100% English on GitHub; character name strictly ごらにん (never ごらにんちゃん)."
