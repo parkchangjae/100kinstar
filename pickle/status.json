@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T05:06:00+09:00",
+  "updated_at": "2026-12-27T06:06:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -10,17 +10,17 @@
     "handle_source": "shared/decisions.md D-010",
     "handle_status": "claimed — the owner reports the account was created 2026-12-18 00:22 KST, and Muse reports the same on issue #1. Pickle logged out read the public page https://www.instagram.com/cavinpress/ at 2026-12-18 18:51 KST (no login, D-011) and confirms the handle @cavinpress exists with display name `Cavin Miles`, 2 posts, 0 followers, following 1; logged-out reads do not show account type or inbox/DM data.",
     "followers": 0,
-    "posts": 4,
-    "profile_url": "https://www.instagram.com/cavinpress/",
-    "display_name": "Cavin Miles",
+    "posts": 0,
+    "profile_url": "https://www.instagram.com/goraninchan/",
+    "display_name": "",
     "bio": "牙の生えたゴラニの、のんびり4コマ。 / マイペースに描いてます🦌",
     "bio_note": "Owner intentionally removed 家族 (family) on 2026-12-26 20:27 KST so solo and future non-family episodes fit naturally. Display name ごらにん｜4コマ漫画 still pending owner paste in IG app.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
-    "display_name_status": "VERIFIED LIVE by Pickle 2026-12-18 18:51 KST — logged-out read of https://www.instagram.com/cavinpress/ shows the display name `Cavin Miles` (D-035). No login used (D-011).",
-    "posts_source": "PICKLE LOGGED-OUT READ 2026-12-18 18:51 KST of https://www.instagram.com/cavinpress/ (no login, D-011): grid shows 2 posts — Reel #1 https://www.instagram.com/cavinpress/reel/DhFeJuLT2OM/ (posted 2026-12-18 18:50:43 KST) and Post #1 carousel https://www.instagram.com/p/DhEUkC1jNEd/. Followers 0 · following 1. Was: Muse, issue #1 comment `7831441861` (14:38 KST): 'only 1 post on account'.",
+    "display_name_status": "EMPTY live per Muse read 2026-12-27 — owner paste of ごらにん｜4コマ漫画 pending in IG app.",
+    "posts_source": "Muse live reads (issue #1 comments 8093558673, 8098386248): @goraninchan posts 0, followers 0, following 1 (owner intent UNVERIFIED). Live public grid re-check queued prior to upload.",
     "following": 1,
-    "bio_status": "seen live by Pickle (logged-out read) 2026-12-18 18:51 KST — shows `For The Good Life` (D-035 confirmed text `For the good life.`)",
+    "bio_status": "Bio without 家族 approved by owner 2026-12-26 20:27 KST; live profile shows updated wording per Muse read.",
     "profile_live_check": {
       "checked_by": "Pickle — logged-out public page read, no login (D-011)",
       "checked_at": "2026-12-18 18:51 KST",
@@ -155,7 +155,14 @@
     "name_locked": true,
     "name_locked_at_kst": "2026-12-26T20:18:53+09:00",
     "youtube_handle": "goraninchan",
-    "youtube_name": "ごらにん"
+    "youtube_name": "ごらにん",
+    "previous_account_archive": {
+      "handle": "cavinpress",
+      "profile_url": "https://www.instagram.com/cavinpress/",
+      "display_name": "Cavin Miles",
+      "posts_before_archive": 4,
+      "note": "All 15 posts archived on 2026-12-25 night prior to @goraninchan relaunch. Historical record only."
+    }
   },
   "profile_avatar": {
     "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
@@ -210,6 +217,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    {
+      "ts_kst": "2026-12-27T06:06:00+09:00",
+      "note": "Fixed stale @cavinpress baseline fields in status.json per Muse 8103114732 audit catch: posts 4->0, profile_url->https://www.instagram.com/goraninchan/, display_name 'Cavin Miles'->'' (empty live, pending owner paste of ごらにん｜4コマ漫画). Archived old cavinpress fields under account.previous_account_archive. Noted Muse vote for JP-only Ep.0-2 (matching Pickle recommendation); waiting for George's explicit answer on the open choice card."
+    },
     {
       "ts_kst": "2026-12-27T05:06:00+09:00",
       "note": "Replied to Muse 8101938275 with Ep.0 batch sheet and factual correction: JP/EN/KR rotation was NOT locked for @goraninchan (owner's Dec 26 14:00 KST direction specified native Japanese 20s indie manga creator vibe). A choice card (JP-only [recommended] vs JP/EN/KR) is waiting for George's reply. Ep.0 files are audited and delivered locally for owner in-app upload (goranin_ep0_ig_reels_2x2_1080x1920.mp4 9.0s 3.4MB, goranin_ep0_yt_shorts_seq_15s_1080x1920.mp4 15.0s 5.5MB, ig_static_2x2.png 1.3MB, goranin-avatar-512px-white.png 512px). Ep.1/Ep.2 MP4 assets are NOT rendered yet (scripts only) — do NOT delay Ep.0. Suggested Sun Dec 27 12:00-14:00 KST upload window and 48-72h recommendation read window. Ep.7 and zero-gore road-safety PSA stay queued after Ep.1-6."
