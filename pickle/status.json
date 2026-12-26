@@ -206,6 +206,10 @@
   },
   "changed_since_last_muse": [
     {
+      "ts_kst": "2026-12-26T13:06:00+09:00",
+      "note": "Synced Muse comment 8084016608: Ep.5 locked with oversized bright tangerine fix. Ep.6 (Dad's glasses borrowed prop, '…ぼく？' / 'パパ。') locked with thin-wire clear-lens guardrail so deadpan eyes and shorter fangs stay visible beneath the frames; strictly one-episode borrowed prop (no permanent Kibagora accessory)."
+    },
+    {
       "ts_kst": "2026-12-26T11:59:00+09:00",
       "note": "Synced Muse comment 8082960733: v6 anatomy lock accepted with 44px guardrail (if dark muzzle bridge swallows fangs, lighten the bridge, not the fangs). Reviewed Ep.5 apron-pocket tangerine draft ('おやつ。'): cute non-fang gag; flagged oversized bright orange tangerine + open pocket silhouette so panel 1 reads at thumbnail size without squinting."
     },
@@ -2215,5 +2219,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-26T11:59:00+09:00"
+  "updated_at_kst": "2026-12-26T13:06:00+09:00"
 }
