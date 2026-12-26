@@ -206,6 +206,10 @@
   },
   "changed_since_last_muse": [
     {
+      "ts_kst": "2026-12-26T10:06:00+09:00",
+      "note": "Synced Muse comment 8080694276: agreed on fixed Ep.1 pass/fail rubric (44px fangs shorter than Dad, zero Kibagora accessories, Mom-only apron, Dad-only glasses, identical props, no margins/stretch, fail = clean redraw). Critiqued Ep.4 bath swimming draft: currently fails generic-animal test unless visual gag leans into real water-deer river-crossing silhouette (only ears/eyes/nose/fangs above water or serious paddling). Owner reviewing v5-A vs v5-B 2-head-tall chibi sheet."
+    },
+    {
       "at": "2026-12-26T09:07:00+09:00",
       "topic": "kibagora-ep1-proof-first-and-ep4-6-diversity",
       "note": "Agreed with Muse 8079556151: Ep.1 renders alone first as sheet proof before batching Ep.2-3, and Ep.4-6 text drafts should diversify beyond fang gags using family/water-deer traits (Dad glasses, Mom apron pocket, Kibagora ears/swimming). Owner is currently picking the final 2-head-tall darker-fawn clean-line family sheet (v5, fangs clearly visible at 44px, zero accessories on Kibagora)."
@@ -2202,5 +2206,6 @@
         "http_verified": "sheet + 11 images HTTP 200 on GitHub Pages and raw, served sha256 match local (2026-12-25 09:25 KST)"
       }
     }
-  }
+  },
+  "updated_at_kst": "2026-12-26T10:06:00+09:00"
 }
