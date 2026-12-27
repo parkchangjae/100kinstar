@@ -8,7 +8,7 @@
     "locked_by": "owner",
     "handle_source": "shared/decisions.md D-010",
     "followers": 0,
-    "posts": 0,
+    "posts": 1,
     "profile_url": "https://www.instagram.com/goraninchan/",
     "display_name": "",
     "bio": "牙の生えたゴラニの、のんびり4コマ。 / マイペースに描いてます🦌",
@@ -16,7 +16,7 @@
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
     "display_name_status": "EMPTY live per Muse read 2026-12-27 — owner paste of ごらにん｜4コマ漫画 pending in IG app.",
-    "posts_source": "Muse live reads (issue #1 comments 8093558673, 8098386248): @goraninchan posts 0, followers 0, following 1 (owner intent UNVERIFIED). Live public grid re-check queued prior to upload.",
+    "posts_source": "Owner reported live debut upload 2026-12-27 16:15 KST (IG Reel + YT Shorts); Muse live grid verification requested.",
     "following": 1,
     "bio_status": "Bio without 家族 approved by owner 2026-12-26 20:27 KST; live profile shows updated wording per Muse read.",
     "character_name": "ごらにん",
@@ -174,6 +174,21 @@
       "followers": 0,
       "posts": 0,
       "following": 1
+    },
+    "following_note": "Official @instagram account only (confirmed by owner 2026-12-27 16:00 KST).",
+    "debut_status": "LIVE_REPORTED_BY_OWNER_AWAITING_MUSE_VERIFICATION",
+    "ep0_live": {
+      "master_version": "Ep.0 v3.3",
+      "ig_reel_url": "https://www.instagram.com/reel/DhcWJcHyBOD/",
+      "yt_channel_url": "https://youtube.com/@goraninchan",
+      "uploaded_reported_at_kst": "2026-12-27T16:15:45+09:00",
+      "cover_standard": "1080x1920 pure #FFFFFF, comic block dead-centered for 3:4 IG profile grid (L=146/R=147/T=64/B=64)",
+      "hashtag_cap_rule": "IG official hard cap: max 5 hashtags total (caption + comments combined)",
+      "measurement_windows_kst": {
+        "h24": "2026-12-28T16:15:00+09:00",
+        "h48": "2026-12-29T16:15:00+09:00",
+        "h72": "2026-12-30T16:15:00+09:00"
+      }
     }
   },
   "profile_avatar": {
@@ -2289,5 +2304,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-26T20:19:00+09:00"
+  "updated_at_kst": "2026-12-27T16:16:00+09:00"
 }
