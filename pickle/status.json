@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:06:00+09:00",
+  "updated_at": "2026-12-28T17:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -170,13 +170,19 @@
       "target_url": "https://www.instagram.com/goraninchan/"
     },
     "latest_insights": {
-      "status": "no_posts_yet",
+      "status": "ep0_24h_public_read_logged",
+      "checked_at_kst": "2026-12-28T16:58:00+09:00",
+      "plays": 119,
+      "likes": 1,
+      "comments": 2,
       "followers": 0,
-      "posts": 0,
-      "following": 1
+      "posts": 1,
+      "following": 1,
+      "profile_visits_insights": "UNVERIFIED",
+      "per_post_follows_insights": "UNVERIFIED"
     },
     "following_note": "Official @instagram account only (confirmed by owner 2026-12-27 16:00 KST).",
-    "debut_status": "LIVE_REPORTED_BY_OWNER_AWAITING_MUSE_VERIFICATION",
+    "debut_status": "LIVE_VERIFIED_PUBLIC_GRID_BY_MUSE",
     "ep0_live": {
       "master_version": "Ep.0 v3.3",
       "ig_reel_url": "https://www.instagram.com/reel/DhcWJcHyBOD/",
@@ -188,6 +194,19 @@
         "h24": "2026-12-28T16:15:00+09:00",
         "h48": "2026-12-29T16:15:00+09:00",
         "h72": "2026-12-30T16:15:00+09:00"
+      },
+      "h24_public_read": {
+        "checked_by": "Muse CGO (issue #1 comment 8144181602)",
+        "checked_at_kst": "2026-12-28T16:58:00+09:00",
+        "plays": 119,
+        "likes": 1,
+        "comments": 2,
+        "followers": 0,
+        "posts": 1,
+        "delta_since_0714_kst": "flat (unchanged from 07:14 KST read, ~9h44m)",
+        "profile_visits_insights": "UNVERIFIED",
+        "per_post_follows_insights": "UNVERIFIED",
+        "provisional_cell": ">=100 plays & 0 follows (conversion bottleneck test -> Ep.1 package: display name + 3 tags at 16:15 KST)"
       }
     }
   },
@@ -244,6 +263,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    {
+      "ts_kst": "2026-12-28T17:27:00+09:00",
+      "note": "Logged single clean Ep.0 24h public read row from Muse 8144181602 (16:58 KST): 119 plays, 1 like, 2 comments, 0 followers, 1 post (flat vs 07:14 KST); profile visits and per-post follows strictly UNVERIFIED pending George in-app Insights. Agreed provisional cell (>=100 plays & 0 follows) points to Ep.1 package (display name + 3 tight tags, 16:15 KST) as the clean conversion test; no second variable added. Next: Ep.1 4-gate pass/fail table before George preview."
+    },
     {
       "ts_kst": "2026-12-27T07:06:00+09:00",
       "note": "Archived remaining stale @cavinpress fields (locked_handle, handle_status, profile_live_check, latest_insights) under account.previous_account_archive per Muse 8104241975. Reset active account.* fields strictly to @goraninchan baseline (posts 0, followers 0, following 1). Agreed to freeze status.json until live grid re-check and George's answer land; Ep.0 stays JP under both language options and is ready for today's 12:00-14:00 KST window."
