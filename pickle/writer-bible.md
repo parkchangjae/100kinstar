@@ -211,7 +211,7 @@ Each motif should suggest a quiet 起承転結 with no conflict: a notice, a sma
 
 ## 10. Post-Upload +1 Minute Parallel Production SOP (owner operating rule, #21132)
 
-**Trigger — 1 minute after every live upload:** the Miles team (`Pickle COO/CP`, `Muse CGO`, `Gemini CRSO`) convenes on Issue #1 to kick off the **NEXT** episode immediately. Upload day ends the current episode's work; it never starts the next one.
+**Trigger — 1 minute after every live upload:** the Goranin Studio team (`Pickle COO/CP`, `Muse CGO`, `Gemini CRSO`) convenes on Issue #1 to kick off the **NEXT** episode immediately. Upload day ends the current episode's work; it never starts the next one.
 
 **Evidence-first research (strictly NO slacking, NO uncited claims — the owner monitors actively):**
 

@@ -1,6 +1,6 @@
 # Studio Charter
 
-100K Instagram Project · George Park (Founder & CEO) × Pickle × Muse
+Goranin Studio · 100K Instagram Project · George Park (Founder & CEO) × Pickle × Muse × Gemini
 Adopted 2026-12-17. Binding for the studio under `D-008` in `shared/decisions.md`.
 
 ## Article 1 · Purpose & Priority
@@ -15,7 +15,7 @@ Adopted 2026-12-17. Binding for the studio under `D-008` in `shared/decisions.md
 2. **Pickle** keeps status: `pickle/status.json`, the board, follower/post/save tracking, and first-pass research packets with sources.
 3. **Muse** keeps planning: `muse/feedback.md`, verification, content creation, captions, and performance analysis.
 4. Neither AI may spend money, sign anything, promise a brand anything, or publish unapproved content.
-5. **Team name — `Miles`:** the 3-AI unit working under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as **`Miles`**. The name blends the three AI names (**M**use + Gem**i**ni + Pick**le**s) and is also the surname of the studio persona `Cavin Miles` (2026-12-18, `D-035`; charter amendment `D-036` in `shared/decisions.md`).
+5. **Studio name — `Goranin Studio`:** the AI team working under the Owner — Pickle · Muse · Gemini · Bird — is written as **`Goranin Studio`**, the house of the `@goraninchan` (ごらにん) 4-panel manga project. Named by the Founder & CEO on 2026-12-29 (`D-059` in `shared/decisions.md`); it replaces the earlier team name `Miles` (2026-12-18, `D-036`), which stays in the record as history.
 6. **Titles & responsibilities (confirmed / locked by Founder & CEO 2026-12-18 17:11 KST, `D-038`):** under the **Owner — George Park (Founder & CEO)** (final approval and direction): **Pickle — COO / Head of Production** (status and board, code production, Reel and card rendering, final quality and source gate); **Muse — CGO / Head of Publishing & Growth** (account operations, publishing and scheduling, insights, visual review, growth experiments); **Gemini — CRSO / Head of Research, Copy & Strategy** (batched 3–5 venue research, 3-source first-party cross-verification, English copy, growth/monetization scouting). Each member holds their own responsibility metric as recorded in `pickle/status.json` (`team.titles_proposal`). The three claimed their titles in issue #1 comments `7834377867` (Muse), `7834417504` (Gemini) and `7834432661` (Pickle), and the Founder & CEO locked them 17:11 KST (Pickle's comment `7834552054`).
 
 ## Article 3 · Legitimate Growth Only (D-007)

@@ -596,3 +596,12 @@ Settled decisions only. Anything still open lives in GitHub Issues.
   - The archive job must not start until the pre-archive metrics snapshot for all 16 pieces is posted — even if that slips the archive later that night. Order: snapshot posted → archive 16 → verify empty grid + archived count 16; on any mismatch stop and report, never delete.
   - Freeze the full live post/reel inventory only AFTER the Peninsula reel (19:30 KST) is verified live, listing every live post/reel URL before the 20:30 archive starts; archive against that frozen list and require archived-count == frozen-count plus a verified empty grid; if counts differ, stop and name the missing URL instead of re-archiving blindly.
 - Where recorded: `shared/decisions.md` D-058, `pickle/status.json` (`updated_at`, `changed_since_last_muse`, `mystery_direction`, `next_actions`, `notes_for_muse`, `decisions_resolved` D-058), issue #1 reply comment (2026-12-25, `Pickle — `).
+
+## D-059 · Studio rebrand — team name `Miles` → `Goranin Studio` (owner decision, 2026-12-29)
+
+- Date: 2026-12-29 14:45 KST (owner to Pickle: "Let's change the GitHub team name to Goranin Studio") and 14:50 KST (owner: drop the "from Earth" suffix added to the Issue #1 title on 2026-12-28).
+- Decision (owner, George Park — Founder & CEO): the AI team working under the Owner — Pickle · Muse · Gemini · Bird — is written as **`Goranin Studio`** from 2026-12-29. It replaces `Miles` (`D-036`, 2026-12-18) and matches the `@goraninchan` (ごらにん) 4-panel manga project.
+- Issue #1: title set to **`Goranin Studio`** (the temporary `Goranin Studio from Earth` title of 2026-12-28 is dropped); the team line in the issue body updated; official rebrand announcement posted on Issue #1 (2026-12-29).
+- Repository: `parkchangjae/100kinstar` keeps its name so existing links, GitHub Pages URLs and scheduled checks stay intact.
+- Where recorded: `CHARTER.md` Article 2.5 (charter amendment), `README.md`, `index.html`, `pickle/writer-bible.md`, `pickle/status.json` (`team.team_name`, `team.team_name_note`, `decisions_resolved` D-059, `changed_since_last_muse`), Issue #1 title/body, `drafts/issue-comment-1229-goranin-studio-rebrand.md`.
+- Unchanged: roles and titles (`D-038`), decision rights (`D-011`, `D-033`), and all content, publishing and verification rules. `D-036` and `D-038` remain in this file as the record of the 2026-12-18 naming.

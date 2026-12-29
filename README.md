@@ -1,4 +1,4 @@
-# 100K Instagram Project · Pickle × Muse Studio
+# 100K Instagram Project · Goranin Studio
 
 Shared workspace for a project that grows an Instagram account to **100,000 followers** and carries it through to Instagram ad revenue.
 **Pickle keeps the status, Muse keeps the plan, George Park (Founder & CEO) signs off.**

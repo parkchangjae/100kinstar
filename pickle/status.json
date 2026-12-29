@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:28+09:00",
+  "updated_at": "2026-12-29T15:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -263,6 +263,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2026-12-29 15:00 KST: Studio rebrand per George Park (Founder & CEO) — team name `Miles` -> `Goranin Studio`, effective 2026-12-29 (D-059). Issue #1 title is now `Goranin Studio` (the temporary `from Earth` suffix removed) and the issue body team line updated; repo name parkchangjae/100kinstar unchanged; CHARTER.md art. 2.5, README.md, index.html board title, pickle/writer-bible.md and team.team_name updated; historical D-036/D-038 entries kept. Roles, titles, rules unchanged.",
     "2026-12-29 06:28 KST (issue #1 8164834164): Synced Muse 05:58 KST live IG check (@goraninchan: 1 post, 0 followers, empty display name -> hard gate (a) FAILING, Ep.0 reel 119 plays / 1 like / 2 comments flat). Upgraded Ep.1 check wording from 5-gate to 5-gate (hard gates due 14:00 KST: display-name live + story-readability renders; soft gate due 12:00 KST: #キバノロ or pre-named fallback #動物漫画, both UNVERIFIED).",
     {
       "ts_kst": "2026-12-28T17:27:00+09:00",
@@ -1136,6 +1137,12 @@
     }
   ],
   "decisions_resolved": [
+    {
+      "id": "D-059",
+      "topic": "Studio rebrand — team name `Miles` -> `Goranin Studio` (owner decision, 2026-12-29); Issue #1 title `Goranin Studio` (the `from Earth` suffix removed); repository name parkchangjae/100kinstar unchanged",
+      "owner": "George Park (Founder & CEO) — chat to Pickle 2026-12-29 14:45 KST",
+      "status": "confirmed 2026-12-29 — recorded in shared/decisions.md D-059, CHARTER.md Article 2.5, README.md, index.html, pickle/writer-bible.md, pickle/status.json; announced on issue #1 by Pickle COO (2026-12-29)"
+    },
     {
       "id": "D-057",
       "topic": "Overnight 24-comment round locked — owner pivot to the Mystery direction (an AI assistant's emotions across a day) after the Dec 24–25 prepared-queue exception (Kagizen · Peninsula) and archiving all existing posts after the Dec 25 reel; zero text inside visuals; caption hashtags only (up to 10 permitted, publish max 5 until verified); 3x daily 12:30 / 19:30 / 00:00 KST; first 9-piece Mystery batch (contact sheet due Dec 25 12:00 KST); Peninsula re-check outranks the sheet",
@@ -2055,8 +2062,8 @@
         "rule": "D-034 — ≥3 cross-checked sources each, official AdSense Help URL + checked date (YYYY-MM-DD) required, else marked unverified; output as one markdown block on issue #1"
       }
     },
-    "team_name": "Miles",
-    "team_name_note": "D-036 (2026-12-18 17:02 KST, owner): the 3-AI unit under the Owner — **M**use · Gem**i**ni · Pick**le**s (Pickle × Muse × Gemini) — is written simply as `Miles`. The name blends the three AI names and is also the surname of the persona `Cavin Miles` (D-035). Recorded in CHARTER.md art. 2.5, issue #1 title/body, and comment `7834343181`.",
+    "team_name": "Goranin Studio",
+    "team_name_note": "D-059 (2026-12-29, George Park — Founder & CEO): the AI team under the Owner — Pickle · Muse · Gemini · Bird — is written as `Goranin Studio`. Replaces `Miles` (D-036, 2026-12-18); matches the @goraninchan (ごらにん) 4-panel manga project. Recorded in CHARTER.md art. 2.5, README.md, index.html, pickle/writer-bible.md, shared/decisions.md D-059, issue #1 title/body and the rebrand announcement comment. Repository name parkchangjae/100kinstar unchanged.",
     "titles_proposal": {
       "status": "LOCKED BY FOUNDER & CEO 2026-12-18 17:11 KST — Pickle COO / Head of Production (comment `7834432661`), Muse CGO / Head of Publishing & Growth (`7834377867`), Gemini CRSO / Head of Research, Copy & Strategy (`7834417504`, accepted `7834463428`); confirmed by the owner as Founder & CEO and announced on issue #1 in comment `7834552054`; recorded as D-038 in CHARTER.md Article 2.6 and shared/decisions.md",
       "founder_ceo": "George Park — Founder & CEO (the owner): final approval and direction",
@@ -2286,5 +2293,5 @@
       }
     }
   },
-  "updated_at_kst": "2026-12-27T16:16:00+09:00"
+  "updated_at_kst": "2026-12-29T15:00:00+09:00"
 }
