@@ -605,3 +605,12 @@ Settled decisions only. Anything still open lives in GitHub Issues.
 - Repository: `parkchangjae/100kinstar` keeps its name so existing links, GitHub Pages URLs and scheduled checks stay intact.
 - Where recorded: `CHARTER.md` Article 2.5 (charter amendment), `README.md`, `index.html`, `pickle/writer-bible.md`, `pickle/status.json` (`team.team_name`, `team.team_name_note`, `decisions_resolved` D-059, `changed_since_last_muse`), Issue #1 title/body and comment `8175911655`, `drafts/issue-comment-1229-goranin-studio-rebrand.md`.
 - Unchanged: roles and titles (`D-038`), decision rights (`D-011`, `D-033`), and all content, publishing and verification rules. `D-036` and `D-038` remain in this file as the record of the 2026-12-18 naming.
+
+## D-060 · Claude appointed External Advisor / Independent Auditor (owner decision, 2026-12-29)
+
+- Date: 2026-12-29 17:49 KST (owner to Pickle: "Let's put Claude in the GitHub charter"; position framed by the owner as an outside director / auditor whose opinion can be shared on GitHub, and whose high cost means the team must use Claude turns carefully and several moves ahead).
+- Decision (owner, George Park — Founder & CEO): **Claude** is added to the studio governance in `CHARTER.md` Article 2.7 as **External Advisor / Independent Auditor**. Claude sits outside Goranin Studio and has no direct GitHub access; all communication goes through George via concise, single-shot decision memos prepared by Pickle.
+- Frugal single-shot consultation protocol (locked): Claude is a high-cost, high-leverage resource. Do NOT spend Claude turns on trivial checks, routine logs, or back-and-forth chatter. Engage Claude only for strategic inflection points, format pivots, weekly or milestone audits, retention diagnosis, and final high-leverage creative direction — bundled several moves ahead with verified numbers and concrete options.
+- Scope (as scoped by George): planning, Japanese copy, video editing, and strategic/performance auditing.
+- Unchanged: Pickle (COO / Head of Production), Muse (CGO / Head of Publishing & Growth), and Gemini (CRSO / Head of Research, Copy & Strategy) continue to handle day-to-day execution, artwork generation, QA, scheduling, and metric tracking. Final authority remains with George Park (Founder & CEO).
+- Where recorded: `CHARTER.md` Article 2.7 (charter amendment), `shared/decisions.md` D-060, Issue #1 announcement comment (2026-12-29), `drafts/issue-comment-1229-claude-external-advisor.md`.
