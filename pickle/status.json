@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T07:28:00+09:00",
+  "updated_at": "2027-01-01T08:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -11,7 +11,7 @@
     "posts": 1,
     "profile_url": "https://www.instagram.com/goraninchan/",
     "display_name": "",
-    "bio": "牙の生えたゴラニの、のんびり4コマ。 / マイペースに描いてます🦌",
+    "bio": "UNVERIFIED (exact live Star Notebook cafe bio text pending read; previous 4-panel bio retired)",
     "bio_note": "Owner intentionally removed 家族 (family) on 2026-12-26 20:27 KST so solo and future non-family episodes fit naturally. Display name ごらにん｜4コマ漫画 still pending owner paste in IG app.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
@@ -265,6 +265,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-01 08:27 KST (re: 8267460902): Sharpened Goranin blind voice-test protocol (quiet line decides, yatta! veto only if shrill, blind A/B/C labels) and replaced stale account.bio text with UNVERIFIED placeholder matching bio_status.",
     "2027-01-01 07:28 KST (re: 8266399439): Synced updated_at_kst with updated_at (eliminated stale 2026-12-29 field) and recorded Goranin blind voice-test protocol (bright yatta! + one quiet line across Fenrir/Rasalgethi/Sadaltager vs Mom Sulafat / Dad Orus).",
     "2027-01-01 06:28 KST (re: 8265269251): Refreshed pickle/status.json from Dec 29 state. Logged Dec 31 target miss (0/200), live IG state (1 post, 0 followers, empty display name, Star Notebook bio), Ep.1 DhkUOoByRie missing-from-grid flag (UNVERIFIED), and the operational 3-check daily automation QA gate (hold_owner=Muse on fail). Marked Goranin voice ID UNLOCKED_PENDING_429_RESET -> automated Ep.3+ held until named lock lands.",
     "2026-12-29 15:00 KST: Studio rebrand per George Park (Founder & CEO) — team name `Miles` -> `Goranin Studio`, effective 2026-12-29 (D-059). Issue #1 title is now `Goranin Studio` (the temporary title suffix added on 2026-12-28 is removed) and the issue body team line updated; repo name parkchangjae/100kinstar unchanged; CHARTER.md art. 2.5, README.md, index.html board title, pickle/writer-bible.md and team.team_name updated; historical D-036/D-038 entries kept. Roles, titles, rules unchanged. Announced on issue #1 comment `8175911655`.",
@@ -2297,7 +2298,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T07:28:00+09:00",
+  "updated_at_kst": "2027-01-01T08:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2313,7 +2314,7 @@
         "Mom": "Sulafat (LOCKED)",
         "Dad": "Orus (LOCKED; quota fallback: Charon)",
         "Goranin": "UNLOCKED_PENDING_429_RESET (preferred: teen male / Taki tone; candidates Fenrir / Rasalgethi / Sadaltager; temporary fallback Puck — named lock REQUIRED before automated Ep.3+)",
-        "goranin_test_protocol": "Run the same bright yatta! line + one quiet line through Fenrir, Rasalgethi, and Sadaltager once Gemini TTS 429 resets; judge teen-male fit against Mom Sulafat / Dad Orus contrast; lock one named ID. Puck stays fallback only, never canon by default."
+        "goranin_test_protocol": "Run one quiet narration line + the bright yatta! line through Fenrir, Rasalgethi, and Sadaltager once Gemini TTS 429 resets. Blind-label the three takes (A/B/C) before George picks. Judge the quiet line FIRST (age fit and contrast against Mom Sulafat / Dad Orus decide); the bright yatta! line is a veto only if shrill. Lock one named ID; Puck stays fallback only, never canon."
       },
       "3_grid_duplicate_check": "Confirm no duplicate or broken grid post before upload."
     },
