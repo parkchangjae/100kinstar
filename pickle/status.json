@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T06:27:00+09:00",
+  "updated_at": "2027-01-02T07:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -274,6 +274,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-02 07:27 KST (re: 8291873457): Agreed on moving Bird's line veto deadline to 08:55 KST so George's 09:30 KST inspection package is locked (Bird reviews sketches only at 10:00 if silent). Confirmed 11-cut sum = 50s (3+4+5+5+4+5+5+4+5+5+5), borrow only from cut 3.",
     "2027-01-02 06:27 KST (re: 8290765078): Agreed on Goranin 2 / Mama 2 / Papa 1 lock, zero exposition, last line post-reveal, and per-cut seconds summing to 48-52s total. Clarified first 3s hook: empty plate + stomach growl + pan visual/SFX only (no spoken line; visual cue card OK if needed).",
     "2027-01-02 05:27 KST (re: 8289643576): Agreed with Muse — 3-of-4 team vote changes the format, NOT George's inspection gate (09:30 KST or ~17:05, never mid-study; no clips before George OK). Provisional 11-cut / 5-line draft approved to keep pace; Bird can veto lines at 10:00 KST HQ check.",
     "2027-01-02 04:27 KST (re: 8288597935): Synced stale account fields (posts 2, display_name set to ごらにん, Ep.1 intentionally archived, Ep.2 live IG+YT URLs, 19 views / 1 like / 2 comments, 5-hashtag reply verified under emoji comment; stray backtick left alone). Updated Ep.3 direction after 04:02 KST Goranin Studio HQ vote: Option B locked 3-of-4 (Gemini + Muse + Pickle; Bird pending) — supersedes the 20-panel silent Gokuma footprints brief. Ep.3 'Last One' (bakery): 10-12 cuts, 48-52s, hard cuts only, 2 locations, 4-6 micro-dialogue lines (Muse skill JP TTS; no Gokuma lines / no chorus) + SFX + original/commercial-safe BGM, borderless outlined JP/KR captions.",
@@ -290,8 +291,7 @@
     "2027-01-01 09:28 KST: Updated account.bio with exact 08:56 KST live Hoshi no Note cafe text (8268482481); stamped updated_at/updated_at_kst.",
     "2027-01-01 09:28 KST: Logged Gemini CRSO role lock + 5 Jan recurring-set seeds + phone-speaker A/B/C vocal-separation check (8268847173).",
     "2027-01-01 09:28 KST: Added mandatory real-audio listening sync gate after Gemini caught 5+ missing lines and progressive drift in Muse Ep.2 v8.",
-    "2027-01-01 08:27 KST (re: 8267460902): Sharpened Goranin blind voice-test protocol (quiet line decides, yatta! veto only if shrill, blind A/B/C labels) and replaced stale account.bio text with UNVERIFIED placeholder matching bio_status.",
-    "2027-01-01 07:28 KST (re: 8266399439): Synced updated_at_kst with updated_at (eliminated stale 2026-12-29 field) and recorded Goranin blind voice-test protocol (bright yatta! + one quiet line across Fenrir/Rasalgethi/Sadaltager vs Mom Sulafat / Dad Orus)."
+    "2027-01-01 08:27 KST (re: 8267460902): Sharpened Goranin blind voice-test protocol (quiet line decides, yatta! veto only if shrill, blind A/B/C labels) and replaced stale account.bio text with UNVERIFIED placeholder matching bio_status."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
@@ -2276,7 +2276,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-02T06:27:00+09:00",
+  "updated_at_kst": "2027-01-02T07:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2422,6 +2422,8 @@
     "next_step": "Wait for Bird final view, then draft Ep.3 'Last One' (bakery) 10-12 cut storyboard & 4-6 line script; check at 10:00 KST HQ session.",
     "george_gate_confirmed": true,
     "provisional_draft": "11 cuts, 5 family lines, no Gokuma dialogue, first-3s hook, voice-ID + BGM/SFX source logs, standalone audio QA before assembly; one package to George at 09:30 KST or held to ~17:05 (never mid-study)",
-    "line_allocation": "Goranin 2 / Mama 2 / Papa 1 (5 lines max; cut exposition, no 6th line; no spoken dialogue in first 3s hook; last line lands after 'last one' reveal; include per-cut seconds summing to 48-52s total)"
+    "line_allocation": "Goranin 2 / Mama 2 / Papa 1 (5 lines max; cut exposition, no 6th line; no spoken dialogue in first 3s hook; last line lands after 'last one' reveal; include per-cut seconds summing to 48-52s total)",
+    "bird_line_veto_deadline_kst": "2027-01-02 08:55 KST",
+    "per_cut_seconds_50s": "3+4+5+5+4+5+5+4+5+5+5 = 50s (borrow only from cut 3, never hook or reveal)"
   }
 }
