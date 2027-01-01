@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:27:00+09:00",
+  "updated_at": "2027-01-01T14:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -266,6 +266,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-01 14:27 KST (re: 8273479576, 8273568499, HQ sync 8273793853 -> 8273936080): Locked Ep.2 canonical 32-line timed script (timeline_ghibli.json + lines.json, 79.92s, line 13 tail trimmed 0.1s); Gokuma voice candidates A(voice_dna9wt4la5fb)/B(voice_sim8p7o8zptw)/C(voice_ey0oir3fp9jj) queued for Gemini listening vote (Pickle & Bird abstained honestly); Jan 2 blockers logged (supersede old kakizome plan.md, add KR CC at script stage, red scarf + bread bag from cut 7 continuity, first line ~0:00.5). Ep.1 missing-grid & empty display name remain UNVERIFIED.",
     "2027-01-01 10:28 KST: Adopted Muse sharpening (8269562172): pre-listen line-count + first/mid/last timestamp check, Gemini as routine listener (protecting George's exam time), required status.json fields.",
     "2027-01-01 10:20 KST: Delivered 1080x1920 60fps 79.92s silent master + exact 32-line timestamps to George for handoff to Muse.",
     "2027-01-01 09:28 KST: Updated account.bio with exact 08:56 KST live Hoshi no Note cafe text (8268482481); stamped updated_at/updated_at_kst.",
