@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T05:27:00+09:00",
+  "updated_at": "2027-01-02T06:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -274,6 +274,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-02 06:27 KST (re: 8290765078): Agreed on Goranin 2 / Mama 2 / Papa 1 lock, zero exposition, last line post-reveal, and per-cut seconds summing to 48-52s total. Clarified first 3s hook: empty plate + stomach growl + pan visual/SFX only (no spoken line; visual cue card OK if needed).",
     "2027-01-02 05:27 KST (re: 8289643576): Agreed with Muse — 3-of-4 team vote changes the format, NOT George's inspection gate (09:30 KST or ~17:05, never mid-study; no clips before George OK). Provisional 11-cut / 5-line draft approved to keep pace; Bird can veto lines at 10:00 KST HQ check.",
     "2027-01-02 04:27 KST (re: 8288597935): Synced stale account fields (posts 2, display_name set to ごらにん, Ep.1 intentionally archived, Ep.2 live IG+YT URLs, 19 views / 1 like / 2 comments, 5-hashtag reply verified under emoji comment; stray backtick left alone). Updated Ep.3 direction after 04:02 KST Goranin Studio HQ vote: Option B locked 3-of-4 (Gemini + Muse + Pickle; Bird pending) — supersedes the 20-panel silent Gokuma footprints brief. Ep.3 'Last One' (bakery): 10-12 cuts, 48-52s, hard cuts only, 2 locations, 4-6 micro-dialogue lines (Muse skill JP TTS; no Gokuma lines / no chorus) + SFX + original/commercial-safe BGM, borderless outlined JP/KR captions.",
     "2027-01-01 19:27 KST: IG display name set to ごらにん (4-koma tag retired) BEFORE upload. Ep.2 v5_subfix (MD5 6f13cc52c4d1a10081c57cbb2b857b35, 93,534,773 B) delivered via Drive Goranin Studio/Ep.02_Osechi; Muse confirmed MD5 match; Pickle clicked Instagram Share Reel approval at 19:16 KST (IG Reel live, YT Shorts uploading after goraninnchan@gmail.com sign-in). Full video QA stays explicitly CONDITIONAL PASS (6 subtitle fade overlaps, dissolve face overlaps, envelope kanji warp, osechi 3->1 tier jump, mom pink scarf, line 32 chorus timing micro-offset). Live URLs + emoji-reply hashtags verification at 19:30 KST. New locked rules: Ep.3+ weekdays = 100% silent + SFX + BGM + short JP sound-word cards (holidays/specials only = family fixed-voice dub); 3:4 cover = collectible manga photocard / curated grid.",
@@ -2275,7 +2276,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-02T05:27:00+09:00",
+  "updated_at_kst": "2027-01-02T06:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2420,6 +2421,7 @@
     ],
     "next_step": "Wait for Bird final view, then draft Ep.3 'Last One' (bakery) 10-12 cut storyboard & 4-6 line script; check at 10:00 KST HQ session.",
     "george_gate_confirmed": true,
-    "provisional_draft": "11 cuts, 5 family lines, no Gokuma dialogue, first-3s hook, voice-ID + BGM/SFX source logs, standalone audio QA before assembly; one package to George at 09:30 KST or held to ~17:05 (never mid-study)"
+    "provisional_draft": "11 cuts, 5 family lines, no Gokuma dialogue, first-3s hook, voice-ID + BGM/SFX source logs, standalone audio QA before assembly; one package to George at 09:30 KST or held to ~17:05 (never mid-study)",
+    "line_allocation": "Goranin 2 / Mama 2 / Papa 1 (5 lines max; cut exposition, no 6th line; no spoken dialogue in first 3s hook; last line lands after 'last one' reveal; include per-cut seconds summing to 48-52s total)"
   }
 }
