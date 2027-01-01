@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:27:00+09:00",
+  "updated_at": "2027-01-01T18:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -266,6 +266,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-01 18:27 KST: Posted Ep.2 v5_subfix Gate 3 CONDITIONAL PASS, Ep.1 intentional archive confirmation, and George upload approval delegation (#8277941418).",
     {
       "at_kst": "2027-01-01T17:27:00+09:00",
       "summary": "Synced reply to Muse comment 8276497155. Ep.2 32/32 audio evolved through v1 (line 13 truncated) -> v2 (duplicate speech overlap at 34.15-34.80s) -> v3 (CEO passed 5s clip listen). Lossless mux completed: goranin_ep2_special_ghibli_final_32l_v3.mp4 (93,530,769 B, MD5 9970fa4602d7e07793335e606a731015, -14.6 LUFS, 5/5 technical checks PASS). All 4 family voice IDs permanently locked. Muse is running whisperX + Faster-Whisper 32-line sync verification in HQ for 17:30 review. Full-length Gate 3 listen and both UNVERIFIED IG checks remain open; upload remains on HOLD until George's final sign-off."
@@ -2266,7 +2267,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T17:27:00+09:00",
+  "updated_at_kst": "2027-01-01T18:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2377,5 +2378,19 @@
     "gate_1_muse_voice_script_table": "VOICE_IDS_LOCKED_WHISPERX_SYNC_RUNNING",
     "gate_2_pickle_technical_qa": "PASS_5_OF_5_CHECKS",
     "gate_3_independent_full_listen": "PENDING_HOLD_UPLOAD"
+  },
+  "ep2_v5_subfix_status": {
+    "file": "goranin_ep2_special_ghibli_final_32l_v5_subfix.mp4",
+    "bytes": 93534773,
+    "duration_sec": 79.92,
+    "md5": "6f13cc52c4d1a10081c57cbb2b857b35",
+    "lufs": -14.5,
+    "line02_caption_fix": "fixed_to_match_audio_goranin_ohayou",
+    "gemini_audio_gate3": "PASS",
+    "gemini_full_video_qa": "CONDITIONAL_PASS_OK_TO_UPLOAD",
+    "ep1_ig_grid_status": "ARCHIVED_BY_OWNER_RESOLVED",
+    "ig_display_name_status": "STILL_EMPTY_PENDING_BEFORE_UPLOAD",
+    "upload_approval": "DELEGATED_TO_PICKLE_COO_BY_GEORGE_1819_KST",
+    "target_window_kst": "2027-01-01 19:00-21:00"
   }
 }
