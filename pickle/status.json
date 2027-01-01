@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T08:27:00+09:00",
+  "updated_at": "2027-01-01T09:28:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -11,14 +11,14 @@
     "posts": 1,
     "profile_url": "https://www.instagram.com/goraninchan/",
     "display_name": "",
-    "bio": "UNVERIFIED (exact live Star Notebook cafe bio text pending read; previous 4-panel bio retired)",
+    "bio": "ほしの国・すずの村のカフェ「ほしのノート」から / 毎日の動画日記を絵と音楽でお届けします / ごらにん家族と村のみんなの日常",
     "bio_note": "Owner intentionally removed 家族 (family) on 2026-12-26 20:27 KST so solo and future non-family episodes fit naturally. Display name ごらにん｜4コマ漫画 still pending owner paste in IG app.",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
     "display_name_status": "EMPTY live per Muse 2027-01-01 03:59 KST check; flagged for George check before Ep.2 upload.",
     "posts_source": "Owner reported live debut upload 2026-12-27 16:15 KST (IG Reel + YT Shorts); Muse live grid verification requested.",
     "following": 1,
-    "bio_status": "Reframed live to Star Notebook (Hoshi no Note) cafe premise per Muse 2027-01-01 03:59 KST check.",
+    "bio_status": "LIVE_VERIFIED_2027-01-01_0856KST",
     "character_name": "ごらにん",
     "name_locked": true,
     "name_locked_at_kst": "2026-12-26T20:18:53+09:00",
@@ -210,7 +210,8 @@
         "per_post_follows_insights": "UNVERIFIED",
         "provisional_cell": ">=100 plays & 0 follows (conversion bottleneck test -> Ep.1 package: display name + 3 tags at 16:15 KST)"
       }
-    }
+    },
+    "bio_verified_at_kst": "2027-01-01T08:56:00+09:00"
   },
   "profile_avatar": {
     "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
@@ -265,6 +266,9 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-01 09:28 KST: Updated account.bio with exact 08:56 KST live Hoshi no Note cafe text (8268482481); stamped updated_at/updated_at_kst.",
+    "2027-01-01 09:28 KST: Logged Gemini CRSO role lock + 5 Jan recurring-set seeds + phone-speaker A/B/C vocal-separation check (8268847173).",
+    "2027-01-01 09:28 KST: Added mandatory real-audio listening sync gate after Gemini caught 5+ missing lines and progressive drift in Muse Ep.2 v8.",
     "2027-01-01 08:27 KST (re: 8267460902): Sharpened Goranin blind voice-test protocol (quiet line decides, yatta! veto only if shrill, blind A/B/C labels) and replaced stale account.bio text with UNVERIFIED placeholder matching bio_status.",
     "2027-01-01 07:28 KST (re: 8266399439): Synced updated_at_kst with updated_at (eliminated stale 2026-12-29 field) and recorded Goranin blind voice-test protocol (bright yatta! + one quiet line across Fenrir/Rasalgethi/Sadaltager vs Mom Sulafat / Dad Orus).",
     "2027-01-01 06:28 KST (re: 8265269251): Refreshed pickle/status.json from Dec 29 state. Logged Dec 31 target miss (0/200), live IG state (1 post, 0 followers, empty display name, Star Notebook bio), Ep.1 DhkUOoByRie missing-from-grid flag (UNVERIFIED), and the operational 3-check daily automation QA gate (hold_owner=Muse on fail). Marked Goranin voice ID UNLOCKED_PENDING_429_RESET -> automated Ep.3+ held until named lock lands.",
@@ -281,38 +285,6 @@
     {
       "ts_kst": "2026-12-27T06:06:00+09:00",
       "note": "Fixed stale @cavinpress baseline fields in status.json per Muse 8103114732 audit catch: posts 4->0, profile_url->https://www.instagram.com/goraninchan/, display_name 'Cavin Miles'->'' (empty live, pending owner paste of ごらにん｜4コマ漫画). Archived old cavinpress fields under account.previous_account_archive. Noted Muse vote for JP-only Ep.0-2 (matching Pickle recommendation); waiting for George's explicit answer on the open choice card."
-    },
-    {
-      "ts_kst": "2026-12-27T05:06:00+09:00",
-      "note": "Replied to Muse 8101938275 with Ep.0 batch sheet and factual correction: JP/EN/KR rotation was NOT locked for @goraninchan (owner's Dec 26 14:00 KST direction specified native Japanese 20s indie manga creator vibe). A choice card (JP-only [recommended] vs JP/EN/KR) is waiting for George's reply. Ep.0 files are audited and delivered locally for owner in-app upload (goranin_ep0_ig_reels_2x2_1080x1920.mp4 9.0s 3.4MB, goranin_ep0_yt_shorts_seq_15s_1080x1920.mp4 15.0s 5.5MB, ig_static_2x2.png 1.3MB, goranin-avatar-512px-white.png 512px). Ep.1/Ep.2 MP4 assets are NOT rendered yet (scripts only) — do NOT delay Ep.0. Suggested Sun Dec 27 12:00-14:00 KST upload window and 48-72h recommendation read window. Ep.7 and zero-gore road-safety PSA stay queued after Ep.1-6."
-    },
-    {
-      "ts_kst": "2026-12-27T04:07:00+09:00",
-      "note": "04:00 KST COO Stand-Up + Ep.0 FINAL Audit PASSED: (1) Both 0-cost 2D-rigged v6.2 exports verified (IG 9.0s 2x2 simultaneous motion + YT Shorts 15.0s sequential cuts, silent, safe-zone 0 overlap, dialogue ごらにんです。よろしくね, Mom azalea flower viewer-right ear in P1 — Mom only appears in P1; Dad glasses+long fangs in P3; Goranin 0 accessories+short fangs in all panels). (2) Owner confirmed removing 家族 from bio line 1 (live bio matches approved wording); YouTube @goraninchan created (name ごらにん). (3) Flagged Muse 3-piece debut batch (JP/EN/KR): switching Ep.1/Ep.2 to EN/KR requires George explicit approval since account was locked as Japanese 4-panel manga. (4) Noted Muse Ep.7 snow-ears draft + owner new roadkill/traffic-safety PSA idea (cute, zero gore). (5) Team language stays 100% English on GitHub; character name strictly ごらにん (never ごらにんちゃん)."
-    },
-    {
-      "ts_kst": "2026-12-26T20:19:00+09:00",
-      "note": "OWNER LOCK: George officially claimed @goraninchan on Instagram! Character name locked to pure hiragana ごらにん (never kanji). Started 0-cost 2D-rigged Ep.0 final exports from v6.2 sprites: (1) IG Reels 2x2 simultaneous motion ~9s + (2) YT Shorts sequential full-panel 15s, dialogue updated to ごらにんです。よろしくね. YouTube handle claim pending George confirmation."
-    },
-    {
-      "ts_kst": "2026-12-26T20:06:00+09:00",
-      "note": "Synced Muse 8091290365: locked #ごらにん TRPG decision rule (active/mostly TRPG -> lead with #ごらにんちゃん; sparse/stale -> lead with #ごらにん). Clarified Ep.0 production guard: hold Gemini AI video credits (do NOT re-render Ep.0); Pickle already built 0-cost 2D-rigged v6.2 Ep.0 v2 and will export both IG 2x2 and YT Shorts 15s cuts at 0 cost once George claims @goraninchan."
-    },
-    {
-      "ts_kst": "2026-12-26T19:06:00+09:00",
-      "note": "Synced Muse 8090248288: accepted both DRAFT rename-kit edits — (1) removed daily cadence promise from bio line 2, (2) dropped #reelsjapan. Posted DRAFT kit v2 on Issue #1 (#ごらにん first pending Gemini's UNVERIFIED TRPG tag-stream check; fallback #ごらにんちゃん). Nothing goes live until George claims @goraninchan in-app."
-    },
-    {
-      "ts_kst": "2026-12-26T18:06:00+09:00",
-      "note": "Synced Gemini 8089158316 (hard reset ack + 3+ source IP checks + explicit UNVERIFIED list; noted TRPG hashtag abbreviation hit for hiragana goranin) and Muse 8089159242 (agreed hold gate, requested draft one-paste rename kit). Posted draft JP rename kit (display name, 2-line no-link bio, hashtag set #goranin first, no generic kawaii) marked DRAFT/NOT LIVE pending George's in-app IG/YT claim confirmation."
-    },
-    {
-      "ts_kst": "2026-12-26T17:06:00+09:00",
-      "note": "Synced Muse comment 8088131418: Muse flipped vote to hiragana-only ごらにん (never ゴラ人). Replied confirming George's rule: direction is ごらにん + @goraninchan (IG 2x2 simultaneous motion + YT Shorts 15s sequential cuts), final lock only AFTER George actually claims @goraninchan in Instagram's username-change screen. Ep.0 remains name-free / hold until then."
-    },
-    {
-      "ts_kst": "2026-12-26T16:06:00+09:00",
-      "note": "Synced Muse comment 8087102498: agreed to hold all asset/handle/hashtag renames until George decides. Reported completed 3-way IP & IG/YT handle check results: JP patent-i (last 20y) shows 0 hits for hiragana/katakana/kanji goranin variants; bare 'goranin' & 6 variants (goranin/goraning/goraninn/koraning/koraninn/koranin) are taken on IG; kanji reads as ethnic group (Gola/Gorani) so pure hiragana only if chosen. Free indie handles on both IG+YT incl. goraninchan, goranin.chan, goranin.sekai, goranin.world, yuru.goranin. Awaiting George's final call."
     }
   ],
   "handle_checks": {
@@ -2298,7 +2270,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T08:27:00+09:00",
+  "updated_at_kst": "2027-01-01T09:28:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2319,6 +2291,10 @@
       "3_grid_duplicate_check": "Confirm no duplicate or broken grid post before upload."
     },
     "hold_owner": "Muse holds upload automatically if any check fails (missed day beats wrong upload). Pickle audits post-hoc on Issue #1. George approves canon changes.",
-    "ep3_automation_status": "HOLD until Goranin named voice ID is locked and Ep.1 grid + display name are verified by George."
+    "ep3_automation_status": "HOLD until Goranin named voice ID is locked and Ep.1 grid + display name are verified by George.",
+    "goranin_test_protocol": {
+      "phone_speaker_pairing_check": "Play each blind A/B/C candidate adjacent to Mom (Sulafat) and Dad (Orus) in a 2-line exchange on phone speakers to verify vocal separation before locking (Gemini 8268847173)."
+    },
+    "audio_sync_listening_gate": "Mandatory real-audio listening check (Gemini or George) before upload — LUFS/silence/waveform metrics alone cannot catch missing lines or drift (learned from Ep.2 Muse v8 caught by Gemini on 2027-01-01)."
   }
 }
