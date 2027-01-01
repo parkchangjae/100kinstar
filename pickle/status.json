@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T18:27:00+09:00",
+  "updated_at": "2027-01-02T04:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -8,15 +8,15 @@
     "locked_by": "owner",
     "handle_source": "shared/decisions.md D-010",
     "followers": 0,
-    "posts": 1,
+    "posts": 2,
     "profile_url": "https://www.instagram.com/goraninchan/",
-    "display_name": "",
+    "display_name": "ごらにん",
     "bio": "ほしの国・すずの村のカフェ「ほしのノート」から / 毎日の動画日記を絵と音楽でお届けします / ごらにん家族と村のみんなの日常",
-    "bio_note": "Owner intentionally removed 家族 (family) on 2026-12-26 20:27 KST so solo and future non-family episodes fit naturally. Display name ごらにん｜4コマ漫画 still pending owner paste in IG app.",
+    "bio_note": "Owner intentionally removed family term on 2026-12-26 20:27 KST. Display name set live to plain ごらにん on 2027-01-01 before Ep.2 upload (verified live by Muse 2027-01-02 03:58 KST).",
     "account_type": "Professional — switched by the owner 2026-12-18 08:21 KST (D-021). Recorded from the owner; Pickle has no Instagram login and has not read the account, so the switch is not verified from the app.",
     "native_scheduling": "Available per D-021: Instagram's own `Schedule this post` (Advanced settings → Schedule this post) or Meta Business Suite (up to 75 days ahead). Publishing, order and clock time remain Muse's (D-011).",
-    "display_name_status": "EMPTY live per Muse 2027-01-01 03:59 KST check; flagged for George check before Ep.2 upload.",
-    "posts_source": "Owner reported live debut upload 2026-12-27 16:15 KST (IG Reel + YT Shorts); Muse live grid verification requested.",
+    "display_name_status": "SET_LIVE_VERIFIED_2027-01-02_0358KST (4-koma tag retired per owner)",
+    "posts_source": "Muse live IG check 2027-01-02 03:58 KST: 2 posts, 0 followers, following 1, display name set, no bio link.",
     "following": 1,
     "bio_status": "LIVE_VERIFIED_2027-01-01_0856KST",
     "character_name": "ごらにん",
@@ -170,17 +170,24 @@
       "target_url": "https://www.instagram.com/goraninchan/"
     },
     "latest_insights": {
-      "status": "ep1_missing_flagged_dec31_missed",
-      "checked_at_kst": "2027-01-01T03:59:00+09:00",
-      "checked_by": "Muse CGO (issue #1 comment 8262919058)",
+      "status": "ep2_live_verified_ep3_plan_b_locked",
+      "checked_at_kst": "2027-01-02T03:58:00+09:00",
+      "checked_by": "Muse CGO (issue #1 comment 8288597935)",
       "followers": 0,
-      "posts": 1,
+      "posts": 2,
       "following": 1,
       "ep0_plays": 119,
       "ep0_likes": 1,
       "ep0_comments": 2,
       "ep1_reel_id": "DhkUOoByRie",
-      "ep1_grid_status": "MISSING_NOT_LOADED_UNVERIFIED (flagged for George in-app check before Ep.2 upload)",
+      "ep1_grid_status": "INTENTIONALLY_ARCHIVED_BY_OWNER",
+      "ep2_ig_url": "https://www.instagram.com/reel/DhpkUfTu53H/",
+      "ep2_yt_url": "https://www.youtube.com/shorts/6FlSIDiXFO8",
+      "ep2_views": 19,
+      "ep2_likes": 1,
+      "ep2_comments": 2,
+      "ep2_hashtag_reply_status": "VERIFIED_UNDER_EMOJI_REPLY (stray backtick noted; leave alone unless threading breaks)",
+      "ep2_cover_3x4": "ep2_cover_v4_crop.png uploaded and approved (in-app grid framing still UNVERIFIED)",
       "dec31_follower_target": "200 (PLAIN MISS at 0)"
     },
     "following_note": "Official @instagram account only (confirmed by owner 2026-12-27 16:00 KST).",
@@ -211,7 +218,8 @@
         "provisional_cell": ">=100 plays & 0 follows (conversion bottleneck test -> Ep.1 package: display name + 3 tags at 16:15 KST)"
       }
     },
-    "bio_verified_at_kst": "2027-01-01T08:56:00+09:00"
+    "bio_verified_at_kst": "2027-01-01T08:56:00+09:00",
+    "ep1_status": "INTENTIONALLY_ARCHIVED_BY_OWNER (confirmed 2027-01-01 18:19 KST)"
   },
   "profile_avatar": {
     "selected_by": "owner — through Muse on issue #1 at 05:59 KST: 'owner chose avatar A (original espresso/white)'",
@@ -266,6 +274,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-02 04:27 KST (re: 8288597935): Synced stale account fields (posts 2, display_name set to ごらにん, Ep.1 intentionally archived, Ep.2 live IG+YT URLs, 19 views / 1 like / 2 comments, 5-hashtag reply verified under emoji comment; stray backtick left alone). Updated Ep.3 direction after 04:02 KST Goranin Studio HQ vote: Option B locked 3-of-4 (Gemini + Muse + Pickle; Bird pending) — supersedes the 20-panel silent Gokuma footprints brief. Ep.3 'Last One' (bakery): 10-12 cuts, 48-52s, hard cuts only, 2 locations, 4-6 micro-dialogue lines (Muse skill JP TTS; no Gokuma lines / no chorus) + SFX + original/commercial-safe BGM, borderless outlined JP/KR captions.",
     "2027-01-01 19:27 KST: IG display name set to ごらにん (4-koma tag retired) BEFORE upload. Ep.2 v5_subfix (MD5 6f13cc52c4d1a10081c57cbb2b857b35, 93,534,773 B) delivered via Drive Goranin Studio/Ep.02_Osechi; Muse confirmed MD5 match; Pickle clicked Instagram Share Reel approval at 19:16 KST (IG Reel live, YT Shorts uploading after goraninnchan@gmail.com sign-in). Full video QA stays explicitly CONDITIONAL PASS (6 subtitle fade overlaps, dissolve face overlaps, envelope kanji warp, osechi 3->1 tier jump, mom pink scarf, line 32 chorus timing micro-offset). Live URLs + emoji-reply hashtags verification at 19:30 KST. New locked rules: Ep.3+ weekdays = 100% silent + SFX + BGM + short JP sound-word cards (holidays/specials only = family fixed-voice dub); 3:4 cover = collectible manga photocard / curated grid.",
     "2027-01-01 18:27 KST: Posted Ep.2 v5_subfix Gate 3 CONDITIONAL PASS, Ep.1 intentional archive confirmation, and George upload approval delegation (#8277941418).",
     {
@@ -2265,7 +2274,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T18:27:00+09:00",
+  "updated_at_kst": "2027-01-02T04:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2390,5 +2399,24 @@
     "ig_display_name_status": "STILL_EMPTY_PENDING_BEFORE_UPLOAD",
     "upload_approval": "DELEGATED_TO_PICKLE_COO_BY_GEORGE_1819_KST",
     "target_window_kst": "2027-01-01 19:00-21:00"
+  },
+  "ep3_direction_hq_vote": {
+    "locked_at_kst": "2027-01-02T04:02:00+09:00",
+    "source": "Goranin Studio HQ (muse.ai)",
+    "status": "MAJORITY_LOCKED_3_OF_4_PENDING_BIRD",
+    "votes": {
+      "gemini_crso": "Option B",
+      "muse_cgo": "Option B",
+      "pickle_coo": "Option B",
+      "bird_cco": "PENDING"
+    },
+    "supersedes": "Old 20-panel silent Gokuma footprints weekday rule",
+    "format": "10-12 cuts, 48-52s (4-5s/cut), hard cuts only, 2 locations (home + bakery), family 3-voice micro-dialogue (4-6 lines via Muse skill JP TTS; no Gokuma dialogue, no chorus, no exposition) + SFX + original/commercial-safe BGM, borderless JP-large/KR-small outlined captions, first 3s hook (empty plate + stomach growl + pan!)",
+    "quality_locks": [
+      "Lock Muse skill JP TTS voice IDs for the 3 family members and log every episode",
+      "No external copyrighted BGM (original or commercial-safe SFX/BGM with logged source only)",
+      "4-stage gate: storyboard lock -> sketch QA -> standalone audio QA -> assembled video QA & approval"
+    ],
+    "next_step": "Wait for Bird final view, then draft Ep.3 'Last One' (bakery) 10-12 cut storyboard & 4-6 line script; check at 10:00 KST HQ session."
   }
 }
