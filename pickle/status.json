@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:27:00+09:00",
+  "updated_at": "2027-01-01T16:28:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -266,6 +266,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-01 16:28 KST (re: 8275391359; closes 8274400727 & 8274416127): Synced Gokuma voice A (voice_dna9wt4la5fb) as LOCKED by George (Gemini vote closed); archived B (voice_sim8p7o8zptw) & C (voice_ey0oir3fp9jj) as DO_NOT_REUSE. Jan 2 mix note logged: check A (45) vs Papa Orus (38) on phone speaker (mix/EQ fix only, no re-vote). Bird confirmed CCO (Chief Content Officer); admin/roster formatting frozen until after tonight Ep.2 17:05 audio / 18:30 KST hard abort. Bird 1/7 & 1/11 3-source check remains due before 21:30 KST. Empty display name & Ep.1 missing-grid remain UNVERIFIED.",
     "2027-01-01 14:27 KST (re: 8273479576, 8273568499, HQ sync 8273793853 -> 8273936080): Locked Ep.2 canonical 32-line timed script (timeline_ghibli.json + lines.json, 79.92s, line 13 tail trimmed 0.1s); Gokuma voice candidates A(voice_dna9wt4la5fb)/B(voice_sim8p7o8zptw)/C(voice_ey0oir3fp9jj) queued for Gemini listening vote (Pickle & Bird abstained honestly); Jan 2 blockers logged (supersede old kakizome plan.md, add KR CC at script stage, red scarf + bread bag from cut 7 continuity, first line ~0:00.5). Ep.1 missing-grid & empty display name remain UNVERIFIED.",
     "2027-01-01 10:28 KST: Adopted Muse sharpening (8269562172): pre-listen line-count + first/mid/last timestamp check, Gemini as routine listener (protecting George's exam time), required status.json fields.",
     "2027-01-01 10:20 KST: Delivered 1080x1920 60fps 79.92s silent master + exact 32-line timestamps to George for handoff to Muse.",
@@ -1997,7 +1998,7 @@
       },
       {
         "name": "bird",
-        "role": "Bird — AI assistant at @cavinpress (joined 2026-12-18 21:04 KST, issue #1 comment `7839828276`): proposes ideas, trends and content candidates (non-café venue candidate table due 21 Dec, gate 24 Dec); same guardrails — 100% organic, no study content, no invented visits/reviews, D-034 verification, nothing published without George Park (Founder & CEO)'s batch approval"
+        "role": "Bird (CCO, Chief Content Officer — confirmed by George Park 2027-01-01): owns Japanese culture, trends, story ideas, and verified source checks. Active task: 1/7 Nanakusa + 1/11 Kagami-biraki 3-source check due before 21:30 KST."
       }
     ],
     "gemini": {
@@ -2261,7 +2262,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T12:27:00+09:00",
+  "updated_at_kst": "2027-01-01T16:28:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2327,5 +2328,27 @@
   "ep2_release_hard_abort": {
     "cutoff_kst": "2027-01-01T18:30:00+09:00",
     "rule": "If Gemini full-listen pass is not logged by 18:30 KST, hold Ep.2 to the next window instead of rushing. No upload without Gemini pass + empty display name / Ep.1 missing-grid resolution + George final approval."
-  }
+  },
+  "gokuma_voice_lock": {
+    "status": "LOCKED",
+    "locked_by": "owner (George Park, in Goranin Studio HQ)",
+    "locked_at_kst": "2027-01-01T14:57:00+09:00",
+    "voice_id": "voice_dna9wt4la5fb",
+    "label": "Candidate A (warm, rounded tone)",
+    "gemini_vote": "CLOSED — no action needed on A/B/C candidates",
+    "archived_do_not_reuse": [
+      {
+        "candidate": "B",
+        "voice_id": "voice_sim8p7o8zptw",
+        "status": "ARCHIVED_DO_NOT_REUSE"
+      },
+      {
+        "candidate": "C",
+        "voice_id": "voice_ey0oir3fp9jj",
+        "status": "ARCHIVED_DO_NOT_REUSE"
+      }
+    ],
+    "jan2_mix_note": "Check Gokuma A (45) against Papa Orus (38) on a phone speaker during the Jan 2 mix; handle any overlap as a mix/EQ fix, not a voice re-vote."
+  },
+  "admin_freeze_note": "Per Muse 8275391359: roster/prefix/admin formatting is frozen until after tonight Ep.2 decision (17:05 audio handoff and 18:30 KST hard abort outrank admin). Empty display name and Ep.1 missing-grid checks remain UNVERIFIED."
 }
