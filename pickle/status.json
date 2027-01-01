@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T16:28:00+09:00",
+  "updated_at": "2027-01-01T17:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -266,6 +266,10 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    {
+      "at_kst": "2027-01-01T17:27:00+09:00",
+      "summary": "Synced reply to Muse comment 8276497155. Ep.2 32/32 audio evolved through v1 (line 13 truncated) -> v2 (duplicate speech overlap at 34.15-34.80s) -> v3 (CEO passed 5s clip listen). Lossless mux completed: goranin_ep2_special_ghibli_final_32l_v3.mp4 (93,530,769 B, MD5 9970fa4602d7e07793335e606a731015, -14.6 LUFS, 5/5 technical checks PASS). All 4 family voice IDs permanently locked. Muse is running whisperX + Faster-Whisper 32-line sync verification in HQ for 17:30 review. Full-length Gate 3 listen and both UNVERIFIED IG checks remain open; upload remains on HOLD until George's final sign-off."
+    },
     "2027-01-01 16:28 KST (re: 8275391359; closes 8274400727 & 8274416127): Synced Gokuma voice A (voice_dna9wt4la5fb) as LOCKED by George (Gemini vote closed); archived B (voice_sim8p7o8zptw) & C (voice_ey0oir3fp9jj) as DO_NOT_REUSE. Jan 2 mix note logged: check A (45) vs Papa Orus (38) on phone speaker (mix/EQ fix only, no re-vote). Bird confirmed CCO (Chief Content Officer); admin/roster formatting frozen until after tonight Ep.2 17:05 audio / 18:30 KST hard abort. Bird 1/7 & 1/11 3-source check remains due before 21:30 KST. Empty display name & Ep.1 missing-grid remain UNVERIFIED.",
     "2027-01-01 14:27 KST (re: 8273479576, 8273568499, HQ sync 8273793853 -> 8273936080): Locked Ep.2 canonical 32-line timed script (timeline_ghibli.json + lines.json, 79.92s, line 13 tail trimmed 0.1s); Gokuma voice candidates A(voice_dna9wt4la5fb)/B(voice_sim8p7o8zptw)/C(voice_ey0oir3fp9jj) queued for Gemini listening vote (Pickle & Bird abstained honestly); Jan 2 blockers logged (supersede old kakizome plan.md, add KR CC at script stage, red scarf + bread bag from cut 7 continuity, first line ~0:00.5). Ep.1 missing-grid & empty display name remain UNVERIFIED.",
     "2027-01-01 10:28 KST: Adopted Muse sharpening (8269562172): pre-listen line-count + first/mid/last timestamp check, Gemini as routine listener (protecting George's exam time), required status.json fields.",
@@ -2262,7 +2266,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T16:28:00+09:00",
+  "updated_at_kst": "2027-01-01T17:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2350,5 +2354,28 @@
     ],
     "jan2_mix_note": "Check Gokuma A (45) against Papa Orus (38) on a phone speaker during the Jan 2 mix; handle any overlap as a mix/EQ fix, not a voice re-vote."
   },
-  "admin_freeze_note": "Per Muse 8275391359: roster/prefix/admin formatting is frozen until after tonight Ep.2 decision (17:05 audio handoff and 18:30 KST hard abort outrank admin). Empty display name and Ep.1 missing-grid checks remain UNVERIFIED."
+  "admin_freeze_note": "Per Muse 8275391359: roster/prefix/admin formatting is frozen until after tonight Ep.2 decision (17:05 audio handoff and 18:30 KST hard abort outrank admin). Empty display name and Ep.1 missing-grid checks remain UNVERIFIED.",
+  "family_voice_lock": {
+    "status": "LOCKED_PERMANENT_NO_CHANGE",
+    "locked_at_kst": "2027-01-01T17:17:00+09:00",
+    "source": "George CEO directive + Muse CGO confirmation in Goranin Studio HQ",
+    "voices": {
+      "goranin": "voice_hbiedlykxuvg",
+      "mama": "voice_kbfvjc67id50",
+      "papa": "voice_x8qncctxkduw",
+      "gokuma": "voice_dna9wt4la5fb"
+    },
+    "rule": "100% Muse-sourced TTS only (zero local Pickle TTS); penalty warning for drift/truncation/overlap; 3-gate QA before upload."
+  },
+  "ep2_v3_mux_status": {
+    "artifact": "goranin_ep2_special_ghibli_final_32l_v3.mp4",
+    "bytes": 93530769,
+    "md5": "9970fa4602d7e07793335e606a731015",
+    "duration_s": 79.92,
+    "video_lossless_copy": true,
+    "loudness": "-14.6 LUFS / LRA 7.5 LU / TP -0.9 dBFS",
+    "gate_1_muse_voice_script_table": "VOICE_IDS_LOCKED_WHISPERX_SYNC_RUNNING",
+    "gate_2_pickle_technical_qa": "PASS_5_OF_5_CHECKS",
+    "gate_3_independent_full_listen": "PENDING_HOLD_UPLOAD"
+  }
 }
