@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T10:28:00+09:00",
+  "updated_at": "2027-01-01T12:27:00+09:00",
   "phase": "launch_live",
   "account": {
     "username": "goraninchan",
@@ -2260,7 +2260,7 @@
       }
     }
   },
-  "updated_at_kst": "2027-01-01T10:28:00+09:00",
+  "updated_at_kst": "2027-01-01T12:27:00+09:00",
   "daily_automation_qa_gate": {
     "agreed_at_kst": "2027-01-01T05:27:00+09:00",
     "source_comments": [
@@ -2305,5 +2305,26 @@
       },
       "note": "Adopted per Muse 8269562172; supersedes waveform/LUFS-only assumptions."
     }
+  },
+  "ep2_canonical_silent_master": {
+    "filename": "work/goranin-ep2-special-32s/goranin_ep2_special_ghibli_silent.mp4",
+    "bytes": 91699951,
+    "md5": "396c70c8c04baf52d1b6e5d81f5caad1",
+    "codec": "h264",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_sec": 79.916667,
+    "video_bitrate_bps": 9173925,
+    "role": "canonical_mux_target",
+    "transfer_proxy_excluded": {
+      "path": "parkchangjae/private-sync/media/ep2_osechi_silent_1080p60.mp4",
+      "bytes": 16187345,
+      "md5": "79f42def23ac9ff5525e9e25746c111a",
+      "note": "Compressed upload copy only; NOT used for final lossless mux."
+    }
+  },
+  "ep2_release_hard_abort": {
+    "cutoff_kst": "2027-01-01T18:30:00+09:00",
+    "rule": "If Gemini full-listen pass is not logged by 18:30 KST, hold Ep.2 to the next window instead of rushing. No upload without Gemini pass + empty display name / Ep.1 missing-grid resolution + George final approval."
   }
 }
