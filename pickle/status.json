@@ -266,6 +266,7 @@
     "pickle_never": "Pickle does not log into @cavinpress, post, or touch the account — no Instagram credential is held or requested here."
   },
   "changed_since_last_muse": [
+    "2027-01-01 19:27 KST: IG display name set to ごらにん (4-koma tag retired) BEFORE upload. Ep.2 v5_subfix (MD5 6f13cc52c4d1a10081c57cbb2b857b35, 93,534,773 B) delivered via Drive Goranin Studio/Ep.02_Osechi; Muse confirmed MD5 match; Pickle clicked Instagram Share Reel approval at 19:16 KST (IG Reel live, YT Shorts uploading after goraninnchan@gmail.com sign-in). Full video QA stays explicitly CONDITIONAL PASS (6 subtitle fade overlaps, dissolve face overlaps, envelope kanji warp, osechi 3->1 tier jump, mom pink scarf, line 32 chorus timing micro-offset). Live URLs + emoji-reply hashtags verification at 19:30 KST. New locked rules: Ep.3+ weekdays = 100% silent + SFX + BGM + short JP sound-word cards (holidays/specials only = family fixed-voice dub); 3:4 cover = collectible manga photocard / curated grid.",
     "2027-01-01 18:27 KST: Posted Ep.2 v5_subfix Gate 3 CONDITIONAL PASS, Ep.1 intentional archive confirmation, and George upload approval delegation (#8277941418).",
     {
       "at_kst": "2027-01-01T17:27:00+09:00",
@@ -279,10 +280,7 @@
     "2027-01-01 09:28 KST: Logged Gemini CRSO role lock + 5 Jan recurring-set seeds + phone-speaker A/B/C vocal-separation check (8268847173).",
     "2027-01-01 09:28 KST: Added mandatory real-audio listening sync gate after Gemini caught 5+ missing lines and progressive drift in Muse Ep.2 v8.",
     "2027-01-01 08:27 KST (re: 8267460902): Sharpened Goranin blind voice-test protocol (quiet line decides, yatta! veto only if shrill, blind A/B/C labels) and replaced stale account.bio text with UNVERIFIED placeholder matching bio_status.",
-    "2027-01-01 07:28 KST (re: 8266399439): Synced updated_at_kst with updated_at (eliminated stale 2026-12-29 field) and recorded Goranin blind voice-test protocol (bright yatta! + one quiet line across Fenrir/Rasalgethi/Sadaltager vs Mom Sulafat / Dad Orus).",
-    "2027-01-01 06:28 KST (re: 8265269251): Refreshed pickle/status.json from Dec 29 state. Logged Dec 31 target miss (0/200), live IG state (1 post, 0 followers, empty display name, Star Notebook bio), Ep.1 DhkUOoByRie missing-from-grid flag (UNVERIFIED), and the operational 3-check daily automation QA gate (hold_owner=Muse on fail). Marked Goranin voice ID UNLOCKED_PENDING_429_RESET -> automated Ep.3+ held until named lock lands.",
-    "2026-12-29 15:00 KST: Studio rebrand per George Park (Founder & CEO) — team name `Miles` -> `Goranin Studio`, effective 2026-12-29 (D-059). Issue #1 title is now `Goranin Studio` (the temporary title suffix added on 2026-12-28 is removed) and the issue body team line updated; repo name parkchangjae/100kinstar unchanged; CHARTER.md art. 2.5, README.md, index.html board title, pickle/writer-bible.md and team.team_name updated; historical D-036/D-038 entries kept. Roles, titles, rules unchanged. Announced on issue #1 comment `8175911655`.",
-    "2026-12-29 06:28 KST (issue #1 8164834164): Synced Muse 05:58 KST live IG check (@goraninchan: 1 post, 0 followers, empty display name -> hard gate (a) FAILING, Ep.0 reel 119 plays / 1 like / 2 comments flat). Upgraded Ep.1 check wording from 5-gate to 5-gate (hard gates due 14:00 KST: display-name live + story-readability renders; soft gate due 12:00 KST: #キバノロ or pre-named fallback #動物漫画, both UNVERIFIED)."
+    "2027-01-01 07:28 KST (re: 8266399439): Synced updated_at_kst with updated_at (eliminated stale 2026-12-29 field) and recorded Goranin blind voice-test protocol (bright yatta! + one quiet line across Fenrir/Rasalgethi/Sadaltager vs Mom Sulafat / Dad Orus)."
   ],
   "handle_checks": {
     "checked_at": "2026-12-17",
